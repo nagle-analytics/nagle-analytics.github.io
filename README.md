@@ -36,7 +36,7 @@ Then open `http://localhost:8000/` in a browser. Stop the server with Ctrl+C.
 
 The tracker reads historical standings from `data/usl/standings-history.csv` and the latest table from `data/usl/current-standings.json`. Other JSON files in `data/usl/` support update diagnostics. `data/usl/team-crests.json` maps team names to crest paths, colors, and team links; the matching image assets live in `assets/usl/crests/`.
 
-`scripts/discover-usl-endpoints.py` discovers source endpoints and `scripts/fetch-usl-standings.py` prepares updated standings data. The GitHub Actions workflow can be run manually and is also scheduled weekly. Review generated data and diagnostics before relying on an update.
+`scripts/discover-usl-endpoints.py` discovers source endpoints and `scripts/fetch-usl-standings.py` prepares updated standings data. The GitHub Actions workflow runs Wednesday through Sunday at 10 p.m. Pacific and can be run manually. It fetches the known Opta feeds directly, retries transient HTTP/network failures, and only commits validated output after a successful run. Pull requests affecting the updater run tests and a live fetch without publishing data. If a run fails, inspect its Actions log; the last successful site data remains published. Endpoint discovery is an optional standalone troubleshooting script requiring Playwright; it is not needed for routine data updates.
 
 ## Add a future project
 

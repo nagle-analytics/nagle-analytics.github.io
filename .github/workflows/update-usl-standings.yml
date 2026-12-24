@@ -2,7 +2,11 @@ name: Update USL standings data
 
 on:
   workflow_dispatch:
-
+  pull_request:
+    paths:
+      - ".github/workflows/update-usl-standings.yml"
+      - "scripts/fetch-usl-standings.py"
+      - "scripts/test_fetch_usl_standings.py"
   schedule:
     # Runs Wednesday through Sunday at 10:00 p.m. Pacific time.
     - cron: "0 22 * * 0,3-6"
@@ -11,12 +15,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: usl-standings-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
   update-usl-standings:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Check out repository
@@ -28,70 +37,37 @@ jobs:
           python-version: "3.11"
 
       - name: Install Python dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install pandas requests lxml html5lib beautifulsoup4 playwright
-          python -m playwright install chromium
+        run: python -m pip install requests
 
-      - name: Run USL standings fetch script and save debug log
-        id: run_script
+      - name: Test feed retry and failure handling
+        run: python -m unittest discover -s scripts -p "test_fetch_usl_standings.py" -v
+
+      # Endpoint discovery is a standalone diagnostic, not a prerequisite.
+      # Routine updates use the known Opta feeds directly, avoiding browser
+      # downloads and navigation timeouts that previously aborted the job.
+      - name: Fetch and validate standings
         shell: bash
         run: |
           mkdir -p data/usl
-
-          echo "Current folder:" > data/usl/last-run-log.txt
-          pwd >> data/usl/last-run-log.txt
-
-          echo "" >> data/usl/last-run-log.txt
-          echo "Repository files:" >> data/usl/last-run-log.txt
-          find . -maxdepth 4 -type f | sort >> data/usl/last-run-log.txt
-
-          echo "" >> data/usl/last-run-log.txt
-          echo "Python version:" >> data/usl/last-run-log.txt
-          python --version >> data/usl/last-run-log.txt 2>&1
-
-          echo "Running USL endpoint discovery script:" >> data/usl/last-run-log.txt
-          python scripts/discover-usl-endpoints.py >> data/usl/last-run-log.txt 2>&1
-
-          echo "" >> data/usl/last-run-log.txt
-          echo "Running USL standings script:" >> data/usl/last-run-log.txt
-
           set +e
-          python scripts/fetch-usl-standings.py >> data/usl/last-run-log.txt 2>&1
-          SCRIPT_EXIT_CODE=$?
+          python -u scripts/fetch-usl-standings.py 2>&1 | tee data/usl/last-run-log.txt
+          SCRIPT_EXIT_CODE=${PIPESTATUS[0]}
           set -e
-
-          echo "" >> data/usl/last-run-log.txt
-          echo "Script exit code: $SCRIPT_EXIT_CODE" >> data/usl/last-run-log.txt
-
+          echo "Script exit code: $SCRIPT_EXIT_CODE" | tee -a data/usl/last-run-log.txt
           echo "$SCRIPT_EXIT_CODE" > data/usl/last-run-status.txt
+          exit "$SCRIPT_EXIT_CODE"
 
-          cat data/usl/last-run-log.txt
-
-          exit 0
-
-      - name: Commit data and debug log
+      - name: Commit validated data and run log
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add data/usl/current-standings.json data/usl/standings-history.csv data/usl/last-run-log.txt data/usl/last-run-status.txt data/usl/debug-opta-standings.json data/usl/debug-opta-matches.json data/usl/debug-team-translations.json data/usl/debug-discovered-endpoints.txt data/usl/debug-layout-tab.html data/usl/debug-main-page.html data/usl/debug-scripts.txt data/usl/debug-candidate-responses.txt
-          
+          git add data/usl/current-standings.json data/usl/standings-history.csv data/usl/last-run-log.txt data/usl/last-run-status.txt data/usl/debug-opta-standings.json data/usl/debug-opta-matches.json data/usl/debug-team-translations.json
+
           if git diff --staged --quiet; then
-            echo "No data or log changes to commit."
+            echo "No data changes to commit."
           else
-            git commit -m "Update USL standings data and debug log"
+            git commit -m "Update validated USL standings data"
             git push
           fi
-
-      - name: Fail workflow if script failed
-        shell: bash
-        run: |
-          SCRIPT_EXIT_CODE=$(cat data/usl/last-run-status.txt)
-
-          if [ "$SCRIPT_EXIT_CODE" != "0" ]; then
-            echo "USL standings script failed. See data/usl/last-run-log.txt for details."
-            exit "$SCRIPT_EXIT_CODE"
-          fi
-
-          echo "USL standings script completed successfully."

@@ -16,6 +16,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import time
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -134,15 +135,29 @@ def fetch_text(url: str) -> str:
         "Referer": SOURCE_URL,
     }
 
-    response = requests.get(url, headers=headers, timeout=30)
-    response.raise_for_status()
+    # The public feed occasionally times out or returns a transient HTTP error.
+    # Bound retries so a genuine outage still fails rather than publishing stale data.
+    attempts = 3
+    for attempt in range(1, attempts + 1):
+        try:
+            response = requests.get(url, headers=headers, timeout=(10, 30))
+            response.raise_for_status()
+            text = response.text or ""
+            if not text.strip():
+                raise RuntimeError("Empty feed response")
+            return text
+        except requests.HTTPError as exc:
+            if exc.response is None or exc.response.status_code not in {408, 429, 500, 502, 503, 504}:
+                raise
+            error = exc
+        except (requests.ConnectionError, requests.Timeout, RuntimeError) as exc:
+            error = exc
 
-    text = response.text or ""
-
-    if not text.strip():
-        raise RuntimeError(f"Empty response from {url}")
-
-    return text
+        if attempt == attempts:
+            raise error
+        delay = 2 ** attempt
+        print(f"[WARN] Feed attempt {attempt}/{attempts} failed ({type(error).__name__}); retrying in {delay}s.", flush=True)
+        time.sleep(delay)
 
 
 def ensure_list(value):
