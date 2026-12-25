@@ -2,7 +2,7 @@
 (async function(){
   const el=id=>document.getElementById(id);
   if(typeof d3==="undefined"){el("error").hidden=false;return}
-  const years=d3.range(2015,2027), partial=2026, initialYear=2025;
+  const years=d3.range(2016,2027), sourceYears=d3.range(2015,2027), partial=2026, initialYear=2025;
   const palette={normal:"#78b6ab",selected:"#176d69",partial:"#e5c78b",partialBorder:"#a9732d",missing:"#d4d4cc",rank:"#7faeaa",ingredient:"#6b5891"};
   const number=new Intl.NumberFormat("en-US",{maximumFractionDigits:4}),whole=new Intl.NumberFormat("en-US",{maximumFractionDigits:0});
   const precise=n=>n===null?"Not in source":Math.abs(n)>0&&Math.abs(n)<0.0001?n.toExponential(3):number.format(n);
@@ -71,7 +71,7 @@
     el("change").className="";
     if(selectedYear===partial){el("change").textContent="Not comparable";el("changeNote").textContent="2026 is incomplete at source release."}
     else if(prev===undefined){el("change").textContent="—";el("changeNote").textContent="No prior year in this snapshot."}
-    else{const delta=100*(total-prev)/prev;el("change").textContent=percentage(delta);el("change").className=delta>=0?"up":"down";el("changeNote").textContent=(total-prev>=0?"+":"")+whole.format(total-prev)+" lb vs. "+(selectedYear-1)}
+    else{const delta=100*(total-prev)/prev;el("change").textContent=percentage(delta);el("change").className=delta>=0?"up":"down";el("changeNote").textContent=(total-prev>=0?"+":"")+whole.format(total-prev)+" lb vs. "+(selectedYear-1)+(selectedYear===years[0]?" (comparison baseline only)":"")}
   }
   function renderTrend(){
     const data=years.map(year=>({year,value:totalByYear.get(year)}));
@@ -130,11 +130,12 @@
   }
   try {
     const csv=await d3.csv("data/mill/pounds-sold-2015-2026.csv");
-    rows=csv.map(r=>({name:r.ai_name,values:Object.fromEntries(years.map(y=>[y,r[y]===""?null:Number(r[y])]))}));
-    if(rows.length!==1061||new Set(rows.map(r=>r.name)).size!==1061||rows.some(r=>!r.name||years.some(y=>r.values[y]!==null&&!Number.isFinite(r.values[y]))))throw Error("Invalid MillPay file");
-    const totalRecords=d3.sum(rows,r=>years.filter(y=>r.values[y]!==null).length);
+    rows=csv.map(r=>({name:r.ai_name,values:Object.fromEntries(sourceYears.map(y=>[y,r[y]===""?null:Number(r[y])]))}));
+    if(rows.length!==1061||new Set(rows.map(r=>r.name)).size!==1061||rows.some(r=>!r.name||sourceYears.some(y=>r.values[y]!==null&&!Number.isFinite(r.values[y]))))throw Error("Invalid MillPay file");
+    const totalRecords=d3.sum(rows,r=>sourceYears.filter(y=>r.values[y]!==null).length);
     if(totalRecords!==10949)throw Error("Unexpected source record count");
-    for(const year of years){const valid=rows.filter(r=>r.values[year]!==null);totalByYear.set(year,d3.sum(valid,r=>r.values[year]));countByYear.set(year,valid.length)}
+    for(const year of sourceYears){const valid=rows.filter(r=>r.values[year]!==null);totalByYear.set(year,d3.sum(valid,r=>r.values[year]));countByYear.set(year,valid.length)}
+    rows=rows.filter(r=>years.some(y=>r.values[y]!==null));
     selectedIngredient=rows.filter(r=>r.values[initialYear]!==null).slice().sort((a,b)=>d3.descending(a.values[initialYear],b.values[initialYear]))[0].name;
     const yearSel=el("year");yearSel.replaceChildren(...years.slice().reverse().map(y=>new Option(titleYear(y),y)));yearSel.value=String(initialYear);
     populateIngredients();["year","rankLimit","ingredient","search"].forEach(id=>el(id).disabled=false);
