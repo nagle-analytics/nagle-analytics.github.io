@@ -12,3 +12,5 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(min-width:851px){.intro h1{font-size:clamp(42px,4.85vw,64px);max-width:1010px}.intro{padding-bottom:18px}.atlas{padding-top:23px}.metrics>div{padding-top:14px;padding-bottom:14px}.metrics{margin-bottom:17px}}
 @media(max-width:540px){.chart-card .axis text{font-size:14px}.chart-card .bar-label{font-size:14px}.map-label,.map-line{display:none}}
+
+.project-links{display:flex;gap:10px 24px;flex-wrap:wrap;align-items:center}.project-links a:last-child{font-weight:700}
