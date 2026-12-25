@@ -1,0 +1,1687 @@
+year,commodity,origin_group,origin,total,detected,none,unknown,one,two,three_plus,tolerance_eligible,tolerance_flag,nte,ot
+2020,ALOE VERA,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,ALOE VERA,Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,APPLE,Imported,Chile,1,0,1,0,0,0,0,0,0,0,0
+2020,APPLE,Imported,China (mainland),2,2,0,0,1,1,0,0,0,0,0
+2020,APPLE,Imported,New Zealand,1,1,0,0,0,1,0,0,0,0,0
+2020,APPLE,Other US / unspecified,United States (other / unspecified),53,46,7,0,4,12,30,0,0,0,0
+2020,APRICOT,California,California,33,31,2,0,0,5,26,0,0,0,0
+2020,APRICOT,Other US / unspecified,United States (other / unspecified),6,5,1,0,0,0,5,0,0,0,0
+2020,APRICOT,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,ARTICHOKE,California,California,5,3,2,0,1,1,1,0,0,0,0
+2020,ARTICHOKE,Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2020,ARTICHOKE,Other US / unspecified,United States (other / unspecified),4,1,3,0,0,1,0,0,0,0,0
+2020,ASPARAGUS,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,ASPARAGUS,Imported,Mexico,48,1,47,0,1,0,0,0,0,0,0
+2020,ASPARAGUS,Imported,Peru,4,1,3,0,1,0,0,0,0,0,0
+2020,AVOCADO,California,California,17,0,17,0,0,0,0,0,0,0,0
+2020,AVOCADO,Imported,Mexico,17,12,5,0,9,3,0,0,0,0,0
+2020,AVOCADO,Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,0,0,0,0
+2020,BANANA,Imported,Costa Rica,1,1,0,0,0,1,0,0,0,0,0
+2020,BANANA,Imported,Ecuador,10,10,0,0,0,4,6,0,0,0,0
+2020,BANANA,Imported,Guatemala,7,7,0,0,1,2,4,0,0,0,0
+2020,BANANA,Imported,Mexico,6,1,5,0,0,1,0,0,0,0,0
+2020,BANANA,Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2020,BASIL,Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2020,"BEAN, BROAD (ALL/UNSPEC)",Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,"BEANS (GREEN, STRING)",California,California,18,9,9,0,4,4,1,0,0,0,0
+2020,"BEANS (GREEN, STRING)",Imported,Mexico,25,14,11,0,6,3,5,0,0,0,0
+2020,"BEANS (GREEN, STRING)",Other US / unspecified,United States (other / unspecified),12,2,10,0,1,1,0,0,0,0,0
+2020,BEANS (SNAP),California,California,2,0,2,0,0,0,0,0,0,0,0
+2020,BEANS (SNAP),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,"BEETS, ROOTS",California,California,3,1,2,0,0,1,0,0,0,0,0
+2020,"BEETS, ROOTS",Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,"BEETS, ROOTS",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,"BEETS, TOPS",California,California,1,1,0,0,0,0,1,0,0,0,0
+2020,"BEETS, TOPS",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,BITTER MELON,Imported,Mexico,27,6,21,0,4,1,1,0,0,0,0
+2020,BITTER MELON,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2020,BLACKBERRY,California,California,3,2,1,0,1,0,1,0,0,0,0
+2020,BLACKBERRY,Imported,Mexico,25,23,2,0,6,9,8,0,0,0,0
+2020,BLACKBERRY,Other US / unspecified,United States (other / unspecified),7,3,4,0,0,1,2,0,0,0,0
+2020,BLUEBERRY,California,California,3,1,2,0,0,0,1,0,0,0,0
+2020,BLUEBERRY,Imported,Chile,2,1,1,0,1,0,0,0,0,0,0
+2020,BLUEBERRY,Imported,Mexico,6,6,0,0,0,1,5,0,0,0,0
+2020,BLUEBERRY,Imported,Peru,5,5,0,0,1,1,3,0,0,0,0
+2020,BLUEBERRY,Other US / unspecified,United States (other / unspecified),12,7,5,0,0,2,5,0,0,0,0
+2020,BOK CHOY,California,California,8,5,3,0,1,0,4,0,0,0,0
+2020,BOK CHOY,Imported,Mexico,8,7,1,0,2,1,4,0,0,0,0
+2020,BOK CHOY,Other US / unspecified,United States (other / unspecified),7,7,0,0,0,3,4,0,0,0,0
+2020,BOK CHOY,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,BROCCOLI,California,California,19,3,16,0,3,0,0,0,0,0,0
+2020,BROCCOLI,Imported,Mexico,8,4,4,0,1,3,0,0,0,0,0
+2020,BROCCOLI,Other US / unspecified,United States (other / unspecified),33,15,18,0,11,1,3,0,0,0,0
+2020,BROCCOLI,Unknown,Unknown,2,2,0,0,1,0,1,0,0,0,0
+2020,BRUSSELS SPROUTS,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,BRUSSELS SPROUTS,Imported,Mexico,4,3,1,0,0,1,2,0,0,0,0
+2020,BRUSSELS SPROUTS,Other US / unspecified,United States (other / unspecified),7,6,1,0,2,0,4,0,0,0,0
+2020,CABBAGE,California,California,4,1,3,0,1,0,0,0,0,0,0
+2020,CABBAGE,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,CABBAGE,Other US / unspecified,United States (other / unspecified),10,4,6,0,3,1,0,0,0,0,0
+2020,CACTUS PADS,California,California,2,1,1,0,0,1,0,0,0,0,0
+2020,CACTUS PADS,Imported,Mexico,19,10,9,0,5,2,3,0,0,0,0
+2020,CACTUS PEAR,Imported,Mexico,9,6,3,0,4,1,1,0,0,0,0
+2020,CANTALOUPE,California,California,5,3,2,0,1,2,0,0,0,0,0
+2020,CANTALOUPE,Imported,Guatemala,2,2,0,0,0,0,2,0,0,0,0
+2020,CANTALOUPE,Imported,Honduras,2,2,0,0,1,1,0,0,0,0,0
+2020,CANTALOUPE,Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2020,CANTALOUPE,Other US / unspecified,United States (other / unspecified),10,4,6,0,2,0,2,0,0,0,0
+2020,CARAMBOLA,Imported,Taiwan,1,1,0,0,0,0,1,0,0,0,0
+2020,CARROTS,California,California,22,14,8,0,5,2,7,0,0,0,0
+2020,CARROTS,Imported,Canada,1,0,1,0,0,0,0,0,0,0,0
+2020,CARROTS,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,CARROTS,Other US / unspecified,United States (other / unspecified),14,10,4,0,5,3,2,0,0,0,0
+2020,CASSIA,Imported,Costa Rica,1,0,1,0,0,0,0,0,0,0,0
+2020,CAULIFLOWER,California,California,20,1,19,0,1,0,0,0,0,0,0
+2020,CAULIFLOWER,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,CAULIFLOWER,Other US / unspecified,United States (other / unspecified),22,7,15,0,6,1,0,0,0,0,0
+2020,CELERY,California,California,31,24,7,0,6,3,15,0,0,0,0
+2020,CELERY,Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,CELERY,Other US / unspecified,United States (other / unspecified),30,26,4,0,3,6,17,0,0,0,0
+2020,CELERY,Unknown,Unknown,1,1,0,0,0,1,0,0,0,0,0
+2020,CHAYOTE (FRUIT),Imported,Costa Rica,5,3,2,0,1,0,2,0,0,0,0
+2020,CHAYOTE (FRUIT),Imported,Mexico,79,16,63,0,10,5,1,0,0,0,0
+2020,CHERRY,California,California,5,5,0,0,0,0,5,0,0,0,0
+2020,CHERRY,Imported,Chile,1,1,0,0,0,0,1,0,0,0,0
+2020,CHERRY,Other US / unspecified,United States (other / unspecified),12,12,0,0,0,1,11,0,0,0,0
+2020,CHINESE CABBAGE,California,California,3,2,1,0,1,0,1,0,0,0,0
+2020,CHINESE CABBAGE,Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,0,0,0,0
+2020,CHINESE OKRA,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,CHINESE RADISH/DAIKON RADISH),California,California,2,1,1,0,1,0,0,0,0,0,0
+2020,CHINESE RADISH/DAIKON RADISH),Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,CHINESE RADISH/DAIKON RADISH),Other US / unspecified,United States (other / unspecified),4,2,2,0,1,0,1,0,0,0,0
+2020,CILANTRO,California,California,1,1,0,0,1,0,0,0,0,0,0
+2020,CILANTRO,Other US / unspecified,United States (other / unspecified),5,3,2,0,2,1,0,0,0,0,0
+2020,CITRON (CITRUS),Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2020,COCONUT,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,COCONUT,Imported,Vietnam,1,0,1,0,0,0,0,0,0,0,0
+2020,COLLARDS,California,California,3,3,0,0,0,0,3,0,0,0,0
+2020,COLLARDS,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,"CORN, SWEET",California,California,8,0,8,0,0,0,0,0,0,0,0
+2020,"CORN, SWEET",Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,"CORN, SWEET",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,CRANBERRY,Other US / unspecified,United States (other / unspecified),4,2,2,0,2,0,0,0,0,0,0
+2020,CUCUMBER (ALL),California,California,4,2,2,0,1,1,0,0,0,0,0
+2020,CUCUMBER (ALL),Imported,Canada,1,0,1,0,0,0,0,0,0,0,0
+2020,CUCUMBER (ALL),Imported,Mexico,46,39,7,0,8,16,15,0,0,0,0
+2020,CUCUMBER (ALL),Other US / unspecified,United States (other / unspecified),3,2,1,0,1,0,1,0,0,0,0
+2020,CULANTRO,Imported,Costa Rica,1,1,0,0,0,0,1,0,0,0,0
+2020,CURRANT,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2020,DANDELION,California,California,1,1,0,0,0,1,0,0,0,0,0
+2020,DATE,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,DATE,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,DRAGONFRUIT,Imported,Ecuador,7,5,2,0,1,1,3,0,0,0,0
+2020,DRAGONFRUIT,Imported,Vietnam,4,3,1,0,2,0,1,0,0,0,0
+2020,DRAGONFRUIT,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2020,DRAGONFRUIT,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2020,DURIAN,Imported,Thailand,1,1,0,0,0,1,0,0,0,0,0
+2020,EGGPLANT,California,California,9,1,8,0,1,0,0,0,0,0,0
+2020,EGGPLANT,Imported,Mexico,14,8,6,0,4,3,1,0,0,0,0
+2020,EGGPLANT,Imported,Netherlands,1,0,1,0,0,0,0,0,0,0,0
+2020,EGGPLANT,Other US / unspecified,United States (other / unspecified),5,4,1,0,3,1,0,0,0,0,0
+2020,ENDIVE (ESCAROLE),California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,FENNEL (SWEET OR FLORENCE),Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,FIG,California,California,6,0,6,0,0,0,0,0,0,0,0
+2020,FIG,Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2020,FIG,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,FIG,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2020,GAI CHOY,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,GAI CHOY,Imported,Mexico,2,2,0,0,0,1,1,0,0,0,0
+2020,GAI LON,California,California,1,1,0,0,0,0,1,0,0,0,0
+2020,GAI LON,Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2020,GAI LON,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2020,GAI LON,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,GARBANZOS (FRESH),Imported,Mexico,2,1,1,0,0,0,1,0,0,0,0
+2020,GARLIC,California,California,5,0,5,0,0,0,0,0,0,0,0
+2020,GARLIC,Imported,China (mainland),4,0,4,0,0,0,0,0,0,0,0
+2020,GARLIC,Imported,Spain,2,0,2,0,0,0,0,0,0,0,0
+2020,GINGER ROOT,Imported,Brazil,2,0,2,0,0,0,0,0,0,0,0
+2020,GINGER ROOT,Imported,China (mainland),17,8,9,0,4,2,2,0,0,0,0
+2020,GINGER ROOT,Imported,Peru,3,1,2,0,1,0,0,0,0,0,0
+2020,GINGER ROOT,Imported,Thailand,1,0,1,0,0,0,0,0,0,0,0
+2020,GRAPE LEAVES,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2020,GRAPEFRUIT,California,California,19,18,1,0,1,6,11,0,0,0,0
+2020,GRAPEFRUIT,Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,GRAPEFRUIT,Other US / unspecified,United States (other / unspecified),17,16,1,0,1,2,13,0,0,0,0
+2020,GRAPES (ALL),California,California,48,38,10,0,1,6,31,0,0,0,0
+2020,GRAPES (ALL),Imported,Chile,9,9,0,0,1,0,8,0,0,0,0
+2020,GRAPES (ALL),Imported,Mexico,9,6,3,0,0,2,4,0,0,0,0
+2020,GRAPES (ALL),Imported,Peru,3,3,0,0,0,0,3,0,0,0,0
+2020,GRAPES (ALL),Imported,Spain,1,1,0,0,0,0,1,0,0,0,0
+2020,GRAPES (ALL),Other US / unspecified,United States (other / unspecified),30,28,2,0,1,3,24,0,0,0,0
+2020,GROUNDCHERRY,Imported,Colombia,1,1,0,0,1,0,0,0,0,0,0
+2020,GUAJE (LEGUMES),Imported,Mexico,3,3,0,0,0,0,3,0,0,0,0
+2020,GUAVA,Imported,Mexico,7,7,0,0,4,1,2,0,0,0,0
+2020,GUAVA,Other US / unspecified,United States (other / unspecified),3,3,0,0,3,0,0,0,0,0,0
+2020,GUAVA,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2020,"GUAVA, PINEAPPLE (FEIJOA)",Imported,Mexico,5,5,0,0,1,4,0,0,0,0,0
+2020,"GUAVA, PINEAPPLE (FEIJOA)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,HONEYDEW MELON,Imported,Guatemala,1,0,1,0,0,0,0,0,0,0,0
+2020,HONEYDEW MELON,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,HORSERADISH,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,HORSERADISH,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,HORSERADISH,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2020,JICAMA,California,California,1,1,0,0,1,0,0,0,0,0,0
+2020,JICAMA,Imported,Mexico,7,6,1,0,6,0,0,0,0,0,0
+2020,KALE,California,California,17,15,2,0,3,1,11,0,0,0,0
+2020,KALE,Imported,Mexico,5,5,0,0,3,0,2,0,0,0,0
+2020,KALE,Other US / unspecified,United States (other / unspecified),13,11,2,0,2,0,9,0,0,0,0
+2020,KALE,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,KIWI FRUIT,California,California,35,14,21,0,11,2,1,0,0,0,0
+2020,KIWI FRUIT,Imported,Chile,26,12,14,0,10,2,0,0,0,0,0
+2020,KIWI FRUIT,Imported,Greece,2,2,0,0,2,0,0,0,0,0,0
+2020,KIWI FRUIT,Imported,Italy,5,3,2,0,2,1,0,0,0,0,0
+2020,KIWI FRUIT,Imported,New Zealand,13,0,13,0,0,0,0,0,0,0,0
+2020,KIWI FRUIT,Other US / unspecified,United States (other / unspecified),12,3,9,0,3,0,0,0,0,0,0
+2020,KOHLRABI,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2020,LEEK,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,LEMON,California,California,33,32,1,0,1,2,29,0,0,0,0
+2020,LEMON,Imported,Chile,2,2,0,0,0,0,2,0,0,0,0
+2020,LEMON,Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,LEMON,Other US / unspecified,United States (other / unspecified),11,11,0,0,0,1,10,0,0,0,0
+2020,LEMON,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,LEMONGRASS,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,"LETTUCE, HEAD",California,California,9,4,5,0,2,0,2,0,0,0,0
+2020,"LETTUCE, HEAD",Other US / unspecified,United States (other / unspecified),4,1,3,0,1,0,0,0,0,0,0
+2020,"LETTUCE, LEAF",California,California,34,29,5,0,3,6,20,0,0,0,0
+2020,"LETTUCE, LEAF",Other US / unspecified,United States (other / unspecified),14,12,2,0,1,5,6,0,0,0,0
+2020,LIME (ALL),California,California,3,3,0,0,1,1,1,0,0,0,0
+2020,LIME (ALL),Imported,Mexico,32,27,5,0,10,14,3,0,0,0,0
+2020,LIME (ALL),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,LONGAN,Imported,Vietnam,4,4,0,0,0,0,4,0,0,0,0
+2020,LONGAN,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,LOTUS ROOT,Imported,China (mainland),1,0,1,0,0,0,0,0,0,0,0
+2020,LYCHEE,Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2020,MALABAR SPINACH,California,California,1,1,0,0,0,0,1,0,0,0,0
+2020,MAMEY,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,MANGO,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,MANGO,Imported,Brazil,4,3,1,0,1,2,0,0,0,0,0
+2020,MANGO,Imported,Ecuador,5,4,1,0,4,0,0,0,0,0,0
+2020,MANGO,Imported,Haiti,1,0,1,0,0,0,0,0,0,0,0
+2020,MANGO,Imported,Mexico,26,2,24,0,2,0,0,0,0,0,0
+2020,MANGO,Imported,Peru,9,7,2,0,7,0,0,0,0,0,0
+2020,MANGOSTEEN,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,MANIOC (CASSAVA),Imported,Costa Rica,6,0,6,0,0,0,0,0,0,0,0
+2020,MELONS (ALL),California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,MELONS (ALL),Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,MELONS (ALL),Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2020,MINT,Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2020,MUSHROOMS,California,California,8,6,2,0,2,4,0,0,0,0,0
+2020,MUSHROOMS,Imported,Canada,3,0,3,0,0,0,0,0,0,0,0
+2020,MUSHROOMS,Imported,China (mainland),1,0,1,0,0,0,0,0,0,0,0
+2020,MUSHROOMS,Imported,Korea,1,0,1,0,0,0,0,0,0,0,0
+2020,MUSHROOMS,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,MUSHROOMS,Other US / unspecified,United States (other / unspecified),6,2,4,0,1,1,0,0,0,0,0
+2020,MUSKMELON,California,California,2,1,1,0,0,1,0,0,0,0,0
+2020,MUSKMELON,Imported,Dominican Republic,1,0,1,0,0,0,0,0,0,0,0
+2020,MUSKMELON,Imported,Mexico,3,3,0,0,1,2,0,0,0,0,0
+2020,MUSTARD GREENS,California,California,27,20,7,0,8,5,7,0,0,0,0
+2020,MUSTARD GREENS,Imported,Mexico,5,5,0,0,1,0,4,0,0,0,0
+2020,MUSTARD GREENS,Other US / unspecified,United States (other / unspecified),7,5,2,0,2,3,0,0,0,0,0
+2020,"MUSTARD, CHINESE",California,California,1,1,0,0,0,0,1,0,0,0,0
+2020,NECTARINE,California,California,28,26,2,0,4,4,18,0,0,0,0
+2020,NECTARINE,Other US / unspecified,United States (other / unspecified),14,10,4,0,0,2,8,0,0,0,0
+2020,OKRA,Imported,Honduras,4,3,1,0,0,1,2,0,0,0,0
+2020,OKRA,Imported,Nicaragua,1,1,0,0,1,0,0,0,0,0,0
+2020,ONION (DRY BULB),California,California,7,1,6,0,1,0,0,0,0,0,0
+2020,ONION (DRY BULB),Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2020,ONION (DRY BULB),Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2020,ONION (DRY BULB),Other US / unspecified,United States (other / unspecified),9,0,9,0,0,0,0,0,0,0,0
+2020,ONIONS (GREEN),California,California,1,1,0,0,1,0,0,0,0,0,0
+2020,ONIONS (GREEN),Imported,Mexico,16,13,3,0,6,4,3,0,0,0,0
+2020,ORANGE (ALL),California,California,52,49,3,0,1,18,30,0,0,0,0
+2020,ORANGE (ALL),Imported,Australia,4,4,0,0,0,2,2,0,0,0,0
+2020,ORANGE (ALL),Imported,Chile,5,5,0,0,0,0,5,0,0,0,0
+2020,ORANGE (ALL),Imported,Mexico,4,1,3,0,0,0,1,0,0,0,0
+2020,ORANGE (ALL),Imported,Peru,1,1,0,0,0,0,1,0,0,0,0
+2020,ORANGE (ALL),Other US / unspecified,United States (other / unspecified),23,22,1,0,0,9,13,0,0,0,0
+2020,PAPAYA,Imported,Brazil,2,1,1,0,1,0,0,0,0,0,0
+2020,PAPAYA,Imported,Guatemala,1,1,0,0,0,0,1,0,0,0,0
+2020,PAPAYA,Imported,Mexico,45,38,7,0,13,15,10,0,0,0,0
+2020,PAPAYA,Other US / unspecified,United States (other / unspecified),6,4,2,0,2,2,0,0,0,0,0
+2020,"PEA, SNOW",Imported,Peru,2,2,0,0,1,0,1,0,0,0,0
+2020,PEACH,California,California,45,42,3,0,13,10,19,0,0,0,0
+2020,PEACH,Imported,Chile,8,8,0,0,0,3,5,0,0,0,0
+2020,PEACH,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,PEACH,Other US / unspecified,United States (other / unspecified),12,10,2,0,4,2,4,0,0,0,0
+2020,PEAR,California,California,6,3,3,0,2,0,1,0,0,0,0
+2020,PEAR,Imported,China (mainland),2,1,1,0,1,0,0,0,0,0,0
+2020,PEAR,Other US / unspecified,United States (other / unspecified),15,14,1,0,1,1,12,0,0,0,0
+2020,"PEAR, ASIAN",California,California,2,2,0,0,2,0,0,0,0,0,0
+2020,"PEAR, ASIAN",Imported,Chile,3,3,0,0,2,0,1,0,0,0,0
+2020,"PEAR, ASIAN",Imported,China (mainland),13,9,4,0,6,2,1,0,0,0,0
+2020,"PEAR, ASIAN",Imported,Korea,3,1,2,0,1,0,0,0,0,0,0
+2020,"PEAR, ASIAN",Other US / unspecified,United States (other / unspecified),2,2,0,0,0,0,2,0,0,0,0
+2020,PEAS (ALL),California,California,2,0,2,0,0,0,0,0,0,0,0
+2020,PEAS (ALL),Imported,Guatemala,9,7,2,0,4,2,1,0,0,0,0
+2020,PEAS (ALL),Imported,Mexico,3,3,0,0,1,1,1,0,0,0,0
+2020,PEAS (ALL),Imported,Peru,2,2,0,0,0,0,2,0,0,0,0
+2020,PEAS (ALL),Other US / unspecified,United States (other / unspecified),4,1,3,0,0,0,1,0,0,0,0
+2020,PEPPERS (CHILI TYPE),California,California,9,3,6,0,2,0,1,0,0,0,0
+2020,PEPPERS (CHILI TYPE),Imported,Dominican Republic,1,0,1,0,0,0,0,0,0,0,0
+2020,PEPPERS (CHILI TYPE),Imported,Mexico,83,70,13,0,13,12,45,0,0,0,0
+2020,PEPPERS (CHILI TYPE),Other US / unspecified,United States (other / unspecified),10,6,4,0,4,0,2,0,0,0,0
+2020,PEPPERS (NON-CHILI TYPE),California,California,29,20,9,0,7,2,11,0,0,0,0
+2020,PEPPERS (NON-CHILI TYPE),Imported,Canada,3,1,2,0,1,0,0,0,0,0,0
+2020,PEPPERS (NON-CHILI TYPE),Imported,Mexico,41,32,9,0,1,3,28,0,0,0,0
+2020,PEPPERS (NON-CHILI TYPE),Imported,Netherlands,1,0,1,0,0,0,0,0,0,0,0
+2020,PEPPERS (NON-CHILI TYPE),Other US / unspecified,United States (other / unspecified),27,22,5,0,9,5,8,0,0,0,0
+2020,PERSIMMON,California,California,7,1,6,0,1,0,0,0,0,0,0
+2020,PERSIMMON,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,PINEAPPLE,Imported,Costa Rica,38,36,2,0,20,14,2,0,0,0,0
+2020,PINEAPPLE,Imported,Ecuador,1,1,0,0,0,1,0,0,0,0,0
+2020,PINEAPPLE,Imported,Mexico,6,5,1,0,3,2,0,0,0,0,0
+2020,PINEAPPLE,Other US / unspecified,United States (other / unspecified),3,3,0,0,0,3,0,0,0,0,0
+2020,PINEAPPLE,Unknown,Unknown,1,1,0,0,1,0,0,0,0,0,0
+2020,PLANTAIN,Imported,Ecuador,1,1,0,0,0,1,0,0,0,0,0
+2020,PLANTAIN,Imported,Guatemala,4,4,0,0,0,1,3,0,0,0,0
+2020,PLANTAIN,Imported,Nicaragua,1,1,0,0,0,1,0,0,0,0,0
+2020,PLUM,California,California,34,26,8,0,16,5,5,0,0,0,0
+2020,PLUM,Imported,Chile,1,1,0,0,1,0,0,0,0,0,0
+2020,PLUM,Other US / unspecified,United States (other / unspecified),22,19,3,0,12,5,2,0,0,0,0
+2020,PLUOT,California,California,5,2,3,0,1,1,0,0,0,0,0
+2020,PLUOT,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2020,POMEGRANATE,California,California,2,2,0,0,0,0,2,0,0,0,0
+2020,POMELO,California,California,1,1,0,0,0,1,0,0,0,0,0
+2020,POTATO (ALL),California,California,5,3,2,0,2,1,0,0,0,0,0
+2020,POTATO (ALL),Imported,Canada,1,1,0,0,0,0,1,0,0,0,0
+2020,POTATO (ALL),Other US / unspecified,United States (other / unspecified),20,20,0,0,9,6,5,0,0,0,0
+2020,PURSLANE,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,QUINCE,California,California,2,1,1,0,1,0,0,0,0,0,0
+2020,QUINCE,Imported,Chile,1,1,0,0,1,0,0,0,0,0,0
+2020,RADICCHIO,California,California,2,1,1,0,1,0,0,0,0,0,0
+2020,RADISH,California,California,4,3,1,0,1,0,2,0,0,0,0
+2020,RADISH,Imported,Mexico,12,8,4,0,5,3,0,0,0,0,0
+2020,RADISH,Other US / unspecified,United States (other / unspecified),4,3,1,0,1,0,2,0,0,0,0
+2020,RADISH TOPS,California,California,2,1,1,0,0,0,1,0,0,0,0
+2020,RADISH TOPS,Imported,Mexico,7,5,2,0,3,0,2,0,0,0,0
+2020,RADISH TOPS,Other US / unspecified,United States (other / unspecified),2,2,0,0,1,0,1,0,0,0,0
+2020,RAMBUTAN,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,RASPBERRY,California,California,5,3,2,0,1,0,2,0,0,0,0
+2020,RASPBERRY,Imported,Mexico,13,10,3,0,3,3,4,0,0,0,0
+2020,RASPBERRY,Other US / unspecified,United States (other / unspecified),9,5,4,0,1,0,4,0,0,0,0
+2020,RHUBARB,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,RUTABAGA,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,SPINACH,California,California,25,22,3,0,3,4,15,0,0,0,0
+2020,SPINACH,Imported,Mexico,5,3,2,0,0,0,3,0,0,0,0
+2020,SPINACH,Other US / unspecified,United States (other / unspecified),33,32,1,0,3,4,25,0,0,0,0
+2020,SQUASH (SUMMER),California,California,8,0,8,0,0,0,0,0,0,0,0
+2020,SQUASH (SUMMER),Imported,Mexico,32,16,16,0,8,4,4,0,0,0,0
+2020,SQUASH (SUMMER),Other US / unspecified,United States (other / unspecified),7,3,4,0,3,0,0,0,0,0,0
+2020,SQUASH (SUMMER),Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2020,SQUASH (WINTER),California,California,7,1,6,0,1,0,0,0,0,0,0
+2020,SQUASH (WINTER),Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2020,SQUASH (WINTER),Other US / unspecified,United States (other / unspecified),3,1,2,0,1,0,0,0,0,0,0
+2020,SQUASH (WINTER),Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2020,STRAWBERRY,California,California,33,30,3,0,0,0,30,0,0,0,0
+2020,STRAWBERRY,Imported,Mexico,6,5,1,0,2,1,2,0,0,0,0
+2020,STRAWBERRY,Other US / unspecified,United States (other / unspecified),47,43,4,0,1,2,40,0,0,0,0
+2020,SWEET POTATO,California,California,5,1,4,0,1,0,0,0,0,0,0
+2020,SWEET POTATO,Other US / unspecified,United States (other / unspecified),16,0,16,0,0,0,0,0,0,0,0
+2020,SWISS CHARD,California,California,14,13,1,0,2,0,11,0,0,0,0
+2020,SWISS CHARD,Other US / unspecified,United States (other / unspecified),10,8,2,0,2,0,6,0,0,0,0
+2020,TANGELO,California,California,2,2,0,0,0,1,1,0,0,0,0
+2020,TANGELO,Imported,Peru,1,1,0,0,0,0,1,0,0,0,0
+2020,TANGERINE (ALL),California,California,53,52,1,0,3,6,43,0,0,0,0
+2020,TANGERINE (ALL),Imported,Australia,1,1,0,0,0,0,1,0,0,0,0
+2020,TANGERINE (ALL),Imported,Chile,5,5,0,0,0,0,5,0,0,0,0
+2020,TANGERINE (ALL),Imported,Israel,1,1,0,0,0,0,1,0,0,0,0
+2020,TANGERINE (ALL),Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2020,TANGERINE (ALL),Imported,Peru,5,5,0,0,0,2,3,0,0,0,0
+2020,TANGERINE (ALL),Other US / unspecified,United States (other / unspecified),10,10,0,0,1,3,6,0,0,0,0
+2020,TANGERINE (ALL),Unknown,Unknown,2,2,0,0,0,0,2,0,0,0,0
+2020,TARO,Imported,China (mainland),3,0,3,0,0,0,0,0,0,0,0
+2020,TARO,Imported,Costa Rica,2,1,1,0,1,0,0,0,0,0,0
+2020,TARO,Imported,Ecuador,1,0,1,0,0,0,0,0,0,0,0
+2020,TARRAGON,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2020,TEJOCOTE,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2020,TOMATILLO,California,California,1,0,1,0,0,0,0,0,0,0,0
+2020,TOMATILLO,Imported,Mexico,89,22,67,0,18,2,2,0,0,0,0
+2020,TOMATILLO,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,TOMATILLO,Unknown,Unknown,1,1,0,0,1,0,0,0,0,0,0
+2020,TOMATO,California,California,9,6,3,0,2,1,3,0,0,0,0
+2020,TOMATO,Imported,Mexico,56,43,13,0,8,14,21,0,0,0,0
+2020,TOMATO,Other US / unspecified,United States (other / unspecified),6,4,2,0,2,2,0,0,0,0,0
+2020,TURMERIC,Imported,Fiji,2,0,2,0,0,0,0,0,0,0,0
+2020,TURMERIC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,TURNIP (ROOTS),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,TURNIP GREENS,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2020,WATER CHESTNUT,Imported,China (mainland),1,0,1,0,0,0,0,0,0,0,0
+2020,WATERMELONS,California,California,1,1,0,0,1,0,0,0,0,0,0
+2020,WATERMELONS,Imported,Mexico,3,3,0,0,1,0,2,0,0,0,0
+2020,WATERMELONS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2020,YAUTIA (ROOT CROP),Imported,Ecuador,1,0,1,0,0,0,0,0,0,0,0
+2021,ALOE VERA,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2021,APPLE,California,California,2,1,1,0,0,0,1,0,0,0,0
+2021,APPLE,Other US / unspecified,United States (other / unspecified),29,25,4,0,4,1,20,0,0,0,0
+2021,APRICOT,California,California,11,9,2,0,3,0,6,0,0,0,0
+2021,APRICOT,Other US / unspecified,United States (other / unspecified),4,4,0,0,0,1,3,0,0,0,0
+2021,ARTICHOKE (GLOBE),California,California,5,4,1,0,1,0,3,0,0,0,0
+2021,ARTICHOKE (GLOBE),Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2021,ARTICHOKE (GLOBE),Other US / unspecified,United States (other / unspecified),11,2,9,0,0,0,2,0,0,0,0
+2021,ASPARAGUS,California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,ASPARAGUS,Imported,Mexico,26,1,25,0,1,0,0,0,0,0,0
+2021,ASPARAGUS,Imported,Peru,2,0,2,0,0,0,0,0,0,0,0
+2021,ASPARAGUS,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,AVOCADO,California,California,31,0,31,0,0,0,0,0,0,0,0
+2021,AVOCADO,Imported,Colombia,1,0,1,0,0,0,0,0,0,0,0
+2021,AVOCADO,Imported,Dominican Republic,1,0,1,0,0,0,0,0,0,0,0
+2021,AVOCADO,Imported,Mexico,60,33,27,0,22,8,3,0,0,0,0
+2021,AVOCADO,Imported,Peru,3,1,2,0,1,0,0,0,0,0,0
+2021,AVOCADO,Other US / unspecified,United States (other / unspecified),18,0,18,0,0,0,0,0,0,0,0
+2021,BANANA,Imported,Ecuador,4,4,0,0,0,2,2,0,0,0,0
+2021,BANANA,Imported,Guatemala,1,1,0,0,0,0,1,0,0,0,0
+2021,BANANA,Imported,Mexico,6,0,6,0,0,0,0,0,0,0,0
+2021,BANANA,Imported,Peru,2,1,1,0,1,0,0,0,0,0,0
+2021,"BASIL (BUSH, GARDEN, SWEET)",Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2021,"BEAN SPROUTS, MUNG (CHINESE BEAN SPROUTS)",California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,"BEAN, BROAD (FAVA, HORSE BEAN) (ALL/UNSPEC)",Imported,Mexico,4,2,2,0,1,1,0,0,0,0,0
+2021,"BEANS (GREEN, STRING, SNAP)",California,California,14,6,8,0,2,2,2,0,0,0,0
+2021,"BEANS (GREEN, STRING, SNAP)",Imported,Mexico,72,45,27,0,22,16,7,0,0,0,0
+2021,"BEANS (GREEN, STRING, SNAP)",Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2021,"BEANS (GREEN, STRING, SNAP)",Other US / unspecified,United States (other / unspecified),19,12,7,0,6,4,2,0,0,0,0
+2021,"BEANS (GREEN, STRING, SNAP)",Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,BEANS (WAX),California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,BEANS (WAX),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,"BEANS, ASPARAGUS (YARD LONG BEAN)",California,California,2,1,1,0,1,0,0,0,0,0,0
+2021,"BEANS, ASPARAGUS (YARD LONG BEAN)",Imported,Mexico,15,12,3,0,0,2,10,0,0,0,0
+2021,"BEANS, ASPARAGUS (YARD LONG BEAN)",Other US / unspecified,United States (other / unspecified),3,1,2,0,0,1,0,0,0,0,0
+2021,"BEANS, SUCCULENT (ROMANO)",Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (LEAFY VEGETABLE)",California,California,2,2,0,0,0,0,2,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (LEAFY VEGETABLE)",Imported,Mexico,1,1,0,0,0,1,0,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (LEAFY VEGETABLE)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (ROOT CROP)",California,California,4,2,2,0,1,0,1,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (ROOT CROP)",Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2021,"BEETS, TABLE, RED, OR GARDEN (ROOT CROP)",Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,0,0,0,0
+2021,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",California,California,2,0,2,0,0,0,0,0,0,0,0
+2021,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",Imported,Mexico,4,4,0,0,1,2,1,0,0,0,0
+2021,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2021,BLACKBERRY,California,California,4,3,1,0,2,1,0,0,0,0,0
+2021,BLACKBERRY,Imported,Guatemala,1,1,0,0,0,1,0,0,0,0,0
+2021,BLACKBERRY,Imported,Mexico,18,14,4,0,2,1,11,0,0,0,0
+2021,BLACKBERRY,Other US / unspecified,United States (other / unspecified),34,20,14,0,7,3,10,0,0,0,0
+2021,BLUEBERRY,California,California,7,5,2,0,2,0,3,0,0,0,0
+2021,BLUEBERRY,Imported,Argentina,1,0,1,0,0,0,0,0,0,0,0
+2021,BLUEBERRY,Imported,Canada,6,6,0,0,0,1,5,0,0,0,0
+2021,BLUEBERRY,Imported,Chile,3,2,1,0,1,1,0,0,0,0,0
+2021,BLUEBERRY,Imported,Mexico,13,9,4,0,1,4,4,0,0,0,0
+2021,BLUEBERRY,Imported,Peru,17,14,3,0,0,4,10,0,0,0,0
+2021,BLUEBERRY,Other US / unspecified,United States (other / unspecified),40,23,17,0,7,2,14,0,0,0,0
+2021,BOK CHOY (WONG BOK),California,California,29,25,4,0,5,4,16,0,0,0,0
+2021,BOK CHOY (WONG BOK),Imported,Mexico,4,4,0,0,0,3,1,0,0,0,0
+2021,BOK CHOY (WONG BOK),Other US / unspecified,United States (other / unspecified),35,29,6,0,8,6,15,0,0,0,0
+2021,BOK CHOY (WONG BOK),Unknown,Unknown,1,1,0,0,1,0,0,0,0,0,0
+2021,BROCCOLI,California,California,11,0,11,0,0,0,0,0,0,0,0
+2021,BROCCOLI,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2021,BROCCOLI,Other US / unspecified,United States (other / unspecified),29,8,21,0,7,0,1,0,0,0,0
+2021,BROCCOLI,Unknown,Unknown,2,1,1,0,1,0,0,0,0,0,0
+2021,BRUSSELS SPROUTS,California,California,17,13,4,0,2,7,4,0,0,0,0
+2021,BRUSSELS SPROUTS,Imported,Mexico,8,7,1,0,3,2,2,0,0,0,0
+2021,BRUSSELS SPROUTS,Other US / unspecified,United States (other / unspecified),26,21,5,0,11,0,10,0,0,0,0
+2021,CABBAGE,California,California,13,4,9,0,3,1,0,0,0,0,0
+2021,CABBAGE,Other US / unspecified,United States (other / unspecified),22,8,14,0,6,2,0,0,0,0,0
+2021,CANTALOUPE,California,California,9,5,4,0,4,0,1,0,0,0,0
+2021,CANTALOUPE,Imported,Guatemala,1,1,0,0,0,0,1,0,0,0,0
+2021,CANTALOUPE,Imported,Honduras,2,1,1,0,0,1,0,0,0,0,0
+2021,CANTALOUPE,Other US / unspecified,United States (other / unspecified),6,4,2,0,2,2,0,0,0,0,0
+2021,"CARAMBOLA (JALEA, STARFRUIT)",Imported,Taiwan,1,1,0,0,0,0,1,0,0,0,0
+2021,"CARAMBOLA (JALEA, STARFRUIT)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,CARROTS (ROOT CROP),California,California,9,7,2,0,3,1,3,0,0,0,0
+2021,CARROTS (ROOT CROP),Imported,Canada,2,0,2,0,0,0,0,0,0,0,0
+2021,CARROTS (ROOT CROP),Other US / unspecified,United States (other / unspecified),13,9,4,0,3,2,4,0,0,0,0
+2021,CAULIFLOWER,California,California,25,1,24,0,1,0,0,0,0,0,0
+2021,CAULIFLOWER,Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2021,CAULIFLOWER,Other US / unspecified,United States (other / unspecified),14,5,9,0,5,0,0,0,0,0,0
+2021,CELERIAC (CELERY ROOT),Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2021,CELERY,California,California,20,19,1,0,5,3,11,0,0,0,0
+2021,CELERY,Imported,Mexico,5,2,3,0,0,2,0,0,0,0,0
+2021,CELERY,Other US / unspecified,United States (other / unspecified),21,17,4,0,3,4,10,0,0,0,0
+2021,CELERY,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2021,CHAYOTE (CHRISTOPHENES),Imported,Costa Rica,1,0,1,0,0,0,0,0,0,0,0
+2021,CHAYOTE (CHRISTOPHENES),Imported,Mexico,67,14,53,0,7,4,3,0,0,0,0
+2021,CHAYOTE (CHRISTOPHENES),Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,CHERRY,California,California,5,4,1,0,0,1,3,0,0,0,0
+2021,CHERRY,Imported,Chile,1,1,0,0,0,1,0,0,0,0,0
+2021,CHERRY,Other US / unspecified,United States (other / unspecified),10,10,0,0,1,0,9,0,0,0,0
+2021,"CHINESE AMARANTH (CHINESE SPINACH, TAMPALA, YIN CHOY)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2021,"CHINESE CABBAGE (NAPPA, WON BOK, CELERY CABBAGE)",California,California,2,1,1,0,1,0,0,0,0,0,0
+2021,"CHINESE CABBAGE (NAPPA, WON BOK, CELERY CABBAGE)",Imported,Mexico,4,1,3,0,0,0,1,0,0,0,0
+2021,"CHINESE CABBAGE (NAPPA, WON BOK, CELERY CABBAGE)",Other US / unspecified,United States (other / unspecified),3,1,2,0,1,0,0,0,0,0,0
+2021,"CHINESE RADISH/DAIKON (LOBOK, JAPANESE RADISH)",California,California,2,1,1,0,1,0,0,0,0,0,0
+2021,"CHINESE RADISH/DAIKON (LOBOK, JAPANESE RADISH)",Other US / unspecified,United States (other / unspecified),5,2,3,0,2,0,0,0,0,0,0
+2021,CHIVE (SIBERICUM),Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2021,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",California,California,2,2,0,0,1,1,0,0,0,0,0
+2021,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2021,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",Other US / unspecified,United States (other / unspecified),4,4,0,0,1,2,1,0,0,0,0
+2021,CITRUS HYBRIDS OTHER THAN TANGELO,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2021,COCONUT (SUBTROPICAL AND TROPICAL FRUIT),Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2021,COCONUT (SUBTROPICAL AND TROPICAL FRUIT),Imported,Thailand,1,0,1,0,0,0,0,0,0,0,0
+2021,COLLARDS,California,California,2,2,0,0,0,0,2,0,0,0,0
+2021,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",California,California,8,0,8,0,0,0,0,0,0,0,0
+2021,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2021,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,0,0,0,0
+2021,CRANBERRY (CRANBERRY BOGS),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,CUCUMBER (ALL),California,California,9,1,8,0,1,0,0,0,0,0,0
+2021,CUCUMBER (ALL),Imported,Mexico,56,51,5,0,12,17,22,0,0,0,0
+2021,CUCUMBER (ALL),Other US / unspecified,United States (other / unspecified),4,2,2,0,1,1,0,0,0,0,0
+2021,CUCUMBER (ALL),Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2021,CURRANT (RIBES SPECIES),Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2021,"DANDELION (CHINESE DANDELION, GOW GAY)",Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2021,DATE,California,California,2,0,2,0,0,0,0,0,0,0,0
+2021,DATE,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,"DRAGONFRUIT, PITAYAH, PITAHAY",Imported,Ecuador,6,3,3,0,1,1,1,0,0,0,0
+2021,"DRAGONFRUIT, PITAYAH, PITAHAY",Imported,Mexico,2,0,2,0,0,0,0,0,0,0,0
+2021,EGGPLANT,California,California,19,4,15,0,3,0,1,0,0,0,0
+2021,EGGPLANT,Imported,Mexico,18,12,6,0,5,5,2,0,0,0,0
+2021,EGGPLANT,Other US / unspecified,United States (other / unspecified),12,4,8,0,3,0,1,0,0,0,0
+2021,ENDIVE (ESCAROLE),California,California,2,0,2,0,0,0,0,0,0,0,0
+2021,FENNEL (SWEET OR FLORENCE),California,California,12,2,10,0,1,0,1,0,0,0,0
+2021,FENNEL (SWEET OR FLORENCE),Other US / unspecified,United States (other / unspecified),16,4,12,0,3,0,1,0,0,0,0
+2021,FIG,California,California,3,0,3,0,0,0,0,0,0,0,0
+2021,FIG,Imported,Mexico,2,1,1,0,0,1,0,0,0,0,0
+2021,FIG,Other US / unspecified,United States (other / unspecified),5,0,5,0,0,0,0,0,0,0,0
+2021,FIG,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,GAI LON,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2021,GALANGAL (ROOT),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,GARBANZOS (INCLUDING CHICK PEAS),California,California,5,0,5,0,0,0,0,0,0,0,0
+2021,GARBANZOS (INCLUDING CHICK PEAS),Imported,Mexico,5,1,4,0,1,0,0,0,0,0,0
+2021,GARLIC,California,California,7,0,7,0,0,0,0,0,0,0,0
+2021,GARLIC,Imported,Argentina,1,0,1,0,0,0,0,0,0,0,0
+2021,GARLIC,Imported,China (mainland),2,0,2,0,0,0,0,0,0,0,0
+2021,GARLIC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,GINGER ROOT,Imported,Brazil,1,0,1,0,0,0,0,0,0,0,0
+2021,GINGER ROOT,Imported,China (mainland),11,6,5,0,5,1,0,0,0,0,0
+2021,GINGER ROOT,Imported,Peru,2,0,2,0,0,0,0,0,0,0,0
+2021,GOURDS (ALL OR UNSPEC),Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2021,GRAPEFRUIT,California,California,47,46,1,0,3,21,22,0,0,0,0
+2021,GRAPEFRUIT,Imported,Mexico,12,7,5,0,2,0,5,0,0,0,0
+2021,GRAPEFRUIT,Other US / unspecified,United States (other / unspecified),30,25,5,0,2,8,15,0,0,0,0
+2021,GRAPEFRUIT,Unknown,Unknown,1,1,0,0,0,1,0,0,0,0,0
+2021,GRAPES,California,California,40,36,4,0,1,3,32,0,0,0,0
+2021,GRAPES,Imported,Chile,12,12,0,0,0,1,11,0,0,0,0
+2021,GRAPES,Imported,Mexico,9,5,4,0,1,0,4,0,0,0,0
+2021,GRAPES,Imported,Peru,5,5,0,0,1,2,2,0,0,0,0
+2021,GRAPES,Other US / unspecified,United States (other / unspecified),33,29,4,0,2,0,27,0,0,0,0
+2021,GUAVA (SUBTROPICAL AND TROPICAL FRUIT),California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,GUAVA (SUBTROPICAL AND TROPICAL FRUIT),Imported,Mexico,20,14,6,0,7,4,3,0,0,0,0
+2021,GUAVA (SUBTROPICAL AND TROPICAL FRUIT),Other US / unspecified,United States (other / unspecified),4,4,0,0,3,1,0,0,0,0,0
+2021,HONEYDEW AND/OR HONEY BALL MELONS,California,California,2,1,1,0,1,0,0,0,0,0,0
+2021,HONEYDEW AND/OR HONEY BALL MELONS,Other US / unspecified,United States (other / unspecified),3,1,2,0,0,1,0,0,0,0,0
+2021,"JICAMA (MEXICAN TURNUP, YAM BEAN)",Imported,Mexico,11,10,1,0,9,1,0,0,0,0,0
+2021,JUJUBE,California,California,2,0,2,0,0,0,0,0,0,0,0
+2021,KALE,California,California,16,13,3,0,5,1,7,0,0,0,0
+2021,KALE,Imported,Mexico,8,6,2,0,1,1,4,0,0,0,0
+2021,KALE,Other US / unspecified,United States (other / unspecified),29,22,7,0,4,2,16,0,0,0,0
+2021,KIWI FRUIT,California,California,18,9,9,0,8,1,0,0,0,0,0
+2021,KIWI FRUIT,Imported,Chile,8,7,1,0,5,1,1,0,0,0,0
+2021,KIWI FRUIT,Imported,Costa Rica,1,1,0,0,1,0,0,0,0,0,0
+2021,KIWI FRUIT,Imported,Greece,17,7,10,0,3,2,2,0,0,0,0
+2021,KIWI FRUIT,Imported,Italy,8,0,8,0,0,0,0,0,0,0,0
+2021,KIWI FRUIT,Imported,New Zealand,1,0,1,0,0,0,0,0,0,0,0
+2021,KIWI FRUIT,Other US / unspecified,United States (other / unspecified),10,4,6,0,4,0,0,0,0,0,0
+2021,KOHLRABI,California,California,3,0,3,0,0,0,0,0,0,0,0
+2021,KOHLRABI,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2021,KUMQUAT (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,LEEK,California,California,2,0,2,0,0,0,0,0,0,0,0
+2021,LEMON,California,California,26,24,2,0,0,4,20,0,0,0,0
+2021,LEMON,Imported,Chile,2,2,0,0,0,0,2,0,0,0,0
+2021,LEMON,Imported,Mexico,4,4,0,0,0,0,4,0,0,0,0
+2021,LEMON,Other US / unspecified,United States (other / unspecified),13,11,2,0,0,0,11,0,0,0,0
+2021,LEMONGRASS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,"LETTUCE, HEAD",California,California,19,11,8,0,5,1,5,0,0,0,0
+2021,"LETTUCE, HEAD",Other US / unspecified,United States (other / unspecified),25,16,9,0,5,6,5,0,0,0,0
+2021,"LETTUCE, HEAD",Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,"LETTUCE, LEAF",California,California,38,33,5,0,7,4,22,0,0,0,0
+2021,"LETTUCE, LEAF",Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2021,"LETTUCE, LEAF",Other US / unspecified,United States (other / unspecified),26,25,1,0,5,0,20,0,0,0,0
+2021,LIME (ALL),California,California,2,1,1,0,0,0,1,0,0,0,0
+2021,LIME (ALL),Imported,Mexico,35,26,9,0,13,7,6,0,0,0,0
+2021,LITCHI NUTS,Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2021,MALABAR NIGHTSHADE (MALABAR SPINACH),California,California,1,1,0,0,1,0,0,0,0,0,0
+2021,"MAMEY (MAMMEE APPLE, SOUTH AMERICAN APRICOT)",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,MANGO,Imported,Ecuador,7,2,5,0,2,0,0,0,0,0,0
+2021,MANGO,Imported,El Salvador,1,1,0,0,1,0,0,0,0,0,0
+2021,MANGO,Imported,Mexico,35,2,33,0,2,0,0,0,0,0,0
+2021,MANGO,Imported,Peru,7,5,2,0,5,0,0,0,0,0,0
+2021,MANGO,Imported,Vietnam,1,0,1,0,0,0,0,0,0,0,0
+2021,MANGO,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2021,MANIOC (CASSAVA),Imported,Costa Rica,2,0,2,0,0,0,0,0,0,0,0
+2021,MELONS (ALL OR UNSPEC),California,California,1,1,0,0,1,0,0,0,0,0,0
+2021,MELONS (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),4,4,0,0,3,1,0,0,0,0,0
+2021,MINT (ALL OR UNSPEC),Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2021,MUSHROOMS,California,California,15,8,7,0,6,1,1,0,0,0,0
+2021,MUSHROOMS,Imported,Canada,5,1,4,0,0,1,0,0,0,0,0
+2021,MUSHROOMS,Other US / unspecified,United States (other / unspecified),13,5,8,0,5,0,0,0,0,0,0
+2021,MUSKMELON,California,California,2,2,0,0,0,2,0,0,0,0,0
+2021,MUSKMELON,Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2021,"MUSTARD GREENS, (LEAFY VEGETABLE)",Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2021,"MUSTARD GREENS, (LEAFY VEGETABLE)",Other US / unspecified,United States (other / unspecified),2,2,0,0,1,0,1,0,0,0,0
+2021,NECTARINE,California,California,19,19,0,0,6,3,10,0,0,0,0
+2021,NECTARINE,Imported,Chile,3,3,0,0,0,0,3,0,0,0,0
+2021,NECTARINE,Other US / unspecified,United States (other / unspecified),11,11,0,0,5,1,5,0,0,0,0
+2021,OKRA (GUMBO),California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,OKRA (GUMBO),Imported,Honduras,4,2,2,0,1,0,1,0,0,0,0
+2021,OKRA (GUMBO),Imported,Nicaragua,1,1,0,0,1,0,0,0,0,0,0
+2021,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",California,California,28,4,24,0,4,0,0,0,0,0,0
+2021,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2021,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2021,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Other US / unspecified,United States (other / unspecified),50,2,48,0,2,0,0,0,0,0,0
+2021,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Unknown,Unknown,4,0,4,0,0,0,0,0,0,0,0
+2021,ONIONS (GREEN),California,California,2,1,1,0,1,0,0,0,0,0,0
+2021,ONIONS (GREEN),Imported,Mexico,30,21,9,0,10,7,4,0,0,0,0
+2021,ORANGES,California,California,58,56,2,0,0,25,31,0,0,0,0
+2021,ORANGES,Imported,Chile,1,1,0,0,0,0,1,0,0,0,0
+2021,ORANGES,Imported,Mexico,2,2,0,0,0,1,1,0,0,0,0
+2021,ORANGES,Other US / unspecified,United States (other / unspecified),15,14,1,0,0,8,6,0,0,0,0
+2021,ORANGES,Unknown,Unknown,3,1,2,0,0,0,1,0,0,0,0
+2021,PAPAYA,Imported,Brazil,2,1,1,0,1,0,0,0,0,0,0
+2021,PAPAYA,Imported,Guatemala,1,1,0,0,1,0,0,0,0,0,0
+2021,PAPAYA,Imported,Mexico,40,38,2,0,12,6,20,0,0,0,0
+2021,PAPAYA,Other US / unspecified,United States (other / unspecified),14,11,3,0,7,3,1,0,0,0,0
+2021,PARSLEY (LEAFY VEGETABLE),California,California,2,1,1,0,0,0,1,0,0,0,0
+2021,PARSLEY (LEAFY VEGETABLE),Other US / unspecified,United States (other / unspecified),3,3,0,0,2,0,1,0,0,0,0
+2021,PARSNIP,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,PEACH,California,California,66,61,5,0,11,12,38,0,0,0,0
+2021,PEACH,Imported,Canada,1,1,0,0,1,0,0,0,0,0,0
+2021,PEACH,Imported,Chile,2,2,0,0,0,1,1,0,0,0,0
+2021,PEACH,Other US / unspecified,United States (other / unspecified),27,27,0,0,3,9,15,0,0,0,0
+2021,PEAR,California,California,26,12,14,0,8,2,2,0,0,0,0
+2021,PEAR,Imported,Argentina,3,2,1,0,1,0,1,0,0,0,0
+2021,PEAR,Imported,Chile,2,2,0,0,0,0,2,0,0,0,0
+2021,PEAR,Imported,China (mainland),2,1,1,0,1,0,0,0,0,0,0
+2021,PEAR,Other US / unspecified,United States (other / unspecified),38,31,7,0,5,7,19,0,0,0,0
+2021,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",California,California,9,9,0,0,2,5,2,0,0,0,0
+2021,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Imported,Chile,2,2,0,0,0,2,0,0,0,0,0
+2021,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Imported,China (mainland),12,4,8,0,2,2,0,0,0,0,0
+2021,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Imported,Korea,1,1,0,0,1,0,0,0,0,0,0
+2021,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Other US / unspecified,United States (other / unspecified),13,11,2,0,2,2,7,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),California,California,4,0,4,0,0,0,0,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),Imported,Guatemala,6,2,4,0,0,1,1,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),Other US / unspecified,United States (other / unspecified),6,2,4,0,2,0,0,0,0,0,0
+2021,PEAS (ALL OR UNSPEC) (SEED & POD VEGETABLE),Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,PEPINO (MELON PEAR),Imported,Ecuador,1,1,0,0,0,1,0,0,0,0,0
+2021,PEPPERS (CHILI TYPE),California,California,6,3,3,0,3,0,0,0,0,0,0
+2021,PEPPERS (CHILI TYPE),Imported,Dominican Republic,1,1,0,0,0,0,1,0,0,0,0
+2021,PEPPERS (CHILI TYPE),Imported,Mexico,59,53,6,0,13,11,29,0,0,0,0
+2021,PEPPERS (CHILI TYPE),Other US / unspecified,United States (other / unspecified),6,1,5,0,0,1,0,0,0,0,0
+2021,PEPPERS (CHILI TYPE),Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,PEPPERS (NON-CHILI),California,California,24,18,6,0,6,1,11,0,0,0,0
+2021,PEPPERS (NON-CHILI),Imported,Canada,2,1,1,0,0,1,0,0,0,0,0
+2021,PEPPERS (NON-CHILI),Imported,Mexico,39,29,10,0,1,3,25,0,0,0,0
+2021,PEPPERS (NON-CHILI),Other US / unspecified,United States (other / unspecified),19,10,9,0,3,4,3,0,0,0,0
+2021,PERSIMMON,California,California,2,1,1,0,0,1,0,0,0,0,0
+2021,PERSIMMON,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,PINEAPPLE (FRESH MKT. PINEAPPLE),California,California,1,1,0,0,1,0,0,0,0,0,0
+2021,PINEAPPLE (FRESH MKT. PINEAPPLE),Imported,Canada,1,0,1,0,0,0,0,0,0,0,0
+2021,PINEAPPLE (FRESH MKT. PINEAPPLE),Imported,Costa Rica,16,14,2,0,6,4,4,0,0,0,0
+2021,PINEAPPLE (FRESH MKT. PINEAPPLE),Other US / unspecified,United States (other / unspecified),4,4,0,0,1,3,0,0,0,0,0
+2021,PLANTAIN,Imported,Guatemala,2,2,0,0,0,1,1,0,0,0,0
+2021,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),California,California,14,10,4,0,8,0,2,0,0,0,0
+2021,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),Imported,Chile,20,19,1,0,11,7,1,0,0,0,0
+2021,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),Other US / unspecified,United States (other / unspecified),8,6,2,0,3,1,2,0,0,0,0
+2021,PLUOT,California,California,3,0,3,0,0,0,0,0,0,0,0
+2021,POMEGRANATE (MISCELLANEOUS FRUIT),California,California,2,2,0,0,0,1,1,0,0,0,0
+2021,POMEGRANATE (MISCELLANEOUS FRUIT),Other US / unspecified,United States (other / unspecified),3,3,0,0,2,1,0,0,0,0,0
+2021,POMELO (SHADDOCK) (CITRUS GRANDIS),California,California,1,1,0,0,0,1,0,0,0,0,0
+2021,POMELO (SHADDOCK) (CITRUS GRANDIS),Imported,China (mainland),1,0,1,0,0,0,0,0,0,0,0
+2021,POMELO (SHADDOCK) (CITRUS GRANDIS),Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2021,"POTATO (WHITE, IRISH, RED, RUSSET)",California,California,11,9,2,0,6,2,1,0,0,0,0
+2021,"POTATO (WHITE, IRISH, RED, RUSSET)",Other US / unspecified,United States (other / unspecified),38,37,1,0,19,4,14,0,0,0,0
+2021,PRICKLYPEAR (CACTUS PEAR),Imported,Mexico,5,3,2,0,1,0,2,0,0,0,0
+2021,PRICKLYPEAR CACTUS PADS,Imported,Mexico,22,14,8,0,7,2,5,0,0,0,0
+2021,RADISH,California,California,7,5,2,0,1,1,3,0,0,0,0
+2021,RADISH,Imported,Mexico,6,4,2,0,3,1,0,0,0,0,0
+2021,RADISH,Other US / unspecified,United States (other / unspecified),10,8,2,0,2,5,1,0,0,0,0
+2021,RADISH TOPS,California,California,7,5,2,0,0,0,5,0,0,0,0
+2021,RADISH TOPS,Imported,Mexico,3,3,0,0,1,2,0,0,0,0,0
+2021,RADISH TOPS,Other US / unspecified,United States (other / unspecified),3,3,0,0,0,0,3,0,0,0,0
+2021,RASPBERRY (ALL OR UNSPEC),California,California,2,2,0,0,0,0,2,0,0,0,0
+2021,RASPBERRY (ALL OR UNSPEC),Imported,Mexico,10,7,3,0,1,3,3,0,0,0,0
+2021,RASPBERRY (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),9,7,2,0,3,1,3,0,0,0,0
+2021,RHUBARB,Imported,Netherlands,1,0,1,0,0,0,0,0,0,0,0
+2021,RHUBARB,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2021,"SHALLOT, ONIONS (SHALLOT)",California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,"SHALLOT, ONIONS (SHALLOT)",Imported,China (mainland),2,0,2,0,0,0,0,0,0,0,0
+2021,"SHALLOT, ONIONS (SHALLOT)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2021,SPEARMINT (FLAVORING AND SPICE CROP),California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,SPINACH,California,California,30,28,2,0,4,3,21,0,0,0,0
+2021,SPINACH,Imported,Mexico,2,2,0,0,0,1,1,0,0,0,0
+2021,SPINACH,Other US / unspecified,United States (other / unspecified),34,30,4,0,1,2,27,0,0,0,0
+2021,SQUASH (SUMMER),California,California,13,0,13,0,0,0,0,0,0,0,0
+2021,SQUASH (SUMMER),Imported,Mexico,45,25,20,0,13,9,3,0,0,0,0
+2021,SQUASH (SUMMER),Other US / unspecified,United States (other / unspecified),16,4,12,0,4,0,0,0,0,0,0
+2021,SQUASH (SUMMER),Unknown,Unknown,1,1,0,0,1,0,0,0,0,0,0
+2021,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",California,California,6,1,5,0,1,0,0,0,0,0,0
+2021,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",Imported,Mexico,11,6,5,0,5,1,0,0,0,0,0
+2021,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",Other US / unspecified,United States (other / unspecified),2,2,0,0,2,0,0,0,0,0,0
+2021,STRAWBERRY (ALL OR UNSPEC),California,California,63,61,2,0,3,1,57,0,0,0,0
+2021,STRAWBERRY (ALL OR UNSPEC),Imported,Canada,1,1,0,0,0,0,1,0,0,0,0
+2021,STRAWBERRY (ALL OR UNSPEC),Imported,Mexico,14,14,0,0,2,0,12,0,0,0,0
+2021,STRAWBERRY (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),64,54,10,0,3,2,49,0,0,0,0
+2021,SWEET POTATO,California,California,17,3,14,0,2,1,0,0,0,0,0
+2021,SWEET POTATO,Other US / unspecified,United States (other / unspecified),19,0,19,0,0,0,0,0,0,0,0
+2021,SWISS CHARD (SPINACH BEET),California,California,22,17,5,0,3,2,12,0,0,0,0
+2021,SWISS CHARD (SPINACH BEET),Imported,Mexico,2,1,1,0,0,1,0,0,0,0,0
+2021,SWISS CHARD (SPINACH BEET),Other US / unspecified,United States (other / unspecified),23,18,5,0,2,6,10,0,0,0,0
+2021,TANGELO,California,California,1,1,0,0,0,1,0,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",California,California,37,34,3,0,2,10,22,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Australia,1,1,0,0,0,1,0,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Chile,11,11,0,0,1,1,9,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Israel,1,1,0,0,0,0,1,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Peru,11,11,0,0,0,1,10,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Uruguay,2,2,0,0,0,1,1,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Other US / unspecified,United States (other / unspecified),13,12,1,0,5,2,5,0,0,0,0
+2021,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2021,"TARO (DASHEEN) (ROOT CROP) (WETLAND, UPLAND, ETC.)",Imported,Costa Rica,1,1,0,0,1,0,0,0,0,0,0
+2021,TEJOCOTE,Imported,Mexico,1,1,0,0,0,1,0,0,0,0,0
+2021,TOMATILLO,California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,TOMATILLO,Imported,Mexico,66,10,56,0,9,1,0,0,0,0,0
+2021,TOMATO,California,California,16,7,9,0,1,3,3,0,0,0,0
+2021,TOMATO,Imported,Mexico,49,29,20,0,15,3,11,0,0,0,0
+2021,TOMATO,Other US / unspecified,United States (other / unspecified),5,0,5,0,0,0,0,0,0,0,0
+2021,TURNIP GREENS,California,California,5,4,1,0,2,0,2,0,0,0,0
+2021,TURNIP GREENS,Other US / unspecified,United States (other / unspecified),3,1,2,0,0,1,0,0,0,0,0
+2021,TURNIP ROOTS,California,California,1,0,1,0,0,0,0,0,0,0,0
+2021,TURNIP ROOTS,Other US / unspecified,United States (other / unspecified),25,7,18,0,5,2,0,0,0,0,0
+2021,WATERMELONS,California,California,5,2,3,0,2,0,0,0,0,0,0
+2021,WATERMELONS,Imported,Mexico,22,12,10,0,8,4,0,0,0,0,0
+2021,WATERMELONS,Other US / unspecified,United States (other / unspecified),18,3,15,0,3,0,0,0,0,0,0
+2021,YAM LEAVES,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2021,"YAMS, TRUE (LISBON & WHITE YAM)",Imported,Costa Rica,1,1,0,0,1,0,0,0,0,0,0
+2021,YAUTIA (MALANGA) (ROOT CROP),Imported,Ecuador,1,1,0,0,1,0,0,0,0,0,0
+2021,YAUTIA (MALANGA) (ROOT CROP),Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2021,YUCA ROOT,Imported,Costa Rica,4,0,4,0,0,0,0,0,0,0,0
+2022,ALFALFA SPROUTS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,APPLE,California,California,4,2,2,0,1,1,0,0,0,0,0
+2022,APPLE,Imported,Chile,1,0,1,0,0,0,0,0,0,0,0
+2022,APPLE,Imported,China (mainland),1,1,0,0,0,0,1,0,0,0,0
+2022,APPLE,Imported,New Zealand,1,1,0,0,1,0,0,0,0,0,0
+2022,APPLE,Other US / unspecified,United States (other / unspecified),108,91,17,0,15,13,63,0,0,0,0
+2022,APRICOT,California,California,5,4,1,0,1,1,2,0,0,0,0
+2022,APRICOT,Other US / unspecified,United States (other / unspecified),7,3,4,0,1,1,1,0,0,0,0
+2022,ARRUGULA,California,California,1,1,0,0,0,0,1,0,0,0,0
+2022,ARRUGULA,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,ARRUGULA,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2022,ARTICHOKE (GLOBE),California,California,2,2,0,0,1,0,1,0,0,0,0
+2022,ARTICHOKE (GLOBE),Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,ARTICHOKE (GLOBE),Other US / unspecified,United States (other / unspecified),9,4,5,0,1,1,2,0,0,0,0
+2022,ASPARAGUS,California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,ASPARAGUS,Imported,Mexico,25,3,22,0,2,0,1,0,0,0,0
+2022,ASPARAGUS,Imported,Peru,1,0,1,0,0,0,0,0,0,0,0
+2022,ASPARAGUS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,AVOCADO,California,California,11,0,11,0,0,0,0,0,0,0,0
+2022,AVOCADO,Imported,Colombia,1,1,0,0,0,0,1,0,0,0,0
+2022,AVOCADO,Imported,Dominican Republic,2,0,2,0,0,0,0,0,0,0,0
+2022,AVOCADO,Imported,Mexico,28,14,14,0,6,5,3,0,0,0,0
+2022,AVOCADO,Imported,Peru,3,0,3,0,0,0,0,0,0,0,0
+2022,AVOCADO,Other US / unspecified,United States (other / unspecified),15,0,15,0,0,0,0,0,0,0,0
+2022,BANANA,Imported,Ecuador,6,5,1,0,1,2,2,0,0,0,0
+2022,BANANA,Imported,Guatemala,10,10,0,0,2,2,6,0,0,0,0
+2022,BANANA,Imported,Mexico,4,2,2,0,1,0,1,0,0,0,0
+2022,BANANA,Imported,Panama,1,1,0,0,0,0,1,0,0,0,0
+2022,BASIL,Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2022,"BEAN, BROAD, (FAVA)",Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,BEANS (ALL OR UNSPEC),Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2022,"BEANS (GREEN, SNAP, STRING)",California,California,7,0,7,0,0,0,0,0,0,0,0
+2022,"BEANS (GREEN, SNAP, STRING)",Imported,Guatemala,2,0,2,0,0,0,0,0,0,0,0
+2022,"BEANS (GREEN, SNAP, STRING)",Imported,Mexico,38,27,11,0,9,10,8,0,0,0,0
+2022,"BEANS (GREEN, SNAP, STRING)",Other US / unspecified,United States (other / unspecified),6,3,3,0,2,1,0,0,0,0,0
+2022,"BEANS (GREEN, SNAP, STRING)",Unknown,Unknown,2,0,2,0,0,0,0,0,0,0,0
+2022,"BEANS, ASPARAGUS",Imported,Mexico,13,13,0,0,2,0,11,0,0,0,0
+2022,BEET ROOTS,California,California,1,1,0,0,0,1,0,0,0,0,0
+2022,BEET ROOTS,Imported,Mexico,4,0,4,0,0,0,0,0,0,0,0
+2022,BEET ROOTS,Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,0,0,0,0
+2022,BEET TOPS,California,California,1,1,0,0,0,0,1,0,0,0,0
+2022,BEET TOPS,Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2022,BEET TOPS,Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,0,0,0,0
+2022,BITTER MELON,Imported,Mexico,3,2,1,0,1,1,0,0,0,0,0
+2022,BLACKBERRY,California,California,10,8,2,0,4,1,3,0,0,0,0
+2022,BLACKBERRY,Imported,Mexico,80,61,19,0,14,9,38,0,0,0,0
+2022,BLACKBERRY,Other US / unspecified,United States (other / unspecified),24,21,3,0,3,0,18,0,0,0,0
+2022,BLUEBERRY,California,California,7,4,3,0,3,0,1,0,0,0,0
+2022,BLUEBERRY,Imported,Canada,4,4,0,0,0,0,4,0,0,0,0
+2022,BLUEBERRY,Imported,Chile,14,7,7,0,3,2,2,0,0,0,0
+2022,BLUEBERRY,Imported,Mexico,19,18,1,0,3,3,12,0,0,0,0
+2022,BLUEBERRY,Imported,Peru,34,21,13,0,6,6,9,0,0,0,0
+2022,BLUEBERRY,Other US / unspecified,United States (other / unspecified),21,13,8,0,3,0,10,0,0,0,0
+2022,BOK CHOY,California,California,11,8,3,0,1,5,2,0,0,0,0
+2022,BOK CHOY,Imported,Mexico,10,8,2,0,1,0,7,0,0,0,0
+2022,BOK CHOY,Other US / unspecified,United States (other / unspecified),19,12,7,0,6,1,5,0,0,0,0
+2022,BOK CHOY,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2022,BROCCOLI,California,California,16,3,13,0,3,0,0,0,0,0,0
+2022,BROCCOLI,Other US / unspecified,United States (other / unspecified),21,6,15,0,4,2,0,0,0,0,0
+2022,BROCCOLI,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,BRUSSELS SPROUTS,California,California,6,4,2,0,0,2,2,0,0,0,0
+2022,BRUSSELS SPROUTS,Imported,Mexico,30,16,14,0,8,3,5,0,0,0,0
+2022,BRUSSELS SPROUTS,Other US / unspecified,United States (other / unspecified),19,15,4,0,3,8,4,0,0,0,0
+2022,BRUSSELS SPROUTS,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,CABBAGE,California,California,18,9,9,0,3,1,5,0,0,0,0
+2022,CABBAGE,Imported,Canada,1,1,0,0,1,0,0,0,0,0,0
+2022,CABBAGE,Imported,Mexico,2,1,1,0,0,0,1,0,0,0,0
+2022,CABBAGE,Other US / unspecified,United States (other / unspecified),17,3,14,0,1,2,0,0,0,0,0
+2022,CABBAGE,Unknown,Unknown,2,1,1,0,1,0,0,0,0,0,0
+2022,CACTUS PADS,Imported,Mexico,4,4,0,0,1,2,1,0,0,0,0
+2022,CACTUS PEAR,Imported,Mexico,2,2,0,0,1,1,0,0,0,0,0
+2022,CANTALOUPE,California,California,4,1,3,0,1,0,0,0,0,0,0
+2022,CANTALOUPE,Imported,Guatemala,4,4,0,0,0,1,3,0,0,0,0
+2022,CANTALOUPE,Imported,Honduras,4,3,1,0,2,1,0,0,0,0,0
+2022,CANTALOUPE,Imported,Mexico,2,2,0,0,1,0,1,0,0,0,0
+2022,CANTALOUPE,Other US / unspecified,United States (other / unspecified),8,4,4,0,4,0,0,0,0,0,0
+2022,CARDOON,California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,CARROTS,California,California,5,4,1,0,2,0,2,0,0,0,0
+2022,CARROTS,Imported,Canada,1,0,1,0,0,0,0,0,0,0,0
+2022,CARROTS,Imported,Mexico,3,2,1,0,1,0,1,0,0,0,0
+2022,CARROTS,Other US / unspecified,United States (other / unspecified),10,7,3,0,2,3,2,0,0,0,0
+2022,CAULIFLOWER,California,California,16,1,15,0,1,0,0,0,0,0,0
+2022,CAULIFLOWER,Imported,Mexico,2,1,1,0,0,0,1,0,0,0,0
+2022,CAULIFLOWER,Other US / unspecified,United States (other / unspecified),18,1,17,0,1,0,0,0,0,0,0
+2022,CELERIAC,California,California,1,1,0,0,0,1,0,0,0,0,0
+2022,CELERIAC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,CELERY,California,California,10,10,0,0,0,0,10,0,0,0,0
+2022,CELERY,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,CELERY,Other US / unspecified,United States (other / unspecified),8,6,2,0,1,3,2,0,0,0,0
+2022,CHAYOTE,Imported,Costa Rica,7,4,3,0,3,1,0,0,0,0,0
+2022,CHAYOTE,Imported,Mexico,13,2,11,0,2,0,0,0,0,0,0
+2022,CHERRY,California,California,1,1,0,0,0,1,0,0,0,0,0
+2022,CHERRY,Imported,Argentina,2,2,0,0,1,0,1,0,0,0,0
+2022,CHERRY,Imported,Canada,1,1,0,0,0,0,1,0,0,0,0
+2022,CHERRY,Imported,Chile,3,3,0,0,0,1,2,0,0,0,0
+2022,CHERRY,Other US / unspecified,United States (other / unspecified),13,12,1,0,0,1,11,0,0,0,0
+2022,CHINESE BROCCOLI (GAI LON),Imported,Mexico,2,1,1,0,0,0,1,0,0,0,0
+2022,CHINESE CABBAGE (NAPPA CABBAGE),California,California,16,8,8,0,6,2,0,0,0,0,0
+2022,CHINESE CABBAGE (NAPPA CABBAGE),Imported,Mexico,2,2,0,0,1,0,1,0,0,0,0
+2022,CHINESE CABBAGE (NAPPA CABBAGE),Other US / unspecified,United States (other / unspecified),13,8,5,0,3,1,4,0,0,0,0
+2022,CHINESE OKRA (HECHIMA),Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2022,CHINESE RADISH/DAIKON,California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,CHINESE RADISH/DAIKON,Imported,Mexico,2,1,1,0,0,1,0,0,0,0,0
+2022,CHINESE RADISH/DAIKON,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2022,CHINESE RADISH/DAIKON,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,CHIVE,Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2022,CILANTRO,California,California,3,2,1,0,1,1,0,0,0,0,0
+2022,CILANTRO,Imported,Mexico,3,2,1,0,1,0,1,0,0,0,0
+2022,COCONUT,Imported,Thailand,1,0,1,0,0,0,0,0,0,0,0
+2022,COLLARDS,California,California,21,18,3,0,2,1,15,0,0,0,0
+2022,COLLARDS,Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2022,COLLARDS,Other US / unspecified,United States (other / unspecified),18,16,2,0,4,2,10,0,0,0,0
+2022,"CORN, SWEET",California,California,3,0,3,0,0,0,0,0,0,0,0
+2022,"CORN, SWEET",Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2022,"CORN, SWEET",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2022,CRANBERRY,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,CUCUMBER (ALL),California,California,3,1,2,0,1,0,0,0,0,0,0
+2022,CUCUMBER (ALL),Imported,Canada,5,4,1,0,1,0,3,0,0,0,0
+2022,CUCUMBER (ALL),Imported,Mexico,83,66,17,0,22,19,25,0,0,0,0
+2022,CUCUMBER (ALL),Other US / unspecified,United States (other / unspecified),8,2,6,0,2,0,0,0,0,0,0
+2022,CUCUMBER (ALL),Unknown,Unknown,1,1,0,0,1,0,0,0,0,0,0
+2022,DRAGONFRUIT,Imported,Ecuador,2,2,0,0,0,1,1,0,0,0,0
+2022,EGGPLANT,California,California,5,1,4,0,1,0,0,0,0,0,0
+2022,EGGPLANT,Imported,Mexico,15,12,3,0,8,2,2,0,0,0,0
+2022,EGGPLANT,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2022,ENDIVE,California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,FENNEL,California,California,20,5,15,0,2,2,1,0,0,0,0
+2022,FENNEL,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,FENNEL,Other US / unspecified,United States (other / unspecified),18,1,17,0,0,1,0,0,0,0,0
+2022,FIG,California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,FIG,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,GAI LON,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,GARBANZOS (CHICK PEAS),California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,GARLIC,California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,GARLIC,Imported,Argentina,1,0,1,0,0,0,0,0,0,0,0
+2022,GARLIC,Imported,China (mainland),4,0,4,0,0,0,0,0,0,0,0
+2022,GARLIC,Imported,Mexico,3,0,3,0,0,0,0,0,0,0,0
+2022,GARLIC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,GINGER ROOT,Imported,China (mainland),4,2,2,0,1,0,1,0,0,0,0
+2022,GINGER ROOT,Imported,Thailand,1,1,0,0,0,1,0,0,0,0,0
+2022,GOOSEBERRY (CAPE),Imported,Colombia,1,1,0,0,1,0,0,0,0,0,0
+2022,GRAPEFRUIT,California,California,31,30,1,0,2,16,12,0,0,0,0
+2022,GRAPEFRUIT,Imported,Mexico,12,6,6,0,0,0,6,0,0,0,0
+2022,GRAPEFRUIT,Other US / unspecified,United States (other / unspecified),25,20,5,0,0,7,13,0,0,0,0
+2022,GRAPES,California,California,47,43,4,0,7,5,31,0,0,0,0
+2022,GRAPES,Imported,Chile,14,13,1,0,1,3,9,0,0,0,0
+2022,GRAPES,Imported,Mexico,8,6,2,0,3,0,3,0,0,0,0
+2022,GRAPES,Imported,Peru,5,5,0,0,0,1,4,0,0,0,0
+2022,GRAPES,Other US / unspecified,United States (other / unspecified),34,31,3,0,2,2,27,0,0,0,0
+2022,"GUAJE, LEGUME",Imported,Mexico,3,3,0,0,0,0,3,0,0,0,0
+2022,GUAVA,California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,GUAVA,Imported,Mexico,2,2,0,0,0,2,0,0,0,0,0
+2022,HONEYDEW,California,California,2,1,1,0,1,0,0,0,0,0,0
+2022,HONEYDEW,Imported,Guatemala,3,3,0,0,0,3,0,0,0,0,0
+2022,HONEYDEW,Imported,Honduras,1,1,0,0,0,1,0,0,0,0,0
+2022,HONEYDEW,Imported,Mexico,15,4,11,0,2,0,2,0,0,0,0
+2022,JACKFRUIT,Imported,Dominican Republic,1,0,1,0,0,0,0,0,0,0,0
+2022,JACKFRUIT,Imported,Mexico,3,3,0,0,3,0,0,0,0,0,0
+2022,JERUSALEM ARTICHOKE,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,JICAMA,Imported,Mexico,2,2,0,0,2,0,0,0,0,0,0
+2022,KALE,California,California,8,3,5,0,1,1,1,0,0,0,0
+2022,KALE,Other US / unspecified,United States (other / unspecified),5,5,0,0,3,1,1,0,0,0,0
+2022,KIWI FRUIT,California,California,12,1,11,0,1,0,0,0,0,0,0
+2022,KIWI FRUIT,Imported,Chile,2,2,0,0,2,0,0,0,0,0,0
+2022,KIWI FRUIT,Imported,Italy,2,0,2,0,0,0,0,0,0,0,0
+2022,KIWI FRUIT,Imported,New Zealand,6,0,6,0,0,0,0,0,0,0,0
+2022,KIWI FRUIT,Other US / unspecified,United States (other / unspecified),5,2,3,0,2,0,0,0,0,0,0
+2022,KOHLRABI,California,California,1,1,0,0,1,0,0,0,0,0,0
+2022,KUMQUAT,California,California,1,1,0,0,1,0,0,0,0,0,0
+2022,KUMQUAT,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,KUMQUAT,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,LEEK,California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,LEMON,California,California,21,19,2,0,0,2,17,0,0,0,0
+2022,LEMON,Imported,Mexico,2,1,1,0,0,0,1,0,0,0,0
+2022,LEMON,Imported,New Zealand,1,1,0,0,1,0,0,0,0,0,0
+2022,LEMON,Other US / unspecified,United States (other / unspecified),13,12,1,0,0,0,12,0,0,0,0
+2022,"LETTUCE, HEAD",California,California,12,8,4,0,3,0,5,0,0,0,0
+2022,"LETTUCE, HEAD",Other US / unspecified,United States (other / unspecified),9,5,4,0,5,0,0,0,0,0,0
+2022,"LETTUCE, LEAF",California,California,15,13,2,0,3,1,9,0,0,0,0
+2022,"LETTUCE, LEAF",Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2022,"LETTUCE, LEAF",Other US / unspecified,United States (other / unspecified),9,8,1,0,2,0,6,0,0,0,0
+2022,"LIME (MEXICAN, PERSIAN)",California,California,2,2,0,0,0,1,1,0,0,0,0
+2022,"LIME (MEXICAN, PERSIAN)",Imported,Honduras,1,0,1,0,0,0,0,0,0,0,0
+2022,"LIME (MEXICAN, PERSIAN)",Imported,Mexico,83,52,31,0,21,19,12,0,0,0,0
+2022,LONGAN,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2022,MALABAR SPINACH,California,California,2,2,0,0,0,1,1,0,0,0,0
+2022,MANGO,California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,MANGO,Imported,Brazil,2,2,0,0,0,2,0,0,0,0,0
+2022,MANGO,Imported,Ecuador,3,1,2,0,1,0,0,0,0,0,0
+2022,MANGO,Imported,Mexico,18,3,15,0,2,1,0,0,0,0,0
+2022,MANGO,Imported,Nicaragua,1,0,1,0,0,0,0,0,0,0,0
+2022,MANGO,Imported,Peru,3,2,1,0,2,0,0,0,0,0,0
+2022,MANGO,Imported,Vietnam,1,0,1,0,0,0,0,0,0,0,0
+2022,MANGOSTEEN,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,MANIOC (CASSAVA),Imported,Costa Rica,1,0,1,0,0,0,0,0,0,0,0
+2022,MARJORAM (OREGANO),Imported,Mexico,1,1,0,0,0,0,1,0,0,0,0
+2022,MELONS (ALL OR UNSPEC),Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2022,MELONS (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),2,2,0,0,0,0,2,0,0,0,0
+2022,MUSHROOMS,California,California,34,19,15,0,12,7,0,0,0,0,0
+2022,MUSHROOMS,Imported,Canada,21,4,17,0,3,1,0,0,0,0,0
+2022,MUSHROOMS,Imported,China (mainland),6,1,5,0,1,0,0,0,0,0,0
+2022,MUSHROOMS,Imported,Korea,1,0,1,0,0,0,0,0,0,0,0
+2022,MUSHROOMS,Other US / unspecified,United States (other / unspecified),22,10,12,0,8,2,0,0,0,0,0
+2022,MUSHROOMS,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,MUSTARD GREENS,California,California,1,1,0,0,0,0,1,0,0,0,0
+2022,MUSTARD GREENS,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2022,"MUSTARD, CHINESE",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2022,NECTARINE,California,California,12,11,1,0,1,6,4,0,0,0,0
+2022,NECTARINE,Imported,Chile,6,6,0,0,0,1,5,0,0,0,0
+2022,NECTARINE,Other US / unspecified,United States (other / unspecified),6,6,0,0,2,0,4,0,0,0,0
+2022,OKRA (GUMBO),California,California,5,3,2,0,1,1,1,0,0,0,0
+2022,OKRA (GUMBO),Imported,Honduras,8,5,3,0,1,0,4,0,0,0,0
+2022,OKRA (GUMBO),Imported,Nicaragua,1,0,1,0,0,0,0,0,0,0,0
+2022,OKRA (GUMBO),Other US / unspecified,United States (other / unspecified),14,2,12,0,1,1,0,0,0,0,0
+2022,OKRA (GUMBO),Unknown,Unknown,5,1,4,0,0,0,1,0,0,0,0
+2022,ONION (DRY),California,California,13,0,13,0,0,0,0,0,0,0,0
+2022,ONION (DRY),Imported,Mexico,2,1,1,0,1,0,0,0,0,0,0
+2022,ONION (DRY),Other US / unspecified,United States (other / unspecified),37,2,35,0,2,0,0,0,0,0,0
+2022,ONION (DRY),Unknown,Unknown,2,0,2,0,0,0,0,0,0,0,0
+2022,ONIONS (GREEN),California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,ONIONS (GREEN),Imported,Mexico,52,27,25,0,13,12,2,0,0,0,0
+2022,ONIONS (GREEN),Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,0,0,0,0
+2022,ONIONS (GREEN),Unknown,Unknown,1,1,0,0,0,1,0,0,0,0,0
+2022,ORANGE,California,California,29,26,3,0,2,14,10,0,0,0,0
+2022,ORANGE,Imported,Mexico,2,2,0,0,0,0,2,0,0,0,0
+2022,ORANGE,Other US / unspecified,United States (other / unspecified),12,9,3,0,2,2,5,0,0,0,0
+2022,PAPAYA,Imported,Brazil,3,1,2,0,1,0,0,0,0,0,0
+2022,PAPAYA,Imported,Mexico,65,58,7,0,17,14,27,0,0,0,0
+2022,PAPAYA,Other US / unspecified,United States (other / unspecified),8,5,3,0,4,1,0,0,0,0,0
+2022,PARSLEY,California,California,2,1,1,0,1,0,0,0,0,0,0
+2022,PARSLEY,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,0,0,0,0
+2022,PASSION FRUIT,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,PEACH,California,California,25,25,0,0,9,4,12,0,0,0,0
+2022,PEACH,Imported,Chile,8,8,0,0,0,1,7,0,0,0,0
+2022,PEACH,Other US / unspecified,United States (other / unspecified),18,17,1,0,5,1,11,0,0,0,0
+2022,PEACH,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2022,PEAR,California,California,2,1,1,0,1,0,0,0,0,0,0
+2022,PEAR,Imported,Argentina,1,1,0,0,0,0,1,0,0,0,0
+2022,PEAR,Imported,Chile,2,2,0,0,0,2,0,0,0,0,0
+2022,PEAR,Imported,China (mainland),8,5,3,0,3,1,1,0,0,0,0
+2022,PEAR,Imported,Korea,5,4,1,0,2,1,1,0,0,0,0
+2022,PEAR,Other US / unspecified,United States (other / unspecified),56,52,4,0,2,13,37,0,0,0,0
+2022,"PEAR, ASIAN",California,California,2,2,0,0,0,0,2,0,0,0,0
+2022,"PEAR, ASIAN",Imported,Chile,7,6,1,0,3,0,3,0,0,0,0
+2022,"PEAR, ASIAN",Imported,China (mainland),24,13,11,0,6,4,3,0,0,0,0
+2022,"PEAR, ASIAN",Imported,Korea,15,11,4,0,7,3,1,0,0,0,0
+2022,"PEAR, ASIAN",Other US / unspecified,United States (other / unspecified),6,6,0,0,1,0,5,0,0,0,0
+2022,"PEAR, ASIAN",Unknown,Unknown,1,1,0,0,0,1,0,0,0,0,0
+2022,PEAS (ALL OR UNSPEC),Imported,Guatemala,3,2,1,0,0,1,1,0,0,0,0
+2022,PEAS (ALL OR UNSPEC),Imported,Mexico,6,2,4,0,1,1,0,0,0,0,0
+2022,PEAS (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,PEAS (ALL OR UNSPEC),Unknown,Unknown,2,0,2,0,0,0,0,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",California,California,30,22,8,0,8,4,10,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",Imported,Canada,19,8,11,0,7,0,1,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",Imported,Mexico,57,43,14,0,2,9,32,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",Imported,Netherlands,2,2,0,0,0,2,0,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",Other US / unspecified,United States (other / unspecified),26,15,11,0,6,3,6,0,0,0,0
+2022,"PEPPERS (BELL, NON-CHILI)",Unknown,Unknown,2,2,0,0,2,0,0,0,0,0,0
+2022,PEPPERS (CHILI TYPE),California,California,4,4,0,0,2,1,1,0,0,0,0
+2022,PEPPERS (CHILI TYPE),Imported,Mexico,34,26,8,0,2,2,22,0,0,0,0
+2022,PEPPERS (CHILI TYPE),Other US / unspecified,United States (other / unspecified),2,2,0,0,0,1,1,0,0,0,0
+2022,PINEAPPLE,California,California,5,1,4,0,1,0,0,0,0,0,0
+2022,PINEAPPLE,Imported,Costa Rica,14,12,2,0,7,3,2,0,0,0,0
+2022,PINEAPPLE,Imported,Mexico,1,1,0,0,1,0,0,0,0,0,0
+2022,PINEAPPLE,Other US / unspecified,United States (other / unspecified),2,1,1,0,0,1,0,0,0,0,0
+2022,PLANTAIN,Imported,Ecuador,1,1,0,0,0,1,0,0,0,0,0
+2022,PLUM,California,California,25,19,6,0,9,8,2,0,0,0,0
+2022,PLUM,Imported,Chile,4,3,1,0,1,0,2,0,0,0,0
+2022,PLUM,Other US / unspecified,United States (other / unspecified),27,25,2,0,9,12,4,0,0,0,0
+2022,PLUOT,California,California,1,1,0,0,1,0,0,0,0,0,0
+2022,PLUOT,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2022,POMEGRANATE,California,California,1,1,0,0,0,1,0,0,0,0,0
+2022,POMEGRANATE,Imported,Peru,1,1,0,0,1,0,0,0,0,0,0
+2022,POMEGRANATE,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,0,0,0,0
+2022,POMEGRANATE,Unknown,Unknown,1,1,0,0,0,0,1,0,0,0,0
+2022,POMELO,California,California,3,3,0,0,0,1,2,0,0,0,0
+2022,"POTATO (RED, RUSSET, ETC.)",California,California,6,4,2,0,4,0,0,0,0,0,0
+2022,"POTATO (RED, RUSSET, ETC.)",Other US / unspecified,United States (other / unspecified),42,35,7,0,15,8,12,0,0,0,0
+2022,PUMPKIN,California,California,1,1,0,0,1,0,0,0,0,0,0
+2022,QUINCE,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,0,0,0,0
+2022,RADISH,California,California,2,2,0,0,0,1,1,0,0,0,0
+2022,RADISH,Imported,Mexico,7,6,1,0,3,2,1,0,0,0,0
+2022,RADISH,Other US / unspecified,United States (other / unspecified),7,4,3,0,3,0,1,0,0,0,0
+2022,RADISH,Unknown,Unknown,1,0,1,0,0,0,0,0,0,0,0
+2022,RADISH TOPS,Imported,Mexico,6,6,0,0,3,1,2,0,0,0,0
+2022,RADISH TOPS,Other US / unspecified,United States (other / unspecified),3,3,0,0,1,1,1,0,0,0,0
+2022,RAMBUTAN,Imported,Guatemala,1,1,0,0,0,1,0,0,0,0,0
+2022,RAMBUTAN,Imported,Mexico,1,0,1,0,0,0,0,0,0,0,0
+2022,RASPBERRY,California,California,10,5,5,0,1,0,4,0,0,0,0
+2022,RASPBERRY,Imported,Mexico,43,28,15,0,4,7,17,0,0,0,0
+2022,RASPBERRY,Other US / unspecified,United States (other / unspecified),18,10,8,0,1,4,5,0,0,0,0
+2022,ROMANO,Imported,Mexico,2,2,0,0,0,1,1,0,0,0,0
+2022,RUTABAGA,Other US / unspecified,United States (other / unspecified),2,1,1,0,1,0,0,0,0,0,0
+2022,"SHALLOT, ONIONS",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,0,0,0,0
+2022,SOYBEAN SPROUTS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,0,0,0,0
+2022,SPINACH,California,California,51,41,10,0,7,1,33,0,0,0,0
+2022,SPINACH,Imported,Mexico,6,6,0,0,0,2,4,0,0,0,0
+2022,SPINACH,Other US / unspecified,United States (other / unspecified),67,58,9,0,7,3,48,0,0,0,0
+2022,SQUASH (SUMMER),California,California,2,1,1,0,1,0,0,0,0,0,0
+2022,SQUASH (SUMMER),Imported,Mexico,28,11,17,0,5,6,0,0,0,0,0
+2022,SQUASH (SUMMER),Other US / unspecified,United States (other / unspecified),8,2,6,0,0,2,0,0,0,0,0
+2022,SQUASH (WINTER),California,California,2,0,2,0,0,0,0,0,0,0,0
+2022,SQUASH (WINTER),Imported,Canada,1,0,1,0,0,0,0,0,0,0,0
+2022,SQUASH (WINTER),Imported,Mexico,8,5,3,0,3,2,0,0,0,0,0
+2022,SQUASH (WINTER),Other US / unspecified,United States (other / unspecified),3,1,2,0,0,1,0,0,0,0,0
+2022,STARFRUIT,California,California,1,0,1,0,0,0,0,0,0,0,0
+2022,STRAWBERRY,California,California,25,22,3,0,1,3,18,0,0,0,0
+2022,STRAWBERRY,Imported,Mexico,13,12,1,0,1,0,11,0,0,0,0
+2022,STRAWBERRY,Other US / unspecified,United States (other / unspecified),32,25,7,0,0,1,24,0,0,0,0
+2022,SWEET POTATO,California,California,38,3,35,0,3,0,0,0,0,0,0
+2022,SWEET POTATO,Other US / unspecified,United States (other / unspecified),47,1,46,0,1,0,0,0,0,0,0
+2022,SWISS CHARD,California,California,7,4,3,0,2,1,1,0,0,0,0
+2022,SWISS CHARD,Imported,Mexico,3,3,0,0,3,0,0,0,0,0,0
+2022,SWISS CHARD,Other US / unspecified,United States (other / unspecified),3,1,2,0,0,0,1,0,0,0,0
+2022,TANGELO,California,California,2,2,0,0,1,1,0,0,0,0,0
+2022,TANGERINE,California,California,54,47,7,0,4,6,37,0,0,0,0
+2022,TANGERINE,Imported,Chile,3,3,0,0,0,0,3,0,0,0,0
+2022,TANGERINE,Imported,Israel,3,3,0,0,0,0,3,0,0,0,0
+2022,TANGERINE,Imported,Mexico,3,3,0,0,0,1,2,0,0,0,0
+2022,TANGERINE,Imported,Morocco,1,1,0,0,0,0,1,0,0,0,0
+2022,TANGERINE,Imported,Peru,5,3,2,0,0,0,3,0,0,0,0
+2022,TANGERINE,Other US / unspecified,United States (other / unspecified),25,24,1,0,4,7,13,0,0,0,0
+2022,TANGERINE,Unknown,Unknown,1,1,0,0,0,1,0,0,0,0,0
+2022,TOMATILLO,Imported,Mexico,9,2,7,0,2,0,0,0,0,0,0
+2022,TOMATO,California,California,17,6,11,0,0,2,4,0,0,0,0
+2022,TOMATO,Imported,Canada,3,1,2,0,1,0,0,0,0,0,0
+2022,TOMATO,Imported,Mexico,86,68,18,0,32,16,20,0,0,0,0
+2022,TOMATO,Other US / unspecified,United States (other / unspecified),13,8,5,0,4,1,3,0,0,0,0
+2022,TURMERIC,Imported,Thailand,1,0,1,0,0,0,0,0,0,0,0
+2022,TURNIP GREENS,California,California,9,8,1,0,0,2,6,0,0,0,0
+2022,TURNIP GREENS,Other US / unspecified,United States (other / unspecified),12,10,2,0,3,3,4,0,0,0,0
+2022,TURNIP ROOTS,Other US / unspecified,United States (other / unspecified),51,7,44,0,4,1,2,0,0,0,0
+2022,WATER SPINACH/ONG CHOY,California,California,1,1,0,0,0,0,1,0,0,0,0
+2022,WATERMELONS,California,California,10,4,6,0,4,0,0,0,0,0,0
+2022,WATERMELONS,Imported,Guatemala,1,0,1,0,0,0,0,0,0,0,0
+2022,WATERMELONS,Imported,Mexico,61,21,40,0,13,6,2,0,0,0,0
+2022,WATERMELONS,Other US / unspecified,United States (other / unspecified),16,1,15,0,1,0,0,0,0,0,0
+2023,ALOE VERA,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,APPLE,California,California,4,1,3,0,1,0,0,4,0,0,0
+2023,APPLE,Imported,China (mainland),2,2,0,0,2,0,0,2,0,0,0
+2023,APPLE,Imported,New Zealand,1,0,1,0,0,0,0,1,0,0,0
+2023,APPLE,Other US / unspecified,United States (other / unspecified),118,97,21,0,14,7,76,118,0,0,0
+2023,APRICOT,California,California,5,5,0,0,0,2,3,5,1,1,0
+2023,APRICOT,Other US / unspecified,United States (other / unspecified),5,4,1,0,2,0,2,5,0,0,0
+2023,ARRUGULA,California,California,2,1,1,0,1,0,0,2,1,1,0
+2023,ARRUGULA,Other US / unspecified,United States (other / unspecified),2,1,1,0,1,0,0,2,0,0,0
+2023,ARTICHOKE (GLOBE),California,California,3,3,0,0,0,0,3,3,0,0,0
+2023,ARTICHOKE (GLOBE),Other US / unspecified,United States (other / unspecified),4,2,2,0,1,1,0,4,0,0,0
+2023,ARTICHOKE (GLOBE),Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2023,ASPARAGUS,California,California,3,0,3,0,0,0,0,3,0,0,0
+2023,ASPARAGUS,Imported,Canada,1,0,1,0,0,0,0,1,0,0,0
+2023,ASPARAGUS,Imported,Mexico,31,1,30,0,1,0,0,31,0,0,0
+2023,ASPARAGUS,Imported,Peru,2,0,2,0,0,0,0,2,0,0,0
+2023,ASPARAGUS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,AVOCADO,California,California,11,1,10,0,1,0,0,11,0,0,0
+2023,AVOCADO,Imported,Chile,1,1,0,0,1,0,0,1,0,0,0
+2023,AVOCADO,Imported,Mexico,43,28,15,0,15,10,3,43,0,0,0
+2023,AVOCADO,Imported,Peru,2,0,2,0,0,0,0,2,0,0,0
+2023,AVOCADO,Other US / unspecified,United States (other / unspecified),7,0,7,0,0,0,0,7,0,0,0
+2023,AVOCADO,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,BANANA,Imported,Ecuador,4,4,0,0,0,3,1,4,0,0,0
+2023,BANANA,Imported,Guatemala,4,4,0,0,0,1,3,4,0,0,0
+2023,BANANA,Imported,Mexico,7,3,4,0,0,3,0,7,0,0,0
+2023,BASIL,Imported,Mexico,1,1,0,0,0,0,1,1,1,1,1
+2023,"BEAN, BROAD (FAVA, HORSE BEAN)",Imported,Mexico,3,2,1,0,0,1,1,3,2,2,2
+2023,"BEAN, BROAD (FAVA, HORSE BEAN)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2023,"BEANS (GREEN, SNAP, STRING)",California,California,10,4,6,0,2,1,1,10,1,1,1
+2023,"BEANS (GREEN, SNAP, STRING)",Imported,Guatemala,1,0,1,0,0,0,0,1,0,0,0
+2023,"BEANS (GREEN, SNAP, STRING)",Imported,Mexico,19,8,11,0,4,1,3,19,3,3,2
+2023,"BEANS (GREEN, SNAP, STRING)",Other US / unspecified,United States (other / unspecified),12,4,8,0,1,2,1,12,0,0,0
+2023,"BEANS (GREEN, SNAP, STRING)",Unknown,Unknown,2,0,2,0,0,0,0,2,0,0,0
+2023,BEANS (ROMANO),Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,"BEANS, ASPARAGUS",Imported,Mexico,4,4,0,0,0,0,4,4,4,1,3
+2023,BEET ROOTS,California,California,4,0,4,0,0,0,0,4,0,0,0
+2023,BEET ROOTS,Imported,Mexico,4,1,3,0,1,0,0,4,0,0,0
+2023,BEET ROOTS,Other US / unspecified,United States (other / unspecified),5,0,5,0,0,0,0,5,0,0,0
+2023,BEET TOPS,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,BEET TOPS,Other US / unspecified,United States (other / unspecified),3,1,2,0,0,1,0,3,0,0,0
+2023,BITTER MELON,California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,BITTER MELON,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,BITTER MELON,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,BITTER MELON,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,BLACKBERRY,California,California,22,13,9,0,3,2,8,22,0,0,0
+2023,BLACKBERRY,Imported,Mexico,45,34,11,0,5,6,23,45,7,6,2
+2023,BLACKBERRY,Other US / unspecified,United States (other / unspecified),12,9,3,0,3,0,6,12,0,0,0
+2023,BLUEBERRY,California,California,7,4,3,0,2,0,2,7,0,0,0
+2023,BLUEBERRY,Imported,Canada,2,1,1,0,0,0,1,2,0,0,0
+2023,BLUEBERRY,Imported,Chile,14,8,6,0,2,1,5,14,0,0,0
+2023,BLUEBERRY,Imported,Mexico,26,20,6,0,5,1,14,26,3,3,0
+2023,BLUEBERRY,Imported,Peru,20,17,3,0,1,4,12,20,0,0,0
+2023,BLUEBERRY,Other US / unspecified,United States (other / unspecified),22,11,11,0,5,2,4,22,0,0,0
+2023,BOK CHOY,California,California,14,10,4,0,0,0,10,14,1,1,0
+2023,BOK CHOY,Imported,Mexico,3,3,0,0,1,0,2,3,0,0,0
+2023,BOK CHOY,Other US / unspecified,United States (other / unspecified),18,13,5,0,3,5,5,18,0,0,0
+2023,BROCCOLI,California,California,16,6,10,0,4,0,2,16,1,1,0
+2023,BROCCOLI,Imported,Mexico,4,2,2,0,0,0,2,4,0,0,0
+2023,BROCCOLI,Other US / unspecified,United States (other / unspecified),44,14,30,0,10,4,0,44,0,0,0
+2023,BRUSSELS SPROUTS,California,California,4,4,0,0,2,0,2,4,0,0,0
+2023,BRUSSELS SPROUTS,Imported,Mexico,16,6,10,0,3,1,2,16,1,1,1
+2023,BRUSSELS SPROUTS,Other US / unspecified,United States (other / unspecified),3,3,0,0,0,2,1,3,0,0,0
+2023,BRUSSELS SPROUTS,Unknown,Unknown,2,2,0,0,1,1,0,2,0,0,0
+2023,CABBAGE,California,California,20,5,15,0,2,2,1,20,0,0,0
+2023,CABBAGE,Imported,Mexico,3,1,2,0,0,1,0,3,0,0,0
+2023,CABBAGE,Other US / unspecified,United States (other / unspecified),23,5,18,0,3,2,0,23,0,0,0
+2023,CABBAGE,Unknown,Unknown,3,0,3,0,0,0,0,3,0,0,0
+2023,"CABBAGE, NAPA",California,California,46,20,26,0,10,3,7,46,0,0,0
+2023,"CABBAGE, NAPA",Imported,Canada,2,1,1,0,1,0,0,2,0,0,0
+2023,"CABBAGE, NAPA",Imported,Mexico,12,8,4,0,6,2,0,12,0,0,0
+2023,"CABBAGE, NAPA",Other US / unspecified,United States (other / unspecified),33,8,25,0,4,3,1,33,0,0,0
+2023,CACTUS PEAR,Imported,Mexico,4,3,1,0,2,1,0,4,3,3,0
+2023,CACTUS PEAR,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,CANTALOUPE,California,California,12,4,8,0,2,1,1,12,0,0,0
+2023,CANTALOUPE,Imported,Guatemala,6,6,0,0,1,1,4,6,0,0,0
+2023,CANTALOUPE,Imported,Honduras,1,0,1,0,0,0,0,1,0,0,0
+2023,CANTALOUPE,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,CANTALOUPE,Other US / unspecified,United States (other / unspecified),5,1,4,0,1,0,0,5,0,0,0
+2023,CARROTS,California,California,13,7,6,0,2,3,2,13,0,0,0
+2023,CARROTS,Imported,Canada,2,0,2,0,0,0,0,2,0,0,0
+2023,CARROTS,Other US / unspecified,United States (other / unspecified),20,12,8,0,6,1,5,20,0,0,0
+2023,CAULIFLOWER,California,California,31,3,28,0,3,0,0,31,0,0,0
+2023,CAULIFLOWER,Other US / unspecified,United States (other / unspecified),22,5,17,0,4,1,0,22,0,0,0
+2023,CAULIFLOWER,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,CAULIFLOWER (BROCCOFLOWER),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,CELERY,California,California,22,18,4,0,3,3,12,22,0,0,0
+2023,CELERY,Imported,Mexico,4,2,2,0,0,0,2,4,0,0,0
+2023,CELERY,Other US / unspecified,United States (other / unspecified),6,6,0,0,1,0,5,6,0,0,0
+2023,CHAYOTE,Imported,Costa Rica,3,1,2,0,1,0,0,3,0,0,0
+2023,CHAYOTE,Imported,Guatemala,2,1,1,0,1,0,0,2,1,1,0
+2023,CHAYOTE,Imported,Mexico,8,1,7,0,1,0,0,8,1,1,0
+2023,CHAYOTE,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,CHERRY,California,California,31,31,0,0,3,1,27,31,0,0,0
+2023,CHERRY,Imported,Argentina,3,3,0,0,3,0,0,3,0,0,0
+2023,CHERRY,Imported,Canada,1,1,0,0,0,0,1,1,0,0,0
+2023,CHERRY,Imported,Chile,22,22,0,0,1,1,20,22,0,0,0
+2023,CHERRY,Imported,New Zealand,1,0,1,0,0,0,0,1,0,0,0
+2023,CHERRY,Other US / unspecified,United States (other / unspecified),23,22,1,0,0,1,21,23,0,0,0
+2023,CHERRY,Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2023,CHINESE RADISH/DAIKON,California,California,6,3,3,0,3,0,0,6,0,0,0
+2023,CHINESE RADISH/DAIKON,Imported,Mexico,3,1,2,0,1,0,0,3,0,0,0
+2023,CHINESE RADISH/DAIKON,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,1,0,0,0
+2023,CHINESE RADISH/DAIKON,Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,CHIVE,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,1,0,0,0
+2023,CILANTRO,California,California,9,4,5,0,2,1,1,9,2,2,0
+2023,CILANTRO,Other US / unspecified,United States (other / unspecified),5,1,4,0,1,0,0,5,0,0,0
+2023,COCONUT,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,COLLARDS,California,California,27,15,12,0,2,3,10,27,0,0,0
+2023,COLLARDS,Imported,Mexico,7,4,3,0,0,1,3,7,2,2,0
+2023,COLLARDS,Other US / unspecified,United States (other / unspecified),40,30,10,0,7,5,18,40,0,0,0
+2023,"CORN, SWEET",California,California,12,0,12,0,0,0,0,12,0,0,0
+2023,"CORN, SWEET",Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,"CORN, SWEET",Other US / unspecified,United States (other / unspecified),6,0,6,0,0,0,0,6,0,0,0
+2023,CRANBERRY,Imported,Canada,1,0,1,0,0,0,0,1,0,0,0
+2023,CRANBERRY,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0
+2023,CUCUMBER (ALL),California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,CUCUMBER (ALL),Imported,Canada,4,2,2,0,1,1,0,4,0,0,0
+2023,CUCUMBER (ALL),Imported,Mexico,120,98,22,0,23,22,53,120,2,0,2
+2023,CUCUMBER (ALL),Other US / unspecified,United States (other / unspecified),6,2,4,0,0,2,0,6,0,0,0
+2023,CURRANT,Imported,Chile,1,0,1,0,0,0,0,1,0,0,0
+2023,DILL,Imported,Mexico,1,1,0,0,0,0,1,1,1,1,0
+2023,DRAGONFRUIT,California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,DRAGONFRUIT,Imported,Ecuador,3,3,0,0,1,1,1,3,3,3,0
+2023,EGGPLANT,California,California,16,5,11,0,3,1,1,16,0,0,0
+2023,EGGPLANT,Imported,Mexico,13,10,3,0,4,1,5,13,1,1,0
+2023,EGGPLANT,Other US / unspecified,United States (other / unspecified),3,1,2,0,1,0,0,3,0,0,0
+2023,EGGPLANT,Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,FENNEL,California,California,3,0,3,0,0,0,0,3,0,0,0
+2023,FENNEL,Other US / unspecified,United States (other / unspecified),3,1,2,0,1,0,0,3,0,0,0
+2023,FIG,California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,FIG,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,FIG,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,GAI LON,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,1,0,0,0
+2023,GAI LON,Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2023,GARBANZOS (CHICK PEAS),California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,GARLIC,California,California,3,0,3,0,0,0,0,3,0,0,0
+2023,GARLIC,Imported,Spain,2,0,2,0,0,0,0,2,0,0,0
+2023,GARLIC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,GINGER ROOT,Imported,Peru,1,0,1,0,0,0,0,1,0,0,0
+2023,GINGER ROOT,Imported,Thailand,1,0,1,0,0,0,0,1,0,0,0
+2023,GRAPEFRUIT,California,California,5,5,0,0,1,2,2,5,0,0,0
+2023,GRAPEFRUIT,Imported,Mexico,2,1,1,0,0,1,0,2,0,0,0
+2023,GRAPEFRUIT,Other US / unspecified,United States (other / unspecified),5,4,1,0,0,1,3,5,0,0,0
+2023,GRAPEFRUIT,Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2023,GRAPES,California,California,32,30,2,0,3,3,24,32,1,1,0
+2023,GRAPES,Imported,Chile,14,14,0,0,1,1,12,14,0,0,0
+2023,GRAPES,Imported,Mexico,8,7,1,0,2,0,5,8,0,0,0
+2023,GRAPES,Imported,Peru,11,11,0,0,0,3,8,11,2,2,0
+2023,GRAPES,Other US / unspecified,United States (other / unspecified),15,15,0,0,1,2,12,15,0,0,0
+2023,GUAVA,California,California,1,1,0,0,0,1,0,1,0,0,0
+2023,GUAVA,Imported,Mexico,6,6,0,0,2,1,3,6,3,3,0
+2023,HONEYDEW,California,California,4,0,4,0,0,0,0,4,0,0,0
+2023,HONEYDEW,Imported,Guatemala,2,2,0,0,0,1,1,2,0,0,0
+2023,HONEYDEW,Imported,Mexico,6,1,5,0,0,1,0,6,0,0,0
+2023,HONEYDEW,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,HORSERADISH (ROOTS),California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,JERUSALEM ARTICHOKE,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,JICAMA,Imported,Mexico,9,9,0,0,8,1,0,9,0,0,0
+2023,JICAMA,Other US / unspecified,United States (other / unspecified),2,2,0,0,2,0,0,2,0,0,0
+2023,KALE,California,California,13,8,5,0,1,3,4,13,1,1,0
+2023,KALE,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2023,KALE,Other US / unspecified,United States (other / unspecified),6,4,2,0,2,0,2,6,0,0,0
+2023,KIWI FRUIT,California,California,9,3,6,0,3,0,0,9,0,0,0
+2023,KIWI FRUIT,Imported,Chile,3,2,1,0,2,0,0,3,0,0,0
+2023,KIWI FRUIT,Imported,Greece,3,2,1,0,2,0,0,3,0,0,0
+2023,KIWI FRUIT,Imported,Italy,4,2,2,0,2,0,0,4,0,0,0
+2023,KIWI FRUIT,Imported,New Zealand,7,0,7,0,0,0,0,7,0,0,0
+2023,KIWI FRUIT,Other US / unspecified,United States (other / unspecified),8,2,6,0,2,0,0,8,0,0,0
+2023,LEEK,Other US / unspecified,United States (other / unspecified),8,1,7,0,1,0,0,8,0,0,0
+2023,LEMON,California,California,31,29,2,0,0,2,27,31,0,0,0
+2023,LEMON,Imported,Chile,2,2,0,0,0,0,2,2,0,0,0
+2023,LEMON,Imported,Mexico,3,2,1,0,0,0,2,3,0,0,0
+2023,LEMON,Imported,New Zealand,1,0,1,0,0,0,0,1,0,0,0
+2023,LEMON,Other US / unspecified,United States (other / unspecified),12,11,1,0,0,0,11,12,0,0,0
+2023,"LETTUCE, HEAD",California,California,15,9,6,0,2,1,6,15,0,0,0
+2023,"LETTUCE, HEAD",Other US / unspecified,United States (other / unspecified),13,4,9,0,3,0,1,13,0,0,0
+2023,"LETTUCE, HEAD",Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,"LETTUCE, LEAF",California,California,10,8,2,0,0,1,7,10,0,0,0
+2023,"LETTUCE, LEAF",Imported,Mexico,1,1,0,0,0,0,1,1,0,0,0
+2023,"LETTUCE, LEAF",Other US / unspecified,United States (other / unspecified),12,10,2,0,3,1,6,12,0,0,0
+2023,"LETTUCE, LEAF",Unknown,Unknown,2,2,0,0,2,0,0,2,0,0,0
+2023,"LIME (MEXICAN, PERSIAN)",California,California,4,2,2,0,1,1,0,4,0,0,0
+2023,"LIME (MEXICAN, PERSIAN)",Imported,Colombia,1,1,0,0,0,1,0,1,1,1,0
+2023,"LIME (MEXICAN, PERSIAN)",Imported,Guatemala,1,1,0,0,0,0,1,1,1,1,0
+2023,"LIME (MEXICAN, PERSIAN)",Imported,Mexico,64,44,20,0,16,19,9,64,6,5,1
+2023,"LIME (MEXICAN, PERSIAN)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2023,"LIME (MEXICAN, PERSIAN)",Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2023,LONGAN,Imported,China (mainland),1,1,0,0,0,0,1,1,1,1,0
+2023,MANGO,California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,MANGO,Imported,Brazil,2,2,0,0,1,1,0,2,0,0,0
+2023,MANGO,Imported,Ecuador,3,0,3,0,0,0,0,3,0,0,0
+2023,MANGO,Imported,Guatemala,1,1,0,0,1,0,0,1,0,0,0
+2023,MANGO,Imported,Mexico,25,3,22,0,3,0,0,25,0,0,0
+2023,MANGO,Imported,Peru,10,7,3,0,7,0,0,10,0,0,0
+2023,MANGO,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,1,0,0,0
+2023,MELONS (ALL OR UNSPEC),California,California,3,1,2,0,0,1,0,3,0,0,0
+2023,MELONS (ALL OR UNSPEC),Imported,Honduras,1,1,0,0,0,0,1,1,0,0,0
+2023,MELONS (ALL OR UNSPEC),Imported,Mexico,3,2,1,0,1,1,0,3,0,0,0
+2023,MELONS (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),3,3,0,0,3,0,0,3,0,0,0
+2023,MINT (ALL OR UNSPEC),Imported,Mexico,2,2,0,0,0,1,1,2,2,2,1
+2023,MUSHROOMS,California,California,30,18,12,0,2,16,0,30,0,0,0
+2023,MUSHROOMS,Imported,Canada,21,5,16,0,4,1,0,21,0,0,0
+2023,MUSHROOMS,Imported,China (mainland),3,0,3,0,0,0,0,3,0,0,0
+2023,MUSHROOMS,Imported,Korea,1,0,1,0,0,0,0,1,0,0,0
+2023,MUSHROOMS,Other US / unspecified,United States (other / unspecified),21,6,15,0,3,3,0,21,0,0,0
+2023,MUSTARD GREENS (GAI CHOY),California,California,2,1,1,0,1,0,0,2,0,0,0
+2023,MUSTARD GREENS (GAI CHOY),Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,2,0,0,0
+2023,NECTARINE,California,California,20,20,0,0,2,5,13,20,0,0,0
+2023,NECTARINE,Imported,Chile,8,8,0,0,1,1,6,8,0,0,0
+2023,NECTARINE,Other US / unspecified,United States (other / unspecified),9,5,4,0,0,0,5,9,0,0,0
+2023,OKRA (CHINESE),California,California,4,0,4,0,0,0,0,4,0,0,0
+2023,OKRA (CHINESE),Imported,Honduras,4,0,4,0,0,0,0,4,0,0,0
+2023,OKRA (CHINESE),Imported,Nicaragua,2,0,2,0,0,0,0,2,0,0,0
+2023,OKRA (GUMBO),California,California,14,1,13,0,1,0,0,14,0,0,0
+2023,OKRA (GUMBO),Imported,Honduras,18,5,13,0,1,2,2,18,1,1,0
+2023,OKRA (GUMBO),Imported,Nicaragua,4,3,1,0,2,1,0,4,0,0,0
+2023,OKRA (GUMBO),Other US / unspecified,United States (other / unspecified),13,2,11,0,2,0,0,13,0,0,0
+2023,OKRA (GUMBO),Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,ONION (DRY),California,California,15,8,7,0,8,0,0,15,0,0,0
+2023,ONION (DRY),Other US / unspecified,United States (other / unspecified),29,3,26,0,3,0,0,29,0,0,0
+2023,ONIONS (GREEN),California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,ONIONS (GREEN),Imported,Mexico,87,53,34,0,25,18,10,87,0,0,0
+2023,ONIONS (GREEN),Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2023,ORANGE,California,California,66,61,5,0,2,21,38,66,0,0,0
+2023,ORANGE,Imported,Australia,2,2,0,0,0,1,1,2,0,0,0
+2023,ORANGE,Imported,Canada,1,1,0,0,0,1,0,1,0,0,0
+2023,ORANGE,Imported,Chile,4,4,0,0,0,1,3,4,0,0,0
+2023,ORANGE,Imported,Mexico,3,1,2,0,0,0,1,3,0,0,0
+2023,ORANGE,Other US / unspecified,United States (other / unspecified),15,15,0,0,1,3,11,15,0,0,0
+2023,ORANGE,Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2023,PAPAYA,Imported,Brazil,2,2,0,0,0,2,0,2,0,0,0
+2023,PAPAYA,Imported,Mexico,54,49,5,0,19,11,19,54,0,0,0
+2023,PAPAYA,Other US / unspecified,United States (other / unspecified),8,5,3,0,4,1,0,8,1,1,0
+2023,PARSLEY,California,California,2,1,1,0,1,0,0,2,0,0,0
+2023,PEA (SNOW),Imported,Guatemala,1,1,0,0,1,0,0,1,0,0,0
+2023,PEA (SNOW),Imported,Mexico,2,0,2,0,0,0,0,2,0,0,0
+2023,PEA (SNOW),Imported,Peru,1,0,1,0,0,0,0,1,0,0,0
+2023,PEA (SNOW),Other US / unspecified,United States (other / unspecified),4,2,2,0,1,1,0,4,0,0,0
+2023,PEACH,California,California,41,40,1,0,7,5,28,41,1,1,0
+2023,PEACH,Imported,Chile,11,11,0,0,0,2,9,11,1,0,1
+2023,PEACH,Other US / unspecified,United States (other / unspecified),16,15,1,0,6,1,8,16,0,0,0
+2023,PEAR,California,California,7,3,4,0,2,1,0,7,0,0,0
+2023,PEAR,Imported,Argentina,6,4,2,0,0,2,2,6,0,0,0
+2023,PEAR,Other US / unspecified,United States (other / unspecified),27,23,4,0,4,3,16,27,0,0,0
+2023,PEAR (ASIAN),California,California,6,6,0,0,0,2,4,6,0,0,0
+2023,PEAR (ASIAN),Imported,Chile,1,0,1,0,0,0,0,1,0,0,0
+2023,PEAR (ASIAN),Imported,China (mainland),5,1,4,0,0,1,0,5,0,0,0
+2023,PEAR (ASIAN),Imported,Korea,1,1,0,0,0,1,0,1,0,0,0
+2023,PEAR (ASIAN),Other US / unspecified,United States (other / unspecified),5,4,1,0,1,1,2,5,0,0,0
+2023,"PEPPERS (BELL, NON-CHILI)",California,California,33,18,15,0,7,4,7,33,0,0,0
+2023,"PEPPERS (BELL, NON-CHILI)",Imported,Canada,8,3,5,0,3,0,0,8,0,0,0
+2023,"PEPPERS (BELL, NON-CHILI)",Imported,Mexico,84,69,15,0,4,6,59,84,4,2,2
+2023,"PEPPERS (BELL, NON-CHILI)",Other US / unspecified,United States (other / unspecified),27,19,8,0,6,4,9,27,0,0,0
+2023,"PEPPERS (BELL, NON-CHILI)",Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,PEPPERS (CHILI TYPE),California,California,6,2,4,0,0,1,1,6,0,0,0
+2023,PEPPERS (CHILI TYPE),Imported,Mexico,45,41,4,0,7,8,26,45,4,4,0
+2023,PEPPERS (CHILI TYPE),Other US / unspecified,United States (other / unspecified),7,2,5,0,0,1,1,7,1,1,1
+2023,PEPPERS (CHILI TYPE),Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,PERSIMMON,California,California,11,0,11,0,0,0,0,11,0,0,0
+2023,PERSIMMON,Other US / unspecified,United States (other / unspecified),5,1,4,0,1,0,0,5,0,0,0
+2023,PINEAPPLE,Imported,Canada,1,0,1,0,0,0,0,1,0,0,0
+2023,PINEAPPLE,Imported,Costa Rica,24,24,0,0,17,3,4,24,1,1,0
+2023,PINEAPPLE,Imported,Ecuador,2,2,0,0,2,0,0,2,0,0,0
+2023,PINEAPPLE,Imported,Mexico,4,4,0,0,1,3,0,4,3,3,0
+2023,PINEAPPLE,Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,PLANTAIN,Imported,Ecuador,1,1,0,0,0,0,1,1,0,0,0
+2023,PLANTAIN,Imported,Guatemala,1,1,0,0,0,1,0,1,0,0,0
+2023,PLUM,California,California,42,35,7,0,16,12,7,42,0,0,0
+2023,PLUM,Imported,Chile,27,27,0,0,14,8,5,27,1,1,0
+2023,PLUM,Other US / unspecified,United States (other / unspecified),8,7,1,0,3,1,3,8,0,0,0
+2023,"PLUM (CULTIVARS, VARIETIES, AND/OR HYBRIDS OF THESE)",California,California,13,13,0,0,7,4,2,13,0,0,0
+2023,"PLUM (CULTIVARS, VARIETIES, AND/OR HYBRIDS OF THESE)",Imported,Chile,1,1,0,0,0,1,0,1,0,0,0
+2023,"PLUM (CULTIVARS, VARIETIES, AND/OR HYBRIDS OF THESE)",Other US / unspecified,United States (other / unspecified),8,5,3,0,4,1,0,8,0,0,0
+2023,POMEGRANATE,California,California,4,4,0,0,0,1,3,4,0,0,0
+2023,POMEGRANATE,Imported,Israel,1,1,0,0,1,0,0,1,0,0,0
+2023,POMEGRANATE,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2023,POMELO,California,California,2,2,0,0,1,0,1,2,0,0,0
+2023,POMELO,Imported,Vietnam,1,1,0,0,0,0,1,1,1,1,0
+2023,"POTATO (RED, RUSSET, ETC.)",California,California,9,7,2,0,5,1,1,9,0,0,0
+2023,"POTATO (RED, RUSSET, ETC.)",Other US / unspecified,United States (other / unspecified),43,37,6,0,17,14,6,43,1,0,1
+2023,QUINCE,Imported,Chile,1,0,1,0,0,0,0,1,0,0,0
+2023,RADICCHIO,California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,RADISH,California,California,6,6,0,0,2,4,0,6,0,0,0
+2023,RADISH,Imported,Mexico,5,2,3,0,1,1,0,5,0,0,0
+2023,RADISH,Other US / unspecified,United States (other / unspecified),9,5,4,0,0,1,4,9,0,0,0
+2023,RADISH,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2023,RADISH TOPS,California,California,6,6,0,0,0,2,4,6,1,1,0
+2023,RADISH TOPS,Imported,Mexico,3,1,2,0,0,0,1,3,0,0,0
+2023,RADISH TOPS,Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,2,0,0,0
+2023,RADISH TOPS,Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2023,RAMBUTAN,Imported,Guatemala,1,1,0,0,1,0,0,1,0,0,0
+2023,RAMBUTAN,Imported,Mexico,2,1,1,0,1,0,0,2,1,1,0
+2023,RASPBERRY,California,California,20,14,6,0,4,2,8,20,0,0,0
+2023,RASPBERRY,Imported,Mexico,46,30,16,0,12,3,15,46,2,2,1
+2023,RASPBERRY,Other US / unspecified,United States (other / unspecified),3,2,1,0,1,1,0,3,0,0,0
+2023,"SHALLOT, ONIONS",California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,"SHALLOT, ONIONS",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,SPINACH,California,California,30,24,6,0,3,0,21,30,1,0,1
+2023,SPINACH,Imported,Mexico,12,11,1,0,0,4,7,12,1,1,0
+2023,SPINACH,Other US / unspecified,United States (other / unspecified),49,45,4,0,3,6,36,49,0,0,0
+2023,SQUASH (SUMMER),California,California,8,4,4,0,4,0,0,8,0,0,0
+2023,SQUASH (SUMMER),Imported,Mexico,65,29,36,0,20,6,3,65,1,0,1
+2023,SQUASH (SUMMER),Other US / unspecified,United States (other / unspecified),10,2,8,0,2,0,0,10,0,0,0
+2023,SQUASH (SUMMER),Unknown,Unknown,3,0,3,0,0,0,0,3,0,0,0
+2023,SQUASH (WINTER),California,California,13,2,11,0,2,0,0,13,0,0,0
+2023,SQUASH (WINTER),Imported,Mexico,9,2,7,0,1,0,1,9,0,0,0
+2023,SQUASH (WINTER),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2023,STRAWBERRY,California,California,43,40,3,0,1,2,37,43,0,0,0
+2023,STRAWBERRY,Imported,Mexico,17,11,6,0,1,1,9,17,0,0,0
+2023,STRAWBERRY,Other US / unspecified,United States (other / unspecified),18,17,1,0,1,1,15,18,0,0,0
+2023,SWEET POTATO,California,California,38,4,34,0,4,0,0,38,0,0,0
+2023,SWEET POTATO,Other US / unspecified,United States (other / unspecified),46,1,45,0,0,1,0,46,0,0,0
+2023,SWISS CHARD,California,California,5,2,3,0,1,0,1,5,0,0,0
+2023,SWISS CHARD,Imported,Mexico,2,0,2,0,0,0,0,2,0,0,0
+2023,TANGELO,California,California,1,1,0,0,0,0,1,1,0,0,0
+2023,TANGELO,Imported,Peru,2,2,0,0,0,1,1,2,0,0,0
+2023,TANGERINE,California,California,26,20,6,0,2,4,14,26,1,1,0
+2023,TANGERINE,Imported,Australia,1,1,0,0,0,0,1,1,0,0,0
+2023,TANGERINE,Imported,Chile,3,3,0,0,0,0,3,3,0,0,0
+2023,TANGERINE,Imported,Mexico,1,1,0,0,0,0,1,1,0,0,0
+2023,TANGERINE,Imported,Peru,1,1,0,0,0,0,1,1,0,0,0
+2023,TANGERINE,Imported,Uruguay,1,1,0,0,0,0,1,1,0,0,0
+2023,TANGERINE,Other US / unspecified,United States (other / unspecified),12,10,2,0,2,3,5,12,0,0,0
+2023,TEJOCOTE,Imported,Mexico,2,1,1,0,0,0,1,2,1,1,0
+2023,TOMATILLO,California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,TOMATILLO,Imported,Mexico,18,5,13,0,4,0,1,18,2,2,1
+2023,TOMATO,California,California,16,4,12,0,0,1,3,16,0,0,0
+2023,TOMATO,Imported,Canada,2,0,2,0,0,0,0,2,0,0,0
+2023,TOMATO,Imported,Mexico,99,54,45,0,21,14,19,99,2,2,0
+2023,TOMATO,Other US / unspecified,United States (other / unspecified),7,3,4,0,1,2,0,7,0,0,0
+2023,TOMATO,Unknown,Unknown,2,2,0,0,0,0,2,2,0,0,0
+2023,TURNIP GREENS,California,California,1,0,1,0,0,0,0,1,0,0,0
+2023,TURNIP GREENS,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,1,0,0,0
+2023,TURNIP ROOTS,California,California,2,0,2,0,0,0,0,2,0,0,0
+2023,WATERMELONS,California,California,14,5,9,0,2,2,1,14,0,0,0
+2023,WATERMELONS,Imported,Guatemala,1,0,1,0,0,0,0,1,0,0,0
+2023,WATERMELONS,Imported,Honduras,1,1,0,0,0,1,0,1,0,0,0
+2023,WATERMELONS,Imported,Mexico,53,21,32,0,12,2,7,53,3,0,3
+2023,WATERMELONS,Other US / unspecified,United States (other / unspecified),7,2,5,0,2,0,0,7,0,0,0
+2023,YAMS (TRUE),California,California,4,1,3,0,1,0,0,4,0,0,0
+2023,YAMS (TRUE),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,APPLE,California,California,3,1,2,0,1,0,0,3,0,0,0
+2024,APPLE,Imported,China (mainland),5,5,0,0,3,2,0,5,1,1,0
+2024,APPLE,Imported,New Zealand,2,1,1,0,0,1,0,2,0,0,0
+2024,APPLE,Other US / unspecified,United States (other / unspecified),55,51,4,0,6,12,33,55,0,0,0
+2024,APRICOT,California,California,7,4,3,0,1,1,2,7,0,0,0
+2024,APRICOT,Imported,Chile,1,1,0,0,0,0,1,1,0,0,0
+2024,APRICOT,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,1,0,0,0
+2024,ARTICHOKE (GLOBE),Other US / unspecified,United States (other / unspecified),4,3,1,0,0,2,1,4,0,0,0
+2024,ARTICHOKE (GLOBE),Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2024,ASPARAGUS,Imported,Mexico,15,2,13,0,2,0,0,15,1,0,1
+2024,AVOCADO (SUBTROPICAL AND TROPICAL FRUIT),California,California,14,1,13,0,1,0,0,14,0,0,0
+2024,AVOCADO (SUBTROPICAL AND TROPICAL FRUIT),Imported,Mexico,32,25,7,0,14,7,4,32,0,0,0
+2024,AVOCADO (SUBTROPICAL AND TROPICAL FRUIT),Imported,Peru,2,0,2,0,0,0,0,2,0,0,0
+2024,AVOCADO (SUBTROPICAL AND TROPICAL FRUIT),Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,4,0,0,0
+2024,AVOCADO (SUBTROPICAL AND TROPICAL FRUIT),Unknown,Unknown,2,0,2,0,0,0,0,2,0,0,0
+2024,BANANA,Imported,Ecuador,9,8,1,0,0,2,6,9,0,0,0
+2024,BANANA,Imported,Guatemala,2,2,0,0,0,0,2,2,0,0,0
+2024,"BEAN, BROAD (FAVA, HORSE BEAN) (ALL/UNSPEC)",Imported,Mexico,1,1,0,0,1,0,0,1,0,0,0
+2024,"BEANS (GREEN, STRING)",California,California,1,1,0,0,1,0,0,1,1,1,0
+2024,"BEANS (GREEN, STRING)",Imported,Guatemala,1,1,0,0,0,1,0,1,0,0,0
+2024,"BEANS (GREEN, STRING)",Imported,Mexico,11,3,8,0,2,1,0,11,0,0,0
+2024,"BEANS (GREEN, STRING)",Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,4,0,0,0
+2024,BEANS (SNAP),Imported,Mexico,2,0,2,0,0,0,0,2,0,0,0
+2024,"BEANS, ASPARAGUS (YARD LONG BEAN)",Imported,Mexico,1,1,0,0,0,0,1,1,1,1,1
+2024,"BEANS, ASPARAGUS (YARD LONG BEAN)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,BEETS TOPS,Imported,Mexico,1,1,0,0,1,0,0,1,0,0,0
+2024,BEETS TOPS,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,1,0,0,0
+2024,"BEETS, ROOT",Imported,Mexico,2,0,2,0,0,0,0,2,0,0,0
+2024,"BEETS, ROOT",Other US / unspecified,United States (other / unspecified),4,2,2,0,2,0,0,4,0,0,0
+2024,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",California,California,4,1,3,0,1,0,0,4,0,0,0
+2024,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2024,"BITTER MELON (BALSAM PEAR, BITTER GOURD)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2024,BLACKBERRY,California,California,27,15,12,0,7,0,8,27,0,0,0
+2024,BLACKBERRY,Imported,Mexico,50,41,9,0,11,6,24,50,4,2,2
+2024,BLACKBERRY,Other US / unspecified,United States (other / unspecified),8,5,3,0,0,0,5,8,0,0,0
+2024,BLUEBERRY,California,California,3,2,1,0,2,0,0,3,0,0,0
+2024,BLUEBERRY,Imported,Chile,4,3,1,0,3,0,0,4,0,0,0
+2024,BLUEBERRY,Imported,Mexico,9,8,1,0,0,0,8,9,3,3,1
+2024,BLUEBERRY,Imported,Peru,8,7,1,0,0,3,4,8,0,0,0
+2024,BLUEBERRY,Other US / unspecified,United States (other / unspecified),14,12,2,0,1,2,9,14,0,0,0
+2024,"BOK CHOY (CHOY SUM, PAK CHOI)",California,California,11,10,1,0,2,4,4,11,1,0,1
+2024,"BOK CHOY (CHOY SUM, PAK CHOI)",Imported,Mexico,5,5,0,0,0,1,4,5,2,1,1
+2024,"BOK CHOY (CHOY SUM, PAK CHOI)",Other US / unspecified,United States (other / unspecified),5,1,4,0,0,0,1,5,0,0,0
+2024,"BOK CHOY (CHOY SUM, PAK CHOI)",Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2024,BROCCOFLOWER,California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,BROCCOLI,California,California,12,5,7,0,2,1,2,12,0,0,0
+2024,BROCCOLI,Imported,Mexico,2,1,1,0,0,1,0,2,0,0,0
+2024,BROCCOLI,Other US / unspecified,United States (other / unspecified),14,7,7,0,5,1,1,14,0,0,0
+2024,BRUSSELS SPROUTS,California,California,2,1,1,0,0,1,0,2,0,0,0
+2024,BRUSSELS SPROUTS,Imported,Mexico,4,3,1,0,0,1,2,4,0,0,0
+2024,BRUSSELS SPROUTS,Other US / unspecified,United States (other / unspecified),5,4,1,0,1,3,0,5,0,0,0
+2024,CABBAGE,California,California,9,2,7,0,2,0,0,9,0,0,0
+2024,CABBAGE,Imported,Mexico,4,1,3,0,1,0,0,4,0,0,0
+2024,CABBAGE,Other US / unspecified,United States (other / unspecified),17,3,14,0,2,0,1,17,0,0,0
+2024,"CABBAGE, SAVOY",California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,CANTALOUPE,California,California,3,3,0,0,3,0,0,3,0,0,0
+2024,CANTALOUPE,Imported,Costa Rica,1,1,0,0,0,0,1,1,0,0,0
+2024,CANTALOUPE,Imported,Guatemala,3,3,0,0,1,1,1,3,0,0,0
+2024,CANTALOUPE,Imported,Honduras,3,2,1,0,0,2,0,3,0,0,0
+2024,CANTALOUPE,Imported,Mexico,1,1,0,0,1,0,0,1,0,0,0
+2024,CANTALOUPE,Other US / unspecified,United States (other / unspecified),9,4,5,0,1,2,1,9,0,0,0
+2024,CARROTS (ROOT CROP),California,California,39,23,16,0,7,11,5,39,0,0,0
+2024,CARROTS (ROOT CROP),Imported,Canada,8,3,5,0,0,1,2,8,0,0,0
+2024,CARROTS (ROOT CROP),Imported,Mexico,9,1,8,0,0,1,0,9,0,0,0
+2024,CARROTS (ROOT CROP),Other US / unspecified,United States (other / unspecified),59,36,23,0,17,9,10,59,0,0,0
+2024,CARROTS (ROOT CROP),Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2024,CAULIFLOWER,California,California,19,3,16,0,3,0,0,19,0,0,0
+2024,CAULIFLOWER,Other US / unspecified,United States (other / unspecified),18,5,13,0,5,0,0,18,0,0,0
+2024,CELERY (LEAFY VEGETABLE),California,California,9,9,0,0,0,1,8,9,0,0,0
+2024,CELERY (LEAFY VEGETABLE),Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,2,0,0,0
+2024,CHAYOTE (CHRISTOPHENES),Imported,Costa Rica,16,7,9,0,4,2,1,16,1,1,0
+2024,CHAYOTE (CHRISTOPHENES),Imported,Guatemala,2,1,1,0,1,0,0,2,0,0,0
+2024,CHAYOTE (CHRISTOPHENES),Imported,Mexico,53,13,40,0,11,1,1,53,5,4,2
+2024,CHAYOTE (CHRISTOPHENES),Unknown,Unknown,2,0,2,0,0,0,0,2,0,0,0
+2024,CHERRY,California,California,4,4,0,0,0,0,4,4,0,0,0
+2024,CHERRY,Imported,Chile,2,2,0,0,0,0,2,2,0,0,0
+2024,CHERRY,Other US / unspecified,United States (other / unspecified),8,8,0,0,0,0,8,8,0,0,0
+2024,CHINESE BROCCOLI (WHITE FLOWERING) (GAI LON),Other US / unspecified,United States (other / unspecified),2,2,0,0,1,0,1,2,0,0,0
+2024,"CHINESE CABBAGE (NAPA, WONG BOK, CELERY CABBAGE)",California,California,3,1,2,0,0,1,0,3,1,1,0
+2024,"CHINESE CABBAGE (NAPA, WONG BOK, CELERY CABBAGE)",Imported,Canada,1,1,0,0,1,0,0,1,0,0,0
+2024,"CHINESE CABBAGE (NAPA, WONG BOK, CELERY CABBAGE)",Imported,Mexico,1,1,0,0,1,0,0,1,0,0,0
+2024,"CHINESE CABBAGE (NAPA, WONG BOK, CELERY CABBAGE)",Other US / unspecified,United States (other / unspecified),3,2,1,0,2,0,0,3,0,0,0
+2024,"CHINESE GREENS, CHINESE LEAFY VEGETABLES",Imported,Mexico,1,1,0,0,0,0,1,1,1,1,0
+2024,"CHINESE RADISH/DAIKON (LOBOK, JAPANESE RADISH)",California,California,6,3,3,0,3,0,0,6,0,0,0
+2024,"CHINESE RADISH/DAIKON (LOBOK, JAPANESE RADISH)",Imported,Korea,1,1,0,0,0,1,0,1,1,1,0
+2024,"CHINESE RADISH/DAIKON (LOBOK, JAPANESE RADISH)",Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,3,0,0,0
+2024,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",California,California,3,1,2,0,0,0,1,3,1,1,0
+2024,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",Other US / unspecified,United States (other / unspecified),3,2,1,0,1,0,1,3,0,0,0
+2024,"CILANTRO (CHINESE PARSLEY, CORIANDER LEAVES)",Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2024,COCONUT (SUBTROPICAL AND TROPICAL FRUIT),Imported,Mexico,4,1,3,0,1,0,0,4,0,0,0
+2024,COCONUT (SUBTROPICAL AND TROPICAL FRUIT),Imported,Vietnam,1,0,1,0,0,0,0,1,0,0,0
+2024,COLLARDS,Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,2,0,0,0
+2024,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",California,California,32,0,32,0,0,0,0,32,0,0,0
+2024,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",Imported,Mexico,33,1,32,0,1,0,0,33,1,1,0
+2024,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",Other US / unspecified,United States (other / unspecified),31,0,31,0,0,0,0,31,0,0,0
+2024,"CORN, SWEET (FRESH MKT. AND GRAIN CROP)",Unknown,Unknown,3,0,3,0,0,0,0,3,0,0,0
+2024,"CUCUMBER (PICKLING, CHINESE, ETC.)",Imported,Canada,11,10,1,0,3,3,4,11,0,0,0
+2024,"CUCUMBER (PICKLING, CHINESE, ETC.)",Imported,Mexico,59,47,12,0,11,13,23,59,5,2,3
+2024,"CUCUMBER (PICKLING, CHINESE, ETC.)",Other US / unspecified,United States (other / unspecified),4,2,2,0,2,0,0,4,0,0,0
+2024,"CUCUMBER (PICKLING, CHINESE, ETC.)",Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2024,DATE,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,DILL,Imported,Mexico,1,1,0,0,0,0,1,1,1,1,0
+2024,"DRAGONFRUIT, PITAYAH, PITAHAY",Imported,Ecuador,6,4,2,0,3,0,1,6,1,0,1
+2024,"DRAGONFRUIT, PITAYAH, PITAHAY",Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2024,EGGPLANT (ORIENTAL EGGPLANT),California,California,23,6,17,0,3,3,0,23,0,0,0
+2024,EGGPLANT (ORIENTAL EGGPLANT),Imported,Mexico,48,36,12,0,14,12,10,48,2,1,1
+2024,EGGPLANT (ORIENTAL EGGPLANT),Other US / unspecified,United States (other / unspecified),15,7,8,0,6,1,0,15,0,0,0
+2024,EGGPLANT (ORIENTAL EGGPLANT),Unknown,Unknown,2,0,2,0,0,0,0,2,0,0,0
+2024,"FENNEL (SWEET OR FLORENCE; SWEET ANISE, FINOCCHIO)",California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,"FENNEL (SWEET OR FLORENCE; SWEET ANISE, FINOCCHIO)",Other US / unspecified,United States (other / unspecified),3,0,3,0,0,0,0,3,0,0,0
+2024,FIG,California,California,3,1,2,0,1,0,0,3,1,1,0
+2024,GAI CHOY (LOOSE LEAF),Imported,Mexico,1,1,0,0,0,0,1,1,1,0,1
+2024,GARBANZOS (INCLUDING CHICK PEAS),Imported,Mexico,2,2,0,0,2,0,0,2,1,1,0
+2024,GARLIC,California,California,2,0,2,0,0,0,0,2,0,0,0
+2024,GARLIC,Imported,China (mainland),4,1,3,0,1,0,0,4,0,0,0
+2024,GARLIC,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,GINGER ROOT,Imported,China (mainland),4,3,1,0,2,1,0,4,3,1,2
+2024,GINGER ROOT,Imported,Peru,2,0,2,0,0,0,0,2,0,0,0
+2024,GRAPEFRUIT,California,California,14,13,1,0,2,5,6,14,0,0,0
+2024,GRAPEFRUIT,Imported,South Africa,1,0,1,0,0,0,0,1,0,0,0
+2024,GRAPEFRUIT,Other US / unspecified,United States (other / unspecified),6,4,2,0,3,0,1,6,0,0,0
+2024,GRAPES (ALL OR UNSPEC),California,California,41,35,6,0,0,3,32,41,1,0,1
+2024,GRAPES (ALL OR UNSPEC),Imported,Chile,31,31,0,0,1,5,25,31,1,0,1
+2024,GRAPES (ALL OR UNSPEC),Imported,Korea,1,1,0,0,0,0,1,1,0,0,0
+2024,GRAPES (ALL OR UNSPEC),Imported,Mexico,15,11,4,0,2,3,6,15,1,0,1
+2024,GRAPES (ALL OR UNSPEC),Imported,Peru,12,11,1,0,0,0,11,12,0,0,0
+2024,GRAPES (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),24,22,2,0,0,1,21,24,0,0,0
+2024,GUAVA (SUBTROPICAL AND TROPICAL FRUIT),California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,GUAVA (SUBTROPICAL AND TROPICAL FRUIT),Imported,Mexico,2,2,0,0,0,2,0,2,1,0,1
+2024,HONEYDEW AND/OR HONEY BALL MELONS,California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,HONEYDEW AND/OR HONEY BALL MELONS,Imported,Guatemala,1,1,0,0,0,1,0,1,0,0,0
+2024,HONEYDEW AND/OR HONEY BALL MELONS,Imported,Mexico,4,3,1,0,2,1,0,4,0,0,0
+2024,HONEYDEW AND/OR HONEY BALL MELONS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,"JICAMA (MEXICAN TURNUP, YAM BEAN)",California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,"JICAMA (MEXICAN TURNUP, YAM BEAN)",Imported,Mexico,19,19,0,0,18,1,0,19,0,0,0
+2024,"JICAMA (MEXICAN TURNUP, YAM BEAN)",Other US / unspecified,United States (other / unspecified),2,2,0,0,2,0,0,2,0,0,0
+2024,KALE,California,California,25,11,14,0,2,4,5,25,4,3,1
+2024,KALE,Imported,Mexico,13,11,2,0,2,3,6,13,2,1,1
+2024,KALE,Other US / unspecified,United States (other / unspecified),28,13,15,0,4,3,6,28,0,0,0
+2024,KIWI FRUIT FUZZY,California,California,18,4,14,0,4,0,0,18,0,0,0
+2024,KIWI FRUIT FUZZY,Imported,Chile,16,11,5,0,7,4,0,16,0,0,0
+2024,KIWI FRUIT FUZZY,Imported,Greece,10,6,4,0,5,1,0,10,1,1,0
+2024,KIWI FRUIT FUZZY,Imported,Italy,10,3,7,0,2,1,0,10,0,0,0
+2024,KIWI FRUIT FUZZY,Imported,Netherlands,1,0,1,0,0,0,0,1,0,0,0
+2024,KIWI FRUIT FUZZY,Imported,New Zealand,11,0,11,0,0,0,0,11,0,0,0
+2024,KIWI FRUIT FUZZY,Other US / unspecified,United States (other / unspecified),14,3,11,0,3,0,0,14,0,0,0
+2024,KOHLRABI,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,1,0,0,0
+2024,LEEK,California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,LEEK,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2024,LEEK,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,LEMON,California,California,20,19,1,0,0,1,18,20,0,0,0
+2024,LEMON,Imported,Argentina,1,1,0,0,0,0,1,1,0,0,0
+2024,LEMON,Imported,Chile,2,2,0,0,0,0,2,2,0,0,0
+2024,LEMON,Imported,Mexico,1,1,0,0,0,0,1,1,0,0,0
+2024,LEMON,Other US / unspecified,United States (other / unspecified),9,9,0,0,2,0,7,9,0,0,0
+2024,LEMON,Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2024,LEMONGRASS,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,"LETTUCE, HEAD (ALL OR UNSPEC)",California,California,13,7,6,0,4,2,1,13,0,0,0
+2024,"LETTUCE, HEAD (ALL OR UNSPEC)",Other US / unspecified,United States (other / unspecified),18,11,7,0,5,5,1,18,0,0,0
+2024,"LETTUCE, HEAD (ALL OR UNSPEC)",Unknown,Unknown,1,1,0,0,1,0,0,1,0,0,0
+2024,"LETTUCE, LEAF (ALL OR UNSPEC)",California,California,83,59,24,0,6,6,47,83,0,0,0
+2024,"LETTUCE, LEAF (ALL OR UNSPEC)",Other US / unspecified,United States (other / unspecified),48,43,5,0,4,3,36,48,2,2,0
+2024,"LETTUCE, LEAF (ALL OR UNSPEC)",Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2024,"LIME (MEXICAN PERSIAN, ETC.)",California,California,1,1,0,0,0,1,0,1,0,0,0
+2024,"LIME (MEXICAN PERSIAN, ETC.)",Imported,Mexico,28,15,13,0,7,6,2,28,0,0,0
+2024,"LIME (MEXICAN PERSIAN, ETC.)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,"LIME (MEXICAN PERSIAN, ETC.)",Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2024,LOTUS ROOT (EAST INDIAN LOTUS),Imported,China (mainland),2,2,0,0,1,1,0,2,2,2,0
+2024,"MAMEY (MAMMEE APPLE, SOUTH AMERICAN APRICOT)",Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,MANGO,Imported,Brazil,8,8,0,0,0,8,0,8,0,0,0
+2024,MANGO,Imported,Ecuador,13,1,12,0,1,0,0,13,0,0,0
+2024,MANGO,Imported,Mexico,89,6,83,0,3,3,0,89,4,4,0
+2024,MANGO,Imported,Peru,7,4,3,0,4,0,0,7,0,0,0
+2024,MANGO,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0
+2024,MANIOC (CASSAVA),Imported,Costa Rica,3,0,3,0,0,0,0,3,0,0,0
+2024,MELONS (ALL OR UNSPEC),California,California,2,1,1,0,0,1,0,2,0,0,0
+2024,MELONS (ALL OR UNSPEC),Imported,Mexico,1,1,0,0,0,1,0,1,0,0,0
+2024,MELONS (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,MUSHROOMS,California,California,4,1,3,0,0,1,0,4,0,0,0
+2024,MUSHROOMS,Imported,Canada,14,2,12,0,2,0,0,14,0,0,0
+2024,MUSHROOMS,Other US / unspecified,United States (other / unspecified),6,3,3,0,3,0,0,6,0,0,0
+2024,MUSKMELON,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,"MUSTARD GREENS, (LEAFY VEGETABLE)",California,California,2,2,0,0,0,1,1,2,0,0,0
+2024,"MUSTARD GREENS, (LEAFY VEGETABLE)",Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2024,NECTARINE,California,California,46,41,5,0,12,3,26,46,0,0,0
+2024,NECTARINE,Imported,Chile,18,18,0,0,1,5,12,18,0,0,0
+2024,NECTARINE,Other US / unspecified,United States (other / unspecified),15,13,2,0,4,4,5,15,0,0,0
+2024,OKRA (GUMBO),California,California,2,0,2,0,0,0,0,2,0,0,0
+2024,OKRA (GUMBO),Imported,Honduras,3,1,2,0,0,0,1,3,0,0,0
+2024,OKRA (GUMBO),Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,4,0,0,0
+2024,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",California,California,8,1,7,0,1,0,0,8,0,0,0
+2024,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Imported,Mexico,2,1,1,0,1,0,0,2,0,0,0
+2024,"ONION (DRY, SPANISH, WHITE, YELLOW, RED, ETC.)",Other US / unspecified,United States (other / unspecified),32,0,32,0,0,0,0,32,0,0,0
+2024,ONIONS (GREEN),Imported,Mexico,19,12,7,0,1,7,4,19,0,0,0
+2024,ONIONS (GREEN),Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0
+2024,ONIONS (GREEN),Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2024,ORANGE (ALL OR UNSPEC),California,California,82,78,4,0,3,25,50,82,0,0,0
+2024,ORANGE (ALL OR UNSPEC),Imported,Australia,5,5,0,0,0,1,4,5,0,0,0
+2024,ORANGE (ALL OR UNSPEC),Imported,Chile,7,7,0,0,0,0,7,7,0,0,0
+2024,ORANGE (ALL OR UNSPEC),Imported,Mexico,3,1,2,0,0,0,1,3,0,0,0
+2024,ORANGE (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),23,20,3,0,1,8,11,23,0,0,0
+2024,ORANGE (ALL OR UNSPEC),Unknown,Unknown,1,1,0,0,0,1,0,1,0,0,0
+2024,PAPAYA,Imported,Mexico,12,11,1,0,5,2,4,12,1,1,0
+2024,PARSLEY (LEAFY VEGETABLE),California,California,1,1,0,0,0,1,0,1,0,0,0
+2024,PARSLEY (LEAFY VEGETABLE),Other US / unspecified,United States (other / unspecified),2,1,1,0,0,0,1,2,0,0,0
+2024,"PASSION FRUIT (TAMARILLO, PURPLE GRANADILLA)",California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,PEACH,California,California,73,65,8,0,9,14,42,73,1,1,0
+2024,PEACH,Imported,Chile,16,16,0,0,1,2,13,16,0,0,0
+2024,PEACH,Other US / unspecified,United States (other / unspecified),16,16,0,0,3,3,10,16,0,0,0
+2024,PEAR,California,California,3,2,1,0,1,0,1,3,0,0,0
+2024,PEAR,Imported,Argentina,1,1,0,0,0,0,1,1,0,0,0
+2024,PEAR,Imported,Japan,1,0,1,0,0,0,0,1,0,0,0
+2024,PEAR,Other US / unspecified,United States (other / unspecified),5,5,0,0,1,2,2,5,0,0,0
+2024,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",California,California,2,2,0,0,0,0,2,2,0,0,0
+2024,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Imported,China (mainland),6,5,1,0,3,0,2,6,1,1,0
+2024,"PEAR, ASIAN (ORIENTAL PEAR, YA, YA LI, NASHI)",Other US / unspecified,United States (other / unspecified),4,3,1,0,1,0,2,4,0,0,0
+2024,PEAS (SEED & POD VEGETABLE),Imported,Mexico,1,1,0,0,1,0,0,1,0,0,0
+2024,PEAS (SEED & POD VEGETABLE),Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2024,PEPPERS (CHILI TYPE),California,California,6,1,5,0,0,1,0,6,0,0,0
+2024,PEPPERS (CHILI TYPE),Imported,Mexico,26,20,6,0,4,5,11,26,4,4,0
+2024,PEPPERS (CHILI TYPE),Other US / unspecified,United States (other / unspecified),7,3,4,0,2,1,0,7,0,0,0
+2024,PEPPERS (NON-CHILI),California,California,18,12,6,0,4,2,6,18,0,0,0
+2024,PEPPERS (NON-CHILI),Imported,Canada,5,3,2,0,3,0,0,5,0,0,0
+2024,PEPPERS (NON-CHILI),Imported,Mexico,33,27,6,0,5,2,20,33,1,1,0
+2024,PEPPERS (NON-CHILI),Other US / unspecified,United States (other / unspecified),19,9,10,0,5,4,0,19,0,0,0
+2024,PEPPERS (NON-CHILI),Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2024,PERSIMMON,California,California,24,2,22,0,2,0,0,24,0,0,0
+2024,PERSIMMON,Imported,Chile,1,0,1,0,0,0,0,1,0,0,0
+2024,PERSIMMON,Other US / unspecified,United States (other / unspecified),7,0,7,0,0,0,0,7,0,0,0
+2024,PERSIMMON,Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2024,PINEAPPLE,Imported,Costa Rica,24,22,2,0,19,0,3,24,0,0,0
+2024,PINEAPPLE,Imported,Honduras,1,1,0,0,1,0,0,1,0,0,0
+2024,PINEAPPLE,Imported,Mexico,1,1,0,0,0,1,0,1,1,1,0
+2024,PINEAPPLE,Other US / unspecified,United States (other / unspecified),1,1,0,0,1,0,0,1,0,0,0
+2024,PLANTAIN,Imported,Guatemala,1,1,0,0,0,0,1,1,0,0,0
+2024,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),California,California,9,8,1,0,5,3,0,9,0,0,0
+2024,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),Imported,Chile,6,6,0,0,5,1,0,6,0,0,0
+2024,PLUM (INCLUDES WILD PLUMS FOR HUMAN CONSUMPTION),Other US / unspecified,United States (other / unspecified),7,5,2,0,3,0,2,7,0,0,0
+2024,"PLUM, JAPANESE",California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,"PLUM, JAPANESE",Other US / unspecified,United States (other / unspecified),2,1,1,0,0,1,0,2,0,0,0
+2024,PLUOT,California,California,2,1,1,0,0,0,1,2,0,0,0
+2024,PLUOT,Other US / unspecified,United States (other / unspecified),1,1,0,0,0,1,0,1,0,0,0
+2024,POMEGRANATE (MISCELLANEOUS FRUIT),California,California,6,6,0,0,0,4,2,6,1,1,0
+2024,POMEGRANATE (MISCELLANEOUS FRUIT),Imported,Argentina,1,1,0,0,0,1,0,1,1,1,0
+2024,POMEGRANATE (MISCELLANEOUS FRUIT),Other US / unspecified,United States (other / unspecified),2,1,1,0,0,1,0,2,0,0,0
+2024,POMELO (SHADDOCK) (CITRUS GRANDIS),California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,POMELO (SHADDOCK) (CITRUS GRANDIS),Imported,China (mainland),1,1,0,0,0,1,0,1,0,0,0
+2024,POMELO (SHADDOCK) (CITRUS GRANDIS),Imported,Vietnam,1,1,0,0,0,0,1,1,1,1,1
+2024,POMELO (SHADDOCK) (CITRUS GRANDIS),Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2024,"POTATO (WHITE, IRISH, RED, RUSSET)",California,California,14,9,5,0,9,0,0,14,0,0,0
+2024,"POTATO (WHITE, IRISH, RED, RUSSET)",Imported,Canada,1,1,0,0,0,0,1,1,0,0,0
+2024,"POTATO (WHITE, IRISH, RED, RUSSET)",Other US / unspecified,United States (other / unspecified),47,43,4,0,22,13,8,47,0,0,0
+2024,PRICKLYPEAR (CACTUS PEAR),Imported,Mexico,7,4,3,0,3,0,1,7,4,3,1
+2024,PRICKLYPEAR CACTUS PADS,California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,PRICKLYPEAR CACTUS PADS,Imported,Mexico,11,8,3,0,4,1,3,11,7,7,3
+2024,QUINCE,California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,QUINCE,Other US / unspecified,United States (other / unspecified),1,0,1,0,0,0,0,1,0,0,0
+2024,RADISH,California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,RADISH,Imported,Mexico,6,2,4,0,1,1,0,6,0,0,0
+2024,RADISH,Other US / unspecified,United States (other / unspecified),7,4,3,0,3,1,0,7,0,0,0
+2024,RADISH TOPS,Imported,Mexico,4,1,3,0,0,0,1,4,0,0,0
+2024,RADISH TOPS,Other US / unspecified,United States (other / unspecified),2,2,0,0,1,1,0,2,0,0,0
+2024,RAMBUTAN,Imported,Mexico,1,0,1,0,0,0,0,1,0,0,0
+2024,RASPBERRY (ALL OR UNSPEC),California,California,2,2,0,0,0,0,2,2,0,0,0
+2024,RASPBERRY (ALL OR UNSPEC),Imported,Mexico,14,9,5,0,1,3,5,14,0,0,0
+2024,RASPBERRY (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),3,3,0,0,0,1,2,3,0,0,0
+2024,RHUBARB,Imported,Canada,1,0,1,0,0,0,0,1,0,0,0
+2024,RHUBARB,Imported,Netherlands,1,0,1,0,0,0,0,1,0,0,0
+2024,RHUBARB,Other US / unspecified,United States (other / unspecified),10,0,10,0,0,0,0,10,0,0,0
+2024,SPINACH,California,California,32,29,3,0,4,0,25,32,0,0,0
+2024,SPINACH,Imported,Mexico,2,2,0,0,0,0,2,2,1,1,0
+2024,SPINACH,Other US / unspecified,United States (other / unspecified),43,41,2,0,1,3,37,43,0,0,0
+2024,SPINACH,Unknown,Unknown,1,1,0,0,0,0,1,1,0,0,0
+2024,SQUASH (SUMMER),California,California,4,2,2,0,1,0,1,4,0,0,0
+2024,SQUASH (SUMMER),Imported,Mexico,50,20,30,0,9,6,5,50,1,1,0
+2024,SQUASH (SUMMER),Other US / unspecified,United States (other / unspecified),11,2,9,0,2,0,0,11,0,0,0
+2024,SQUASH (SUMMER),Unknown,Unknown,1,0,1,0,0,0,0,1,0,0,0
+2024,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",California,California,6,0,6,0,0,0,0,6,0,0,0
+2024,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",Imported,Mexico,5,1,4,0,1,0,0,5,0,0,0
+2024,"SQUASH (WINTER) (HUBBARD SQUASH, CALABAZA, ETC.)",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0
+2024,STRAWBERRY (ALL OR UNSPEC),California,California,69,59,10,0,2,4,53,69,3,0,3
+2024,STRAWBERRY (ALL OR UNSPEC),Imported,Mexico,18,17,1,0,2,2,13,18,0,0,0
+2024,STRAWBERRY (ALL OR UNSPEC),Other US / unspecified,United States (other / unspecified),31,25,6,0,0,1,24,31,0,0,0
+2024,"SUGARCANE (SUGAR CROP) (RATOON, SUGARCANE STUBBLE)",California,California,1,0,1,0,0,0,0,1,0,0,0
+2024,SWEET POTATO,California,California,11,0,11,0,0,0,0,11,0,0,0
+2024,SWEET POTATO,Other US / unspecified,United States (other / unspecified),20,3,17,0,3,0,0,20,1,1,0
+2024,SWISS CHARD (SPINACH BEET),Other US / unspecified,United States (other / unspecified),1,1,0,0,0,0,1,1,0,0,0
+2024,TANGELO,California,California,1,1,0,0,0,1,0,1,0,0,0
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",California,California,10,8,2,0,1,2,5,10,0,0,0
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Chile,5,5,0,0,0,0,5,5,0,0,0
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Israel,3,3,0,0,0,1,2,3,0,0,0
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Imported,Peru,9,9,0,0,0,0,9,9,3,2,1
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Other US / unspecified,United States (other / unspecified),2,2,0,0,0,0,2,2,0,0,0
+2024,"TANGERINE (MANDARIN, SATSUMA, MURCOTT, ETC.)",Unknown,Unknown,2,2,0,0,1,0,1,2,0,0,0
+2024,TARO (DASHEEN),Imported,Costa Rica,1,0,1,0,0,0,0,1,0,0,0
+2024,TARO (DASHEEN),Imported,Ecuador,1,1,0,0,0,1,0,1,1,1,0
+2024,TEJOCOTE,Imported,Mexico,2,1,1,0,0,0,1,2,1,1,1
+2024,TOMATILLO,California,California,1,1,0,0,1,0,0,1,0,0,0
+2024,TOMATILLO,Imported,Mexico,81,27,54,0,15,8,4,81,2,2,1
+2024,TOMATILLO,Other US / unspecified,United States (other / unspecified),4,0,4,0,0,0,0,4,0,0,0
+2024,TOMATILLO,Unknown,Unknown,3,1,2,0,1,0,0,3,0,0,0
+2024,TOMATO,California,California,5,4,1,0,0,2,2,5,0,0,0
+2024,TOMATO,Imported,Canada,1,1,0,0,0,1,0,1,0,0,0
+2024,TOMATO,Imported,Mexico,62,41,21,0,13,12,16,62,0,0,0
+2024,TOMATO,Other US / unspecified,United States (other / unspecified),8,4,4,0,1,1,2,8,0,0,0
+2024,TURNIP GREENS,California,California,5,5,0,0,0,0,5,5,2,1,1
+2024,TURNIP GREENS,Other US / unspecified,United States (other / unspecified),10,8,2,0,1,1,6,10,0,0,0
+2024,TURNIP ROOTS,Other US / unspecified,United States (other / unspecified),2,1,1,0,1,0,0,2,0,0,0
+2024,WATERMELONS,Imported,Mexico,5,0,5,0,0,0,0,5,0,0,0
+2024,WATERMELONS,Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0
+2024,"YAMS, TRUE (LISBON & WHITE YAM)",California,California,2,0,2,0,0,0,0,2,0,0,0
+2024,"YAMS, TRUE (LISBON & WHITE YAM)",Other US / unspecified,United States (other / unspecified),2,0,2,0,0,0,0,2,0,0,0

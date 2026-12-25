@@ -1,0 +1,13 @@
+/* Groundwater uses the established editorial dashboard theme. */
+.groundwater .filters{grid-template-columns:.65fr 1fr 1.65fr}
+.groundwater .intro h1{max-width:950px}
+.groundwater .legend .swatch{display:inline-block;width:22px;height:13px;border-radius:2px;border:1px solid #bfc9c4}
+.groundwater #chemRank,.groundwater #gwpa{min-width:700px}
+.groundwater .table-scroll tbody tr.selected{background:#dcebe3;font-weight:700}
+.groundwater .table-scroll tbody tr:hover{background:#e0e9de}
+.groundwater #map path:focus{stroke-width:2.5;stroke:#132e34}
+@media(max-width:550px){.groundwater .filters{grid-template-columns:1fr 1fr}.groundwater .filters label:last-child{grid-column:1/-1}.groundwater #annual{min-width:600px}.groundwater #chemRank,.groundwater #gwpa{min-width:760px}}
+
+.groundwater .analysis-grid .small-control{flex:0 0 165px}
+.groundwater .analysis-grid .cardhead>div{min-width:0}
+@media(max-width:550px){.groundwater .analysis-grid .small-control{flex:1 1 100%}}

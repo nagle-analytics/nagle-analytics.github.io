@@ -10,17 +10,19 @@
   const changeClass=d=>d.change==null?3:d.change<-5?0:d.change>5?2:1;
   const cell=d=>d.pounds==null?-1:changeClass(d)*3+volClass(d);
   const color=d=>d.pounds==null?missingColor:palette[changeClass(d)][volClass(d)];
-  let year=2024,preferredBasis="published",basis="published",rows=[],ranked=[],byFips=new Map(),total=0,available=0,comparisonAllowed=false,comparisonReason="",selected=null,hovered=null,filter=null,downloadURL=null;
+  let year=2024,allow2015Published=false,preferredBasis="published",basis="published",rows=[],ranked=[],byFips=new Map(),total=0,available=0,comparisonAllowed=false,comparisonReason="",selected=null,hovered=null,filter=null,downloadURL=null;
   const tooltip=d3.select("body").append("div").attr("class","tooltip").attr("hidden",true).attr("aria-hidden","true");
   try{
-    const [history,geo,sources]=await Promise.all([
+    const [history,geo,sources,statewideReport]=await Promise.all([
       d3.csv("data/pesticides/county-pesticide-use-1990-2024.csv",d=>({...d,year:+d.year,archive_pounds:number(d.archive_pounds),archive_apps:number(d.archive_apps),archive_acres:number(d.archive_acres),archive_rows:number(d.archive_rows),archive_blank_pounds:number(d.archive_blank_pounds),published_pounds:number(d.published_pounds),published_prior_pounds:number(d.published_prior_pounds),published_rank:number(d.published_rank),published_apps:number(d.published_apps),published_acres:number(d.published_acres)})),
       d3.json("data/pesticides/ca-counties-2024.geojson"),
-      d3.json("data/pesticides/year-sources.json")
+      d3.json("data/pesticides/year-sources.json"),
+      d3.csv("data/pesticides/statewide-total-2015-2024.csv",d=>({year:+d.year,pounds:+d.pounds}))
     ]);
     if(history.length!==35*58||geo.features.length!==58)throw Error("Incomplete annual county dataset");
     const groups=d3.group(history,d=>d.year),geoIDs=new Set(geo.features.map(f=>f.properties.fips));
     if(groups.size!==35||[...groups.values()].some(list=>list.length!==58||new Set(list.map(d=>d.fips)).size!==58||list.some(d=>!geoIDs.has(d.fips))))throw Error("County/year keys did not join");
+    if(statewideReport.length!==10||statewideReport.some((d,i)=>d.year!==2015+i||!Number.isFinite(d.pounds)||d.pounds<=0))throw Error('Incomplete statewide annual-report series');
     const years=d3.range(2015,2025).reverse(),publishedYears=new Set(years.filter(y=>groups.get(y).some(d=>d.published_pounds!==null)));
     geo.features.forEach(f=>{
       if(d3.geoArea(f)>2*Math.PI){const polys=f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates;polys.forEach(poly=>poly.forEach(ring=>ring.reverse()));}
@@ -106,6 +108,26 @@
       s.attr("aria-label",comparisonAllowed?"Scatterplot of "+year+" pounds and percent change from "+(year-1):"Scatterplot of "+year+" pounds and county rank");
       s.append("text").attr("x",sm.left+sw/2).attr("y",400).attr("text-anchor","middle").attr("fill","#59666a").attr("font-size",11).text("Reported pounds, "+year+" (log scale)");s.append("text").attr("transform","translate(13,"+(sm.top+sh/2)+") rotate(-90)").attr("text-anchor","middle").attr("font-size",11).attr("fill","#59666a").text(yLabel);
     }
+    function setYear(y){year=y;allow2015Published=false;el("yearSelect").value=String(year);render();}
+    function drawStateTrend(){
+      const mode=el("stateTrendBasis").value, official=mode==="report", currentBasis=basis;
+      const series=official?statewideReport:years.slice().reverse().map(y=>{const rr=groups.get(y),key=currentBasis==="archive"?"archive_pounds":"published_pounds";return {year:y,pounds:d3.sum(rr,r=>r[key]),count:rr.filter(r=>r[key]!=null).length};});
+      const svg=d3.select("#stateTrendChart"),W=1050,H=340,m={l:76,r:38,t:30,b:48},w=W-m.l-m.r,h=H-m.t-m.b;svg.selectAll("*").remove();
+      const x=d3.scalePoint().domain(series.map(d=>d.year)).range([0,w]).padding(.45),y=d3.scaleLinear().domain([0,d3.max(series,d=>d.pounds)*1.12]).nice().range([h,0]),g=svg.append("g").attr("transform","translate("+m.l+","+m.t+")");
+      g.append("g").attr("class","axis chart-grid").call(d3.axisLeft(y).ticks(5).tickSize(-w).tickFormat(v=>v===0?"0":d3.format("~s")(v)));
+      g.append("g").attr("class","axis").attr("transform","translate(0,"+h+")").call(d3.axisBottom(x).tickFormat(String));
+      g.append("rect").attr("x",x(year)-x.step()*.45).attr("width",x.step()*.9).attr("y",0).attr("height",h).attr("fill","#176d6910");
+      g.append("path").datum(series).attr("d",d3.area().x(d=>x(d.year)).y0(h).y1(d=>y(d.pounds))).attr("fill","#176d6915");
+      g.append("path").datum(series).attr("d",d3.line().x(d=>x(d.year)).y(d=>y(d.pounds))).attr("fill","none").attr("stroke","#176d69").attr("stroke-width",3.5).attr("stroke-linejoin","round");
+      const read=d=>{el("stateTrendReadout").textContent=d.year+" · "+whole.format(d.pounds)+" lb"+(official?" · statewide annual-report total":" · "+d.count+" counties")+(d.year===year?" · selected map year":"");};
+      const points=g.selectAll("circle.trend-dot").data(series).join("circle").attr("class","trend-dot").attr("cx",d=>x(d.year)).attr("cy",d=>y(d.pounds)).attr("r",d=>d.year===year?8:5.5).attr("fill",d=>d.year===year?"#176d69":"#fcfaf5").attr("stroke","#176d69").attr("stroke-width",2.4).attr("tabindex",0).attr("role","button").attr("aria-pressed",d=>d.year===year).attr("aria-label",d=>d.year+": "+whole.format(d.pounds)+" pounds. Select map year.").on("pointerenter",(_,d)=>read(d)).on("focus",(_,d)=>read(d)).on("click",(_,d)=>setYear(d.year)).on("keydown",(e,d)=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setYear(d.year);}});
+      points.append("title").text(d=>d.year+": "+whole.format(d.pounds)+" pounds");
+      g.selectAll("text.trend-value").data(series).join("text").attr("class","trend-value").attr("x",d=>x(d.year)).attr("y",d=>y(d.pounds)-13).attr("text-anchor","middle").attr("font-size",13).attr("font-weight",d=>d.year===year?750:500).attr("fill","#33504f").text(d=>millions(d.pounds));
+      svg.append("text").attr("x",m.l+w/2).attr("y",H-6).attr("text-anchor","middle").attr("font-size",13).attr("fill","#59666a").text("Calendar year · reported active-ingredient pounds");
+      el("stateTrendSubtitle").textContent=official?"DPR statewide reported active-ingredient pounds, 2015–2024, from a single annual-report edition. Select a point to explore that year on the map.":"County sums on the selected "+(currentBasis==="archive"?"public archive disclosure":"published county comparison")+" basis. Select a point to explore that year on the map.";
+      el("stateTrendSource").innerHTML=official?'Source: <a href="https://www.cdpr.ca.gov/wp-content/uploads/2026/10/2024_pur_annual_report.pdf#page=23">2024 DPR Pesticide Use Annual Report, Table 16</a>. The annual report retrospectively revises past years; its statewide totals can differ from separate county comparison editions used above.':'County sums from the atlas data: '+(currentBasis==="archive"?"numeric disclosed pounds only; confidential adjuvant components are omitted.":"annual comparison editions can revise earlier numbers; adjacent values on this line can differ from the same-edition year-over-year comparison.")+' The official annual-report series is available in the trend selector.';
+      read(series.find(d=>d.year===year));
+    }
     function drawTable(){
       const tbody=d3.select("#countyTable tbody");tbody.selectAll("*").remove();
       const tr=tbody.selectAll("tr").data(ranked).join("tr");
@@ -116,7 +138,7 @@
       if(downloadURL)URL.revokeObjectURL(downloadURL);downloadURL=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));el("downloadYear").href=downloadURL;el("downloadYear").download="california-pur-"+year+"-"+basis+".csv";
     }
     function render(){
-      basis=preferredBasis==="published"&&publishedYears.has(year)?"published":"archive";
+      basis=preferredBasis==="published"&&publishedYears.has(year)&&(year!==2015||allow2015Published)?"published":"archive";
       const src=sources[String(year)],priorGroup=groups.get(year-1),priorLookup=new Map((priorGroup||[]).map(d=>[d.fips,d]));
       comparisonReason=year===1990?"1990 begins the standardized full-use series; no prior year is compared.":basis==="archive"&&year===2003?"DPR changed archive disclosure in 2003 (adjuvant chemical components omitted); change across this break is not comparable.":basis==="published"&&!groups.get(year).some(d=>d.published_prior_pounds!==null)?"No verified prior-year published comparison for this edition.":"";
       comparisonAllowed=comparisonReason==="";
@@ -129,10 +151,11 @@
       el("basisSelect").querySelector('option[value="published"]').disabled=!publishedYears.has(year);el("basisSelect").value=basis;
       if(basis==="published"){
         el("basisNote").textContent="DPR "+src.published_edition+" county comparison"+(src.published_edition!==year?" (prior-year "+year+" column)":"")+". Each change uses the prior year from the same report; historical revisions may differ from other editions. "+(src.published_auxiliary?(src.published_auxiliary_count<58?"Application counts and acres withheld for "+(58-src.published_auxiliary_count)+" counties where published pound tables differ.":"Application counts and acres use the matching county totals."):"Application counts and acres are unavailable in the verified published table.");
+        if(year===2015)el("basisNote").textContent+=" The verified 2015 published column has no comparable 2014 county column. Switch to public archive to compare 2015 versus 2014.";
         el("selectedSource").href=src.published_comparison_url;el("totalScope").textContent="DPR published county-level pounds";
       }else{
         const blanks=d3.sum(rows,d=>d.archive_blank_pounds);
-        el("basisNote").textContent=(!publishedYears.has(year)?"No verified DPR published county total edition for "+year+"; showing public archive. ":"")+"Sum of disclosed numeric AI pounds; "+whole.format(blanks)+" blank pound records excluded, not zero. "+(year>=2003?"DPR omits adjuvant chemical components from archives from 2003. ":"")+(comparisonReason||"")+(year===2015?" The 2014 archive is used solely as the comparison baseline.":"");
+        el("basisNote").textContent=(!publishedYears.has(year)?"No verified DPR published county total edition for "+year+"; showing public archive. ":"")+"Sum of disclosed numeric AI pounds; "+whole.format(blanks)+" blank pound records excluded, not zero. "+(year>=2003?"DPR omits adjuvant chemical components from archives from 2003. ":"")+(comparisonReason||"")+(year===2015?" The 2014 archive is used solely as the comparison baseline; 2015 defaults to this comparable basis. The published 2015 column may still be selected.":"");
         el("selectedSource").href=src.archive_url;el("totalScope").textContent="Public archive disclosed numeric AI pounds";
       }
       el("totalLabel").textContent=(available<58?"Available county subtotal":"Reported pounds")+" · "+year;el("stateTotal").textContent=millions(total)+" lb";
@@ -144,14 +167,15 @@
       el("topShareNote").textContent=ranked.slice(0,3).map(d=>d.county).join(", ")+(available<58?" · available counties":"");
       el("tableNote").textContent="Amounts displayed to whole units. Unavailable is not zero. "+(basis==="archive"?"Auxiliary measures are calculated from unique product-use records; source blank pounds excluded.":"Auxiliary figures are from published county total tables only where pound amounts reconcile.");
       el("countyMap").setAttribute("aria-label","Interactive "+year+" California pesticide use county map, "+(comparisonAllowed?"change and pounds":"pounds only"));
-      hovered=null;filter=null;hideTip();buildLegend();drawMap();drawRank();drawScatter();drawTable();refresh();
+      hovered=null;filter=null;hideTip();buildLegend();drawMap();drawRank();drawScatter();drawStateTrend();drawTable();refresh();
     }
     el("yearSelect").replaceChildren(...years.map(y=>new Option(String(y),String(y))));el("yearSelect").value=String(year);el("yearSelect").disabled=false;el("basisSelect").disabled=false;
     groups.get(2024).slice().sort((a,b)=>a.county.localeCompare(b.county)).forEach(d=>el("countySelect").add(new Option(d.county,d.fips)));
     el("countySelect").addEventListener("change",event=>{const d=byFips.get(event.target.value);if(!d){choose(null);return;}selected=null;choose(d)});
     el("clearFilter").addEventListener("click",()=>{filter=null;selected=null;hovered=null;el("countySelect").value="";refresh()});
-    el("yearSelect").addEventListener("change",e=>{year=+e.target.value;render()});
-    el("basisSelect").addEventListener("change",e=>{preferredBasis=e.target.value;render()});
+    el("yearSelect").addEventListener("change",e=>setYear(+e.target.value));
+    el("basisSelect").addEventListener("change",e=>{preferredBasis=e.target.value;allow2015Published=year===2015&&preferredBasis==="published";render()});
+    el("stateTrendBasis").addEventListener("change",drawStateTrend);
     render();
   }catch(error){console.error("California pesticide atlas:",error);el("error").hidden=false;}
 })();

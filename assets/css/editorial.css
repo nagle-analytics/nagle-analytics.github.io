@@ -12,6 +12,5 @@
 @media(max-width:570px){.editorial{padding:17px 12px 30px}.hero{grid-template-columns:1fr;gap:8px;padding-bottom:18px}.hero-aside{display:none}.hero h1{font-size:43px}.project-grid,.grid-two,.planned{grid-template-columns:1fr}.section-head{display:block}.section{margin:23px 0}.panel{padding:17px}.feature{padding:12px}.metric-grid .metric{padding:12px 6px}.metric-grid .metric:first-child{padding-left:0}.metric-grid .metric strong{font-size:26px}.metric-grid .metric span{font-size:11px}.note-link{padding:13px 14px}.editorial-footer{padding:14px 12px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
-/* Four-project portfolio: balanced card rows without squeezing tablet layouts. */
-@media(min-width:1100px){.project-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(min-width:901px) and (max-width:1099px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Nine-project portfolio: three columns on desktop, two on tablets, one on small phones. */
+@media(min-width:901px){.project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

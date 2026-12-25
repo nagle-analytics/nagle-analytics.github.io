@@ -1,0 +1,129 @@
+{
+  "program": "California Pesticide Residue Monitoring Program",
+  "years": [
+    {
+      "year": 2020,
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2025/04/resi2020.xlsx",
+      "sha256": "2512604d10eea5b42a663e913ffef5b0b84d24ceddb400dd1278c630a3fb1e2c",
+      "worksheet_rows": 9419,
+      "laboratory_ids": 2892,
+      "excluded_sample_types": {},
+      "scope": "All lab IDs; sample type not supplied",
+      "total": 2892,
+      "detected": 1884,
+      "none": 1008,
+      "unknown": 0,
+      "one": 525,
+      "two": 397,
+      "three_plus": 962,
+      "tolerance_eligible": 0,
+      "tolerance_flag": 0,
+      "nte": 0,
+      "ot": 0
+    },
+    {
+      "year": 2021,
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2025/04/residue_2021.xlsx",
+      "sha256": "099c973a1b0b0fd256e373c3d6a306195eff67be1dce227f217c6d54a7fdaf45",
+      "worksheet_rows": 11026,
+      "laboratory_ids": 3444,
+      "excluded_sample_types": {},
+      "scope": "All lab IDs; sample type not supplied",
+      "total": 3444,
+      "detected": 2146,
+      "none": 1298,
+      "unknown": 0,
+      "one": 645,
+      "two": 436,
+      "three_plus": 1065,
+      "tolerance_eligible": 0,
+      "tolerance_flag": 0,
+      "nte": 0,
+      "ot": 0
+    },
+    {
+      "year": 2022,
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2025/04/residue_2022.xlsx",
+      "sha256": "4f5ee56dfde4ed80e470909065ae20a66ea1ebbd999dfe72a4f3fcc6ccbbf69e",
+      "worksheet_rows": 10540,
+      "laboratory_ids": 3348,
+      "excluded_sample_types": {},
+      "scope": "All lab IDs; sample type not supplied",
+      "total": 3348,
+      "detected": 2098,
+      "none": 1250,
+      "unknown": 0,
+      "one": 598,
+      "two": 445,
+      "three_plus": 1055,
+      "tolerance_eligible": 0,
+      "tolerance_flag": 0,
+      "nte": 0,
+      "ot": 0
+    },
+    {
+      "year": 2023,
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2025/07/annual_residue_data_2023.xlsx",
+      "sha256": "e2874c680c5d791271b79a7dc8e3b3f4b31cb6875f4de510cbbec88b1ba68e01",
+      "worksheet_rows": 11232,
+      "laboratory_ids": 3632,
+      "excluded_sample_types": {
+        "Follow-up Sample": 87,
+        "Duplicate Sample": 1
+      },
+      "scope": "Original samples",
+      "total": 3544,
+      "detected": 2163,
+      "none": 1381,
+      "unknown": 0,
+      "one": 627,
+      "two": 431,
+      "three_plus": 1105,
+      "tolerance_eligible": 3544,
+      "tolerance_flag": 96,
+      "nte": 80,
+      "ot": 28
+    },
+    {
+      "year": 2024,
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2026/11/2024-RESIDUE_SAMPLE_ANALYSIS-2.xlsx",
+      "sha256": "501626a5e05202f828c145b0637181e1c0b12e8556a1e53361b7790e8dc4b113",
+      "worksheet_rows": 9671,
+      "laboratory_ids": 3081,
+      "excluded_sample_types": {
+        "Follow-up Sample": 47,
+        "Duplicate Sample": 2
+      },
+      "scope": "Original samples",
+      "total": 3032,
+      "detected": 1837,
+      "none": 1195,
+      "unknown": 0,
+      "one": 512,
+      "two": 377,
+      "three_plus": 948,
+      "tolerance_eligible": 3032,
+      "tolerance_flag": 97,
+      "nte": 71,
+      "ot": 35
+    }
+  ],
+  "report_reconciliation": {
+    "2023": {
+      "total": 3544,
+      "none": 1381,
+      "detected": 2163,
+      "tolerance_flag": 96,
+      "nte": 80,
+      "ot": 28
+    },
+    "2024": {
+      "total": 3032,
+      "none": 1195,
+      "detected": 1837,
+      "tolerance_flag": 97,
+      "nte": 71,
+      "ot": 35
+    }
+  }
+}

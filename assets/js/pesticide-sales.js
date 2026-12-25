@@ -22,7 +22,15 @@
   function bind(sel,label,reveal,activate){
     sel.attr("tabindex",0).attr("role","button").attr("aria-label",label)
        .on("pointerenter",(_,d)=>reveal(d)).on("focus",(_,d)=>reveal(d))
-       .on("click",(_,d)=>activate(d)).on("keydown",(event,d)=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();activate(d)}});
+       .on("click",(_,d)=>activate(d)).on("keydown",(event,d)=>{
+         if(event.key!=="Enter"&&event.key!==" ")return;
+         event.preventDefault();
+         // A selection redraws its chart. Keep keyboard focus on the same mark.
+         const mark=event.currentTarget,chart=mark.ownerSVGElement,key=mark.getAttribute("aria-label");
+         activate(d);
+         const replacement=Array.from(chart.querySelectorAll('[role="button"]')).find(node=>node.getAttribute("aria-label")===key);
+         if(replacement)replacement.focus({preventScroll:true});
+       });
     sel.append("title").text(label);
   }
   function horizontalGrid(g,y,w){
@@ -137,7 +145,7 @@
     for(const year of sourceYears){const valid=rows.filter(r=>r.values[year]!==null);totalByYear.set(year,d3.sum(valid,r=>r.values[year]));countByYear.set(year,valid.length)}
     rows=rows.filter(r=>years.some(y=>r.values[y]!==null));
     selectedIngredient=rows.filter(r=>r.values[initialYear]!==null).slice().sort((a,b)=>d3.descending(a.values[initialYear],b.values[initialYear]))[0].name;
-    const yearSel=el("year");yearSel.replaceChildren(...years.slice().reverse().map(y=>new Option(titleYear(y),y)));yearSel.value=String(initialYear);
+    const yearSel=el("year");yearSel.replaceChildren(...years.slice().reverse().map(y=>new Option(y===partial?String(y)+'*':String(y),y)));yearSel.value=String(initialYear);
     populateIngredients();["year","rankLimit","ingredient","search"].forEach(id=>el(id).disabled=false);
     yearSel.addEventListener("change",e=>changeYear(e.target.value));
     el("rankLimit").addEventListener("change",renderRank);
