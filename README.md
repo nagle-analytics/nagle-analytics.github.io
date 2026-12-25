@@ -8,6 +8,8 @@ Nagle Analytics is a personal data-visualization site for interactive charts, sp
 - `viz-gallery.html` — visualization gallery
 - `usl-cup-tracker.html` — interactive USL Championship season tracker
 - `maps.html` — spatial-visualization projects
+- `california-pesticides.html` — California county pesticide use atlas (2023–2024)
+- `california-pesticide-sales.html` — California statewide pesticide pounds sold from public MillPay data
 - `about.html` — background and project philosophy
 - `featured.html` — preserved featured-project page, omitted from primary navigation
 - `articles.html` — preserved articles page, omitted from primary navigation
@@ -37,6 +39,14 @@ Then open `http://localhost:8000/` in a browser. Stop the server with Ctrl+C.
 The tracker reads historical standings from `data/usl/standings-history.csv` and the latest table from `data/usl/current-standings.json`. Other JSON files in `data/usl/` support update diagnostics. `data/usl/team-crests.json` maps team names to crest paths, colors, and team links; the matching image assets live in `assets/usl/crests/`.
 
 `scripts/discover-usl-endpoints.py` discovers source endpoints and `scripts/fetch-usl-standings.py` prepares updated standings data. The GitHub Actions workflow runs Wednesday through Sunday at 10 p.m. Pacific and can be run manually. It fetches the known Opta feeds directly, retries transient HTTP/network failures, and only commits validated output after a successful run. Pull requests affecting the updater run tests and a live fetch without publishing data. If a run fails, inspect its Actions log; the last successful site data remains published. Endpoint discovery is an optional standalone troubleshooting script requiring Playwright; it is not needed for routine data updates.
+
+## California pesticide atlas
+
+The self-contained atlas uses D3 v7, `data/pesticides/county-pesticide-use-2023-2024.csv` (58 county rows from DPR’s 2024 county comparison and county totals tables), and `data/pesticides/ca-counties-2024.geojson` (U.S. Census 2024 cartographic boundary file, 1:5m; CA features only, coordinates rounded to five decimals). All 2024 pounds matched between the two DPR tables. See the page and data README for exact sources and interpretation limits. No internal, confidential, or unpublished data are used. To update the annual snapshot, obtain the new annual county comparison and total tables, verify the join, update dataset/labels and check fixed thresholds before publishing.
+
+## California pesticide sales
+
+The standalone MillPay dashboard visualizes public statewide pounds sold by active ingredient and year, including the clearly identified partial 2026 release. Sales are not applied pounds, exposure, or risk. See the page source and its accompanying data README for provenance and limitations.
 
 ## Add a future project
 
