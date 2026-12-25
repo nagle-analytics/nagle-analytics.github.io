@@ -1,0 +1,1120 @@
+year,month,county,region,crop,ffm,records,pounds_ai,adjusted_pounds,treated_acres,acre_records
+2024,1,Fresno,Inland,Almond,1224,4,31733.51,31733.51,95.72,4
+2024,1,Fresno,Inland,Almond,1226,6,47593.25,47593.25,143.82,6
+2024,1,Fresno,Inland,Cherry,1224,2,10189.28,10189.28,31.3,2
+2024,1,Fresno,Inland,Cherry,1226,1,6264.33,6264.33,20,1
+2024,1,Fresno,Inland,Eggplant,1242,1,254.83,117.22,2,1
+2024,1,Fresno,Inland,Grapes,1224,1,5997.13,5997.13,18.4,1
+2024,1,Fresno,Inland,"Grapes, Wine",1224,2,46148.19,46148.19,139.2,2
+2024,1,Fresno,Inland,Nectarine,1224,1,1844.66,1844.66,5.6,1
+2024,1,Fresno,Inland,Nectarine,1226,1,593.78,593.78,2,1
+2024,1,Fresno,Inland,Peach,1224,6,19714.32,19714.32,60,6
+2024,1,Fresno,Inland,Peach,1226,1,781.8,781.8,2.5,1
+2024,1,Fresno,Inland,Plum,1224,1,1721.95,1721.95,5.2,1
+2024,1,Fresno,Inland,Plum,1226,3,2831.32,2831.32,8.6,3
+2024,1,Kern,Inland,Almond,1226,1,8827.46,8827.46,26.7,1
+2024,1,Kern,Inland,Carrots,1206,2,9904.16,17134.21,83.4,2
+2024,1,Kern,Inland,Carrots,1224,1,8906.62,8906.62,75,1
+2024,1,Kern,Inland,Grapefruit,1224,1,662.06,662.06,2,1
+2024,1,Kern,Inland,Grapes,1224,6,33815.49,33815.49,102,6
+2024,1,Kern,Inland,Orange,1224,1,8937.3,8937.3,27,1
+2024,1,Kings,Inland,Almond,1226,4,12464.62,12464.62,37.62,4
+2024,1,Kings,Inland,Peach,1226,1,1444.85,1444.85,4.5,1
+2024,1,Kings,Inland,Plum,1224,1,6327.66,6327.66,19.7,1
+2024,1,Madera,Inland,Almond,1226,1,6808.62,6808.62,21.5,1
+2024,1,Merced,Inland,Almond,1224,3,20425.85,20425.85,68,3
+2024,1,Merced,Inland,Almond,1226,2,18694.02,18694.02,56.5,2
+2024,1,Merced,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1242,1,613.47,282.2,5,1
+2024,1,Merced,Inland,Peach,1226,1,2983.72,2983.72,9,1
+2024,1,Riverside,Inland,Peach,1224,1,12526.67,12526.67,37.8,1
+2024,1,Santa Barbara,Coastal,Carrots,1224,3,21366,17520.12,180,3
+2024,1,Santa Barbara,Coastal,Raspberry,1242,1,1344.91,497.62,9.5,1
+2024,1,Stanislaus,Inland,Almond,1226,1,291.74,291.74,0.88,1
+2024,1,Stanislaus,Inland,Walnut,1226,2,563.59,563.59,1.7,2
+2024,1,Tulare,Inland,Apricot,1226,1,1501.85,1501.85,4.53,1
+2024,1,Tulare,Inland,Cherry,1224,2,3938.71,3938.71,12,2
+2024,1,Tulare,Inland,Nectarine,1226,2,5556.75,5556.75,16.77,2
+2024,1,Tulare,Inland,Peach,1226,3,2375.1,2375.1,8,3
+2024,1,Tulare,Inland,Persimmon,1226,1,395.85,395.85,1.5,1
+2024,1,Tulare,Inland,Plum,1226,2,1160.34,1160.34,3.5,2
+2024,1,Tulare,Inland,Tangerine,1226,1,1593.3,1593.3,5,1
+2024,1,Tulare,Inland,Walnut,1226,2,3160.86,3160.86,9.6,2
+2024,2,Fresno,Inland,Almond,1226,1,3740.78,3740.78,11.14,1
+2024,2,Fresno,Inland,Cherry,1226,1,10579.09,10579.09,32.3,1
+2024,2,Fresno,Inland,Eggplant,1242,10,4643.5,2136,36.6,10
+2024,2,Fresno,Inland,Nectarine,1226,3,1444.85,1444.85,4.46,3
+2024,2,Fresno,Inland,Peach,1226,2,3433.99,3433.99,10.5,2
+2024,2,Fresno,Inland,Plum,1264,2,1290.47,916.24,3.9,2
+2024,2,Fresno,Inland,Squash,1242,1,660.66,303.9,5.2,1
+2024,2,Kern,Inland,Almond,1226,2,19104.71,19104.71,58.5,2
+2024,2,Kern,Inland,Carrots,1224,1,3325.14,3325.14,27,1
+2024,2,Kern,Inland,Grapes,1224,1,6531.52,6531.52,20,1
+2024,2,Kings,Inland,Plum,1226,1,2444.37,2444.37,7.5,1
+2024,2,Madera,Inland,Almond,1226,4,11028.88,11028.88,34.21,4
+2024,2,Merced,Inland,Almond,1226,4,19302.63,19302.63,60,4
+2024,2,Merced,Inland,Peach,1226,2,5267.28,5267.28,16.3,2
+2024,2,San Joaquin,Inland,"Grapes, Wine",1224,1,1657.62,1657.62,5,1
+2024,2,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,2,1484.44,3592.33,15,2
+2024,2,San Luis Obispo,Coastal,Carrots,1224,3,12063.53,9892.1,102,3
+2024,2,Santa Clara,Inland,Peppers,1209,8,9856.65,21191.8,118.77,8
+2024,2,Tulare,Inland,Almond,1224,1,4304.87,4304.87,13,1
+2024,2,Tulare,Inland,Cherry,1224,1,4463.21,4463.21,13,1
+2024,2,Tulare,Inland,Grapes,1224,5,57150.85,57150.85,175,5
+2024,2,Tulare,Inland,Nectarine,1226,1,732.32,732.32,2.22,1
+2024,2,Tulare,Inland,Plum,1224,1,2751.16,2751.16,8,1
+2024,3,Fresno,Inland,Eggplant,1242,14,5219.21,1096.03,41.2,14
+2024,3,Fresno,Inland,Grapes,1224,3,20930.57,10046.67,64,3
+2024,3,Fresno,Inland,Grapes,1226,2,9956.42,4779.08,30.33,2
+2024,3,Fresno,Inland,Peach,1226,1,5116.36,2455.85,15.6,1
+2024,3,Fresno,Inland,Squash,1242,1,1066.49,223.96,8.4,1
+2024,3,Kern,Inland,Almond,1226,8,51643.57,24788.93,157.2,8
+2024,3,Kern,Inland,Grapes,1224,1,9945.73,4773.95,30,1
+2024,3,Kern,Inland,Grapes,1242,3,648.86,136.26,5.5,3
+2024,3,Kern,Inland,Olive,1226,1,2018.84,969.04,6.2,1
+2024,3,Merced,Inland,Almond,1226,3,29022.43,13930.77,88.3,3
+2024,3,Merced,Inland,Peach,1226,2,2817.95,1352.62,8.5,2
+2024,3,Merced,Inland,Sweet Potato,1224,85,290325.92,139356.41,2406.03,85
+2024,3,Merced,Inland,Sweet Potato,1225,1,4425.6,2124.29,34.4,1
+2024,3,Merced,Inland,Sweet Potato,1226,1,1900.08,912.04,16,1
+2024,3,Monterey,Coastal,Carrots,1201,3,4849.17,8631.51,49,3
+2024,3,San Joaquin,Inland,Almond,1226,5,19028.32,9133.58,57.4,5
+2024,3,San Joaquin,Inland,"Grapes, Wine",1224,1,749.25,359.64,2.26,1
+2024,3,San Joaquin,Inland,Pumpkin,1259,1,5175.3,1863.11,76,1
+2024,3,San Joaquin,Inland,Walnut,1226,2,3819.95,1833.57,11.7,2
+2024,3,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,3,3265.77,5813.07,30,3
+2024,3,San Luis Obispo,Coastal,Carrots,1224,3,11044.22,6736.97,93,3
+2024,3,San Luis Obispo,Coastal,Strawberry,1259,6,9357.81,4211.02,85.43,6
+2024,3,Santa Barbara,Coastal,Strawberry,1242,1,3539.25,849.42,30,1
+2024,3,Santa Clara,Inland,Peppers,1209,16,16006.57,16326.69,237.23,16
+2024,3,Santa Cruz,Coastal,Brussels Sprouts,1201,1,1345.89,2395.68,17,1
+2024,3,Stanislaus,Inland,Almond,1226,2,9249.53,4439.78,27.9,2
+2024,3,Stanislaus,Inland,Sweet Potato,1224,4,14521.76,6970.44,116.5,4
+2024,3,Stanislaus,Inland,Walnut,1226,1,2552.74,1225.31,7.7,1
+2024,3,Tulare,Inland,Grapes,1224,2,23186.92,11129.72,71,2
+2024,3,Tulare,Inland,Lemon,1226,1,3477.54,1669.22,10.49,1
+2024,3,Tulare,Inland,Orange,1224,2,7056.03,3386.89,21.5,2
+2024,3,Tulare,Inland,Orange,1226,1,3222.22,1546.67,9.72,1
+2024,3,Tulare,Inland,Pummelo,1224,1,1404.28,674.05,4.3,1
+2024,3,Tulare,Inland,Tangerine,1224,3,24829.69,11918.24,75.9,3
+2024,3,Tulare,Inland,Tangerine,1226,7,17724.18,8507.6,53.65,7
+2024,3,Ventura,Coastal,Tomato,1242,1,4462.99,1071.12,19.5,1
+2024,4,Butte,Inland,Peach,1226,1,729.35,350.09,2.2,1
+2024,4,Butte,Inland,Prune,1226,1,3348.4,1607.23,10.1,1
+2024,4,Butte,Inland,Walnut,1224,1,2320.67,1113.92,7,1
+2024,4,Butte,Inland,Walnut,1226,2,2503.75,1201.8,7.5,2
+2024,4,Fresno,Inland,Almond,1224,4,52001.74,24960.83,156.25,4
+2024,4,Fresno,Inland,Almond,1226,2,20279.39,9734.11,61.17,2
+2024,4,Fresno,Inland,Eggplant,1242,1,382.24,80.27,3,1
+2024,4,Fresno,Inland,Grapes,1224,1,5344.17,2565.2,16.12,1
+2024,4,Kern,Inland,Almond,1226,21,132891.79,63788.06,408.27,21
+2024,4,Kern,Inland,Lemon,1226,2,12595.94,6046.05,38,2
+2024,4,Kings,Inland,Cherry,1224,2,14336.69,6881.62,43.9,2
+2024,4,Kings,Inland,Plum,1224,2,11232.24,5391.48,33.5,2
+2024,4,Madera,Inland,"Grapes, Wine",1226,1,9581.05,4598.91,28.9,1
+2024,4,Merced,Inland,Almond,1226,6,34900.31,16752.15,114.76,6
+2024,4,Merced,Inland,Sweet Potato,1206,2,1969.35,1634.57,21.5,2
+2024,4,Merced,Inland,Sweet Potato,1224,109,304419.14,146121.14,2660.47,109
+2024,4,Merced,Inland,Sweet Potato,1225,4,5088.46,2442.45,46.38,4
+2024,4,Merced,Inland,Sweet Potato,1226,3,8294.05,3981.15,67.54,3
+2024,4,Monterey,Coastal,Carrots,1201,1,1665.54,2964.66,18.7,1
+2024,4,Monterey,Coastal,"Grapes, Wine",1224,2,16883.01,10298.63,53.2,2
+2024,4,Sacramento,Inland,Peach,1226,3,13718.58,6584.92,41.38,3
+2024,4,San Joaquin,Inland,Cherry,1224,1,2221.21,1066.18,6.7,1
+2024,4,San Joaquin,Inland,"Grapes, Wine",1224,2,10134.75,4864.68,30.57,2
+2024,4,San Joaquin,Inland,Tomatoes for Processing/Canning,1206,2,20455.55,16978.11,160,2
+2024,4,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,2,979.73,1743.91,9,2
+2024,4,San Luis Obispo,Coastal,Carrots,1224,3,16833.52,10268.45,140,3
+2024,4,San Luis Obispo,Coastal,Strawberry,1259,2,9030.69,4063.81,83.03,2
+2024,4,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,1816.82,436.04,11,1
+2024,4,Santa Barbara,Coastal,Strawberry,1259,7,21711.47,9770.17,204.54,7
+2024,4,Santa Clara,Inland,Peppers,1209,6,3545.45,3616.35,101.5,6
+2024,4,Santa Cruz,Coastal,Brussels Sprouts,1201,4,3404.31,6059.67,43,4
+2024,4,Stanislaus,Inland,Almond,1224,3,8802.02,4224.97,26.55,3
+2024,4,Stanislaus,Inland,Almond,1226,6,51041.4,24499.87,155.4,6
+2024,4,Stanislaus,Inland,Peach,1226,1,1484.44,712.53,4.5,1
+2024,4,Stanislaus,Inland,Sweet Potato,1224,30,113011.32,54245.43,883.01,30
+2024,4,Stanislaus,Inland,Sweet Potato,1225,1,7204.47,3458.15,56,1
+2024,4,Stanislaus,Inland,Tomatoes for Processing/Canning,1206,4,33053.48,27434.38,257,4
+2024,4,Stanislaus,Inland,Uncultivated Agricultural Areas,1224,1,4807.1,2307.41,14.5,1
+2024,4,Stanislaus,Inland,Walnut,1226,1,821.39,394.27,2.5,1
+2024,4,Tulare,Inland,Grapes,1224,2,41809.68,20068.65,127.1,2
+2024,4,Tulare,Inland,Tangerine,1224,3,24819.8,11913.5,75.5,3
+2024,4,Ventura,Coastal,Strawberry,1242,1,903.22,216.77,5.8,1
+2024,5,Fresno,Inland,Cherry,1227,1,14022.99,6731.03,42.29,1
+2024,5,Fresno,Inland,Nectarine,1226,1,3641.82,1748.07,11,1
+2024,5,Kern,Inland,Almond,1226,1,1405.47,674.62,4.33,1
+2024,5,Kern,Inland,Carrots,1224,2,17031.45,8175.1,143,2
+2024,5,Kern,Inland,Lemon,1226,6,43624.64,20939.83,132,6
+2024,5,Madera,Inland,Almond,1226,1,7233.86,3472.25,21.82,1
+2024,5,Merced,Inland,Sweet Potato,1224,29,73980.69,35510.74,632.69,29
+2024,5,Merced,Inland,Sweet Potato,1225,1,1306.3,627.03,12,1
+2024,5,Monterey,Coastal,Brussels Sprouts,1201,8,11717.16,20856.54,175,8
+2024,5,Monterey,Coastal,Carrots,1206,1,5066.88,5269.56,42.3,1
+2024,5,San Benito,Inland,"Grapes, Wine",1224,1,816.44,391.89,2.5,1
+2024,5,San Joaquin,Inland,Almond,1224,4,13678.79,6565.82,41.26,4
+2024,5,San Joaquin,Inland,Almond,1226,3,11789.1,5658.77,35.56,3
+2024,5,San Joaquin,Inland,Cherry,1224,1,4972.87,2386.98,15,1
+2024,5,San Joaquin,Inland,Walnut,1224,1,3053.39,1465.63,9.21,1
+2024,5,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,6,5611.17,9987.89,56,6
+2024,5,San Luis Obispo,Coastal,Strawberry,1242,1,1396.82,335.24,10.5,1
+2024,5,San Luis Obispo,Coastal,Strawberry,1259,10,22227.58,10002.41,205.27,10
+2024,5,Santa Barbara,Coastal,"Grapes, Wine",1224,1,12875.02,7853.76,38.9,1
+2024,5,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,875.37,210.09,5.3,1
+2024,5,Santa Barbara,Coastal,Strawberry,1242,4,17856.7,4285.61,160.8,4
+2024,5,Santa Barbara,Coastal,Strawberry,1259,12,31117.48,14002.86,284.08,12
+2024,5,Santa Cruz,Coastal,Brussels Sprouts,1201,8,9183.72,16347.02,116,8
+2024,5,Santa Cruz,Coastal,Brussels Sprouts,1206,8,11242.14,11691.82,142,8
+2024,5,Solano,Inland,Strawberry,1242,2,885.38,185.93,5.3,2
+2024,5,Stanislaus,Inland,Almond,1224,3,23471.92,11266.52,70.8,3
+2024,5,Stanislaus,Inland,Almond,1226,5,68128.35,32701.61,205.53,5
+2024,5,Stanislaus,Inland,Sweet Potato,1224,2,5468.66,2624.96,43.8,2
+2024,5,Sutter,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1242,1,998.54,209.69,4.6,1
+2024,5,Sutter,Inland,Walnut,1226,1,364.68,175.04,1.1,1
+2024,5,Tulare,Inland,Cherry,1224,1,13775.58,6612.28,42,1
+2024,5,Tulare,Inland,Orange,1224,1,13140.24,6307.32,40,1
+2024,5,Tulare,Inland,Orange,1226,1,11798.31,5663.19,35.59,1
+2024,5,Tulare,Inland,Tangerine,1224,7,29248.36,14039.22,88.8,7
+2024,5,Ventura,Coastal,Strawberry,1242,11,105945.51,25426.93,541.2,11
+2024,6,Fresno,Inland,Carrots,1206,1,9035.28,7499.28,75,1
+2024,6,Kern,Inland,Carrots,1206,1,4205.91,3490.9,35.4,1
+2024,6,Kings,Inland,Carrots,1206,3,16625.7,13799.34,120,3
+2024,6,Madera,Inland,"Grapes, Wine",1224,1,15528.6,7453.73,46.84,1
+2024,6,Merced,Inland,Almond,1226,1,8758.18,4203.93,30,1
+2024,6,Merced,Inland,Sweet Potato,1224,1,5611.17,2693.36,48,1
+2024,6,Monterey,Coastal,Brussels Sprouts,1201,4,3364.73,5989.22,68,4
+2024,6,Monterey,Coastal,Strawberry,1242,7,7518.41,1804.43,89.6,7
+2024,6,Placer,Inland,Soil Application or Fumigation,1242,1,2127.33,446.74,9.8,1
+2024,6,San Joaquin,Inland,"Grapes, Wine",1224,1,6199.51,2975.76,18.7,1
+2024,6,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,1484.44,2642.3,15,1
+2024,6,San Luis Obispo,Coastal,Strawberry,1242,4,7329.45,1759.07,48.4,4
+2024,6,San Luis Obispo,Coastal,Strawberry,1259,1,2333.15,1049.92,21.3,1
+2024,6,Santa Barbara,Coastal,Strawberry,1242,1,1075.93,258.22,7.6,1
+2024,6,Santa Barbara,Coastal,Strawberry,1259,6,18093.92,8142.28,179.07,6
+2024,6,Santa Cruz,Coastal,Brussels Sprouts,1206,1,158.34,164.67,2,1
+2024,6,Santa Cruz,Coastal,Raspberry,1242,5,3381.39,811.54,47.1,5
+2024,6,Santa Cruz,Coastal,Strawberry,1242,2,2792.56,670.21,39.3,2
+2024,6,Stanislaus,Inland,Almond,1226,3,3206.78,1539.25,9.71,3
+2024,6,Tulare,Inland,Cherry,1226,2,3127.21,1501.06,9.6,2
+2024,6,Tulare,Inland,Orange,1226,2,9312.37,4469.94,28.55,2
+2024,6,Ventura,Coastal,Strawberry,1242,6,35446.31,8507.12,186.4,6
+2024,6,Ventura,Coastal,Strawberry,1259,3,9875.92,4444.17,90.16,3
+2024,7,Kern,Inland,Carrots,1206,6,19832.1,16460.63,167.9,6
+2024,7,Kern,Inland,Carrots,1224,3,21118.6,10136.92,173,3
+2024,7,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,5,38479.11,8080.61,118,5
+2024,7,Kings,Inland,Carrots,1206,1,3700.6,3071.5,26.71,1
+2024,7,Merced,Inland,Sweet Potato,1242,1,342.13,71.85,2.5,1
+2024,7,Monterey,Coastal,Strawberry,1242,15,15112.04,3626.91,138.3,15
+2024,7,Napa,Inland,"Grapes, Wine",1224,1,861.96,413.74,2.6,1
+2024,7,Orange,Coastal,Strawberry,1242,3,8103.47,1944.84,92.5,3
+2024,7,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,3968.4,7063.76,39.75,4
+2024,7,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,2493.99,598.56,15.1,1
+2024,7,Santa Cruz,Coastal,Raspberry,1242,5,3826.18,918.29,51.7,5
+2024,7,Santa Cruz,Coastal,Strawberry,1242,19,11382.5,2731.8,145.3,19
+2024,7,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,1,184.02,82.81,1.5,1
+2024,7,Ventura,Coastal,Strawberry,1242,9,78398.45,18815.64,463.8,9
+2024,7,Ventura,Coastal,Strawberry,1259,2,7722.41,3475.08,70.5,2
+2024,8,Del Norte,Coastal,N-outdr Grwn Cut Flwrs or Greens,1224,18,45352.52,27665.06,184.76,18
+2024,8,Fresno,Inland,Almond,1226,1,3958.5,1900.08,11.51,1
+2024,8,Fresno,Inland,Strawberry,1242,1,127.41,26.76,1,1
+2024,8,Imperial,Inland,Carrots,1201,6,21441.8,30018.54,223.74,6
+2024,8,Imperial,Inland,Carrots,1206,3,18050.76,14982.12,192,3
+2024,8,Kern,Inland,Carrots,1206,5,25631.29,21273.96,213.2,5
+2024,8,Kern,Inland,Carrots,1224,2,4126.74,1980.84,30.7,2
+2024,8,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,4,55362.36,11626.09,167,4
+2024,8,Madera,Inland,Almond,1224,1,12929.45,6206.14,39,1
+2024,8,Merced,Inland,Sweet Potato,1242,1,552.12,115.95,4.5,1
+2024,8,Monterey,Coastal,Strawberry,1242,175,130144.87,31234.88,1543.3,175
+2024,8,Monterey,Coastal,Strawberry,1259,20,15497.38,6973.82,170.16,20
+2024,8,Orange,Coastal,Strawberry,1242,4,6726.47,1614.35,50.2,4
+2024,8,San Diego,Coastal,Strawberry,1202,1,448.3,797.98,3.8,1
+2024,8,San Diego,Coastal,Strawberry,1242,1,3775.2,906.05,17.2,1
+2024,8,San Joaquin,Inland,Cherry,1224,4,14775.1,7092.04,45,4
+2024,8,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,494.81,880.77,5,1
+2024,8,Santa Barbara,Coastal,"Lettuce, Leaf",1259,1,1.17,0.52,0.03,1
+2024,8,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,4,4941.73,1186.03,33.3,4
+2024,8,Santa Barbara,Coastal,Strawberry,1242,4,14795.01,3550.8,99,4
+2024,8,Santa Barbara,Coastal,Strawberry,1259,8,39347.06,17706.18,359.21,8
+2024,8,Santa Cruz,Coastal,Blackberry,1242,1,192.07,46.1,2.3,1
+2024,8,Santa Cruz,Coastal,Raspberry,1242,7,3589.07,861.38,36.5,7
+2024,8,Santa Cruz,Coastal,Strawberry,1242,58,43394.52,10414.74,533.5,58
+2024,8,Santa Cruz,Coastal,Strawberry,1259,4,5652.14,2543.47,47.9,4
+2024,8,Sutter,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1242,1,849.42,178.38,4,1
+2024,8,Sutter,Inland,Soil Application or Fumigation,1242,1,1441.65,302.75,6.5,1
+2024,8,Tulare,Inland,Strawberry,1242,1,165.16,34.68,1.3,1
+2024,8,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,2,674.75,303.64,5.5,2
+2024,8,Ventura,Coastal,Strawberry,1242,5,40432.2,9703.73,214.95,5
+2024,8,Ventura,Coastal,Strawberry,1259,5,23581.29,10611.59,215.4,5
+2024,9,Butte,Inland,Walnut,1230,11,1157.37,243.04,3.49,11
+2024,9,Fresno,Inland,Cantaloupe,1206,7,11355.96,9425.43,255,7
+2024,9,Fresno,Inland,Melons,1206,9,13716.2,11384.45,308,9
+2024,9,Fresno,Inland,Peach,1224,1,4111.89,1973.71,12.5,1
+2024,9,Fresno,Inland,Plum,1226,1,911.44,437.49,2.8,1
+2024,9,Glenn,Inland,Almond,1224,1,16061.61,7709.57,50,1
+2024,9,Glenn,Inland,Walnut,1230,41,1807.78,379.59,5.45,41
+2024,9,Imperial,Inland,Carrots,1201,24,81540.13,114156.17,847,24
+2024,9,Imperial,Inland,Carrots,1206,18,95854.1,79558.91,920.7,18
+2024,9,Kern,Inland,Carrots,1206,1,2434.48,2020.62,20,1
+2024,9,Kern,Inland,Grapes,1224,3,25061.27,12029.41,77.2,3
+2024,9,Madera,Inland,Almond,1226,2,27669.91,13281.56,84.2,2
+2024,9,Merced,Inland,Almond,1226,1,6644.34,3189.28,20.1,1
+2024,9,Merced,Inland,Sweet Potato,1224,1,9144.14,4389.18,77,1
+2024,9,Monterey,Coastal,Strawberry,1242,318,298362.99,71607.22,3074.7,318
+2024,9,Monterey,Coastal,Strawberry,1245,2,5082.36,2287.06,30.8,2
+2024,9,Monterey,Coastal,Strawberry,1247,1,336.12,80.67,4.8,1
+2024,9,Monterey,Coastal,Strawberry,1259,82,68946.21,31025.76,732.74,82
+2024,9,Orange,Coastal,Strawberry,1242,1,3119.26,748.62,22.8,1
+2024,9,San Benito,Inland,Raspberry,1242,1,280.52,58.91,4,1
+2024,9,San Diego,Coastal,Strawberry,1242,2,831.88,199.66,3.25,2
+2024,9,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,6,4205.9,7486.51,45,6
+2024,9,San Luis Obispo,Coastal,Strawberry,1242,4,11852.25,2844.53,89.7,4
+2024,9,San Luis Obispo,Coastal,Strawberry,1259,7,18595.13,8367.82,169.76,7
+2024,9,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,379.88,91.17,2.3,1
+2024,9,Santa Barbara,Coastal,Strawberry,1242,3,8139.32,1953.43,61.6,3
+2024,9,Santa Barbara,Coastal,Strawberry,1259,22,99974.68,44988.59,917.39,22
+2024,9,Santa Cruz,Coastal,Raspberry,1242,19,13382.14,3211.73,164.2,19
+2024,9,Santa Cruz,Coastal,Strawberry,1242,80,60541.58,14529.98,735.9,80
+2024,9,Santa Cruz,Coastal,Strawberry,1259,14,18424.24,8290.91,159.8,14
+2024,9,Stanislaus,Inland,Almond,1224,1,19228.41,9229.64,58,1
+2024,9,Stanislaus,Inland,Almond,1226,3,53977.51,25909.2,164.01,3
+2024,9,Stanislaus,Inland,Peach,1224,1,3315.24,1591.32,10,1
+2024,9,Tehama,Inland,Almond,1224,1,13973.5,6707.28,42.5,1
+2024,9,Tehama,Inland,Soil Application or Fumigation,1224,5,90065.78,43231.58,273,5
+2024,9,Tehama,Inland,Walnut,1224,5,98517.17,47288.24,298.5,5
+2024,9,Tehama,Inland,Walnut,1230,91,11658.46,2448.2,35.16,91
+2024,9,Ventura,Coastal,Strawberry,1259,6,55875.2,25143.83,510.1,6
+2024,10,Butte,Inland,Prune,1224,1,9448.44,4535.25,28.5,1
+2024,10,Butte,Inland,Prune,1226,1,8639.43,4146.92,26.1,1
+2024,10,Butte,Inland,Walnut,1224,2,17073.5,8195.28,51.5,2
+2024,10,Fresno,Inland,Almond,1226,1,7125.89,3420.43,21.82,1
+2024,10,Fresno,Inland,Cantaloupe,1206,5,10198.08,8464.41,229,5
+2024,10,Fresno,Inland,Melons,1206,10,24337.35,20199.98,546.5,10
+2024,10,Fresno,Inland,Nectarine,1224,2,9295.55,4461.86,28.4,2
+2024,10,Fresno,Inland,Nectarine,1226,5,2976.3,1428.62,9.1,5
+2024,10,Fresno,Inland,Peach,1224,6,51240.81,24595.58,155.5,6
+2024,10,Fresno,Inland,Peach,1226,11,44992.8,21596.55,136.52,11
+2024,10,Fresno,Inland,Plum,1224,1,2537.4,1217.95,7.7,1
+2024,10,Fresno,Inland,Plum,1226,3,4092.1,1964.21,12.5,3
+2024,10,Fresno,Inland,Research Commodity,Unknown,1,0.75,1.05,,0
+2024,10,Fresno,Inland,Uncultivated Agricultural Areas,1226,1,3255.57,1562.67,9.82,1
+2024,10,Glenn,Inland,Almond,1224,5,125896.63,60430.38,392,5
+2024,10,Glenn,Inland,Soil Application or Fumigation,1226,1,12432.16,5967.44,37.5,1
+2024,10,Glenn,Inland,Uncultivated Agricultural Areas,1224,1,22375.42,10740.2,68,1
+2024,10,Glenn,Inland,Walnut,1224,2,27516.53,13207.94,83,2
+2024,10,Glenn,Inland,Walnut,1230,9,454.43,95.42,1.37,9
+2024,10,Imperial,Inland,Carrots,1201,2,6581,9213.4,70,2
+2024,10,Imperial,Inland,Carrots,1206,1,4512.69,3745.53,38,1
+2024,10,Kern,Inland,Carrots,1206,1,8847.25,7343.22,73.3,1
+2024,10,Kern,Inland,Grapes,1224,2,22795.02,10941.61,69.8,2
+2024,10,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,1,24468.35,5138.35,73.8,1
+2024,10,Kern,Inland,N-outdr Container/Fld Grwn Plants,1247,1,795.66,167.09,2.4,1
+2024,10,Kings,Inland,Nectarine,1225,1,2355.31,1130.55,7.5,1
+2024,10,Kings,Inland,Soil Application or Fumigation,1224,2,40379.67,19382.24,121.8,2
+2024,10,Monterey,Coastal,"Lettuce, Leaf",1242,1,165.16,39.64,0.8,1
+2024,10,Monterey,Coastal,Raspberry,1242,9,4536.32,1088.72,64.4,9
+2024,10,Monterey,Coastal,Strawberry,1242,149,125560.98,30134.61,1321.1,149
+2024,10,Monterey,Coastal,Strawberry,1259,91,99531.51,44789.14,976.01,91
+2024,10,Sacramento,Inland,Uncultivated Agricultural Areas,1224,3,39020.42,18729.8,117.7,3
+2024,10,San Benito,Inland,Strawberry,1242,1,106.14,22.29,1.4,1
+2024,10,San Diego,Coastal,Strawberry,1242,1,774.39,185.85,4.45,1
+2024,10,San Joaquin,Inland,Almond,1226,4,16354.15,7849.99,49.33,4
+2024,10,San Joaquin,Inland,Cherry,1224,3,18475.91,8868.43,55.73,3
+2024,10,San Joaquin,Inland,Soil Application or Fumigation,1224,3,11396.03,5470.09,35.31,3
+2024,10,San Joaquin,Inland,Soil Application or Fumigation,1226,3,6665.62,3199.5,20.3,3
+2024,10,San Joaquin,Inland,Walnut,1224,1,2088.6,1002.53,6.3,1
+2024,10,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,5,6973.89,12413.52,75.8,5
+2024,10,San Luis Obispo,Coastal,Onion,1201,1,475.02,845.54,4,1
+2024,10,San Luis Obispo,Coastal,Strawberry,1259,20,59945.02,26975.27,550.16,20
+2024,10,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,4,9278.97,2226.95,61.4,4
+2024,10,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1247,1,1189.19,285.41,7.2,1
+2024,10,Santa Barbara,Coastal,Strawberry,1259,10,48750.78,21937.85,445.74,10
+2024,10,Santa Cruz,Coastal,Blackberry,1242,2,1061.42,254.74,14,2
+2024,10,Santa Cruz,Coastal,Raspberry,1242,23,15688.83,3765.34,213.4,23
+2024,10,Santa Cruz,Coastal,Strawberry,1242,14,7892.45,1894.21,102.1,14
+2024,10,Santa Cruz,Coastal,Strawberry,1259,19,18858.34,8486.26,169.6,19
+2024,10,Solano,Inland,Strawberry,1242,1,198.2,41.62,1.2,1
+2024,10,Sonoma,Coastal,Uncultivated Agricultural Areas,1224,1,1591.32,970.7,4.8,1
+2024,10,Stanislaus,Inland,Almond,1224,9,43535.87,20897.23,131.48,9
+2024,10,Stanislaus,Inland,Almond,1226,10,54158.72,25996.17,163.81,10
+2024,10,Stanislaus,Inland,Peach,1224,1,2784.8,1336.71,8.4,1
+2024,10,Stanislaus,Inland,Uncultivated Agricultural Areas,1224,1,5745.37,2757.78,17.33,1
+2024,10,Stanislaus,Inland,"Wheat, General",1224,1,3315.24,1591.32,10,1
+2024,10,Sutter,Inland,Uncultivated Agricultural Areas,1226,1,2154.91,1034.36,6.5,1
+2024,10,Tehama,Inland,Soil Application or Fumigation,1224,1,17308.54,8308.1,52.4,1
+2024,10,Tehama,Inland,Walnut,1224,9,59439.36,28530.88,179.8,9
+2024,10,Tehama,Inland,Walnut,1230,4,484.12,101.67,1.46,4
+2024,10,Tulare,Inland,"Kiwifruit, Fuzzy",1224,8,26007.34,12483.54,78.6,8
+2024,10,Tulare,Inland,Nectarine,1224,1,2543.34,1220.8,7.7,1
+2024,10,Tulare,Inland,Peach,1224,1,11229.27,5390.05,34.3,1
+2024,10,Tulare,Inland,Peach,1226,11,20228.24,9709.55,61.23,11
+2024,10,Yolo,Inland,Strawberry,1242,1,165.16,34.68,1,1
+2024,11,Butte,Inland,Walnut,1230,13,646.61,297.45,1.95,13
+2024,11,Fresno,Inland,Almond,1226,11,78335.44,78335.44,236.73,11
+2024,11,Fresno,Inland,Cantaloupe,1206,1,1781.33,3081.69,40,1
+2024,11,Fresno,Inland,Cherry,1224,1,11162.97,11162.97,34.3,1
+2024,11,Fresno,Inland,Eggplant,1242,11,3822.37,1758.29,30.2,11
+2024,11,Fresno,Inland,Grapes,1224,1,5967.44,5967.44,18,1
+2024,11,Fresno,Inland,"Kiwifruit, Fuzzy",1224,1,2652.2,2652.2,8,1
+2024,11,Fresno,Inland,N-outdr Container/Fld Grwn Plants,1242,1,191.12,87.91,1.5,1
+2024,11,Fresno,Inland,Nectarine,1224,4,33253.38,33253.38,101.2,4
+2024,11,Fresno,Inland,Nectarine,1226,13,20477.02,20477.02,61.78,13
+2024,11,Fresno,Inland,Peach,1226,15,81722.36,81722.36,247.28,15
+2024,11,Fresno,Inland,Plum,1224,3,23773.77,23773.77,72.4,3
+2024,11,Fresno,Inland,Plum,1226,4,6224.25,6224.25,18.8,4
+2024,11,Fresno,Inland,Research Commodity,1226,1,188.03,188.03,1,1
+2024,11,Fresno,Inland,Squash,1242,2,1590.3,731.54,12.5,2
+2024,11,Glenn,Inland,Walnut,1230,6,961.52,442.3,2.9,6
+2024,11,Kern,Inland,Almond,1226,4,24205.83,24205.83,74.12,4
+2024,11,Kern,Inland,Carrots,1206,1,3805.11,6582.84,32,1
+2024,11,Kern,Inland,Grapes,1224,3,23845.01,23845.01,72,3
+2024,11,Kern,Inland,Grapes,1242,2,471.9,217.08,4,2
+2024,11,Kern,Inland,Nectarine,1226,1,4773.95,4773.95,14.4,1
+2024,11,Kings,Inland,Almond,1226,1,7135.2,7135.2,21.5,1
+2024,11,Kings,Inland,Plum,1224,1,5602.76,5602.76,16.9,1
+2024,11,Madera,Inland,Almond,1226,1,14487.62,14487.62,43.7,1
+2024,11,Madera,Inland,Prune,1226,1,5452.83,5452.83,16.5,1
+2024,11,Merced,Inland,Almond,1224,1,2618.55,2618.55,10.5,1
+2024,11,Merced,Inland,Almond,1226,2,7127.77,7127.77,21.5,2
+2024,11,Merced,Inland,Cherry,1226,1,1514.13,1514.13,4.6,1
+2024,11,Merced,Inland,Sweet Potato,1206,1,1721.95,2978.97,14.5,1
+2024,11,Merced,Inland,Sweet Potato,1224,33,105084.12,105084.12,818.17,33
+2024,11,Monterey,Coastal,Onion,1201,2,989.62,2394.9,10,2
+2024,11,Monterey,Coastal,Strawberry,1259,6,6856.57,4251.08,76.44,6
+2024,11,Riverside,Inland,Peppers,1209,2,3923.24,8434.97,37.5,2
+2024,11,San Joaquin,Inland,Almond,1224,1,1712.05,1712.05,5.2,1
+2024,11,San Joaquin,Inland,Almond,1226,9,25471.95,25471.95,78.28,9
+2024,11,San Joaquin,Inland,Cherry,1224,6,23435.61,23435.61,70.69,6
+2024,11,San Joaquin,Inland,"Grapes, Wine",1226,1,2755.02,2755.02,8.31,1
+2024,11,San Joaquin,Inland,Walnut,1226,1,6143.1,6143.1,19.1,1
+2024,11,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,817.63,1978.66,9.18,1
+2024,11,Santa Barbara,Coastal,Blackberry,1242,1,82.58,30.56,0.5,1
+2024,11,Santa Barbara,Coastal,Strawberry,1242,2,15181.02,5616.98,67.55,2
+2024,11,Santa Barbara,Coastal,Strawberry,1259,2,6220.65,3856.8,56.79,2
+2024,11,Stanislaus,Inland,Almond,1224,2,13493.04,13493.04,40.7,2
+2024,11,Stanislaus,Inland,Almond,1226,14,50113.7,50113.7,151.3,14
+2024,11,Stanislaus,Inland,Peach,1224,2,4933.28,4933.28,14.9,2
+2024,11,Stanislaus,Inland,Walnut,1226,2,9017.47,9017.47,27.2,2
+2024,11,Sutter,Inland,Almond,1226,2,8685.94,8685.94,26.2,2
+2024,11,Sutter,Inland,Peach,1224,1,1326.1,1326.1,4,1
+2024,11,Sutter,Inland,Peach,1226,9,17272.42,17272.42,52.1,9
+2024,11,Sutter,Inland,Uncultivated Agricultural Areas,1226,1,1657.62,1657.62,5,1
+2024,11,Tehama,Inland,Prune,1224,1,8708.7,8708.7,26.3,1
+2024,11,Tehama,Inland,Prune,1230,1,1021.1,469.7,3.08,1
+2024,11,Tehama,Inland,Walnut,1230,19,1863.65,857.3,5.62,19
+2024,11,Tulare,Inland,Almond,1226,1,2685.35,2685.35,8.1,1
+2024,11,Tulare,Inland,Cherry,1226,2,5818.99,5818.99,17.7,2
+2024,11,Tulare,Inland,Nectarine,1226,10,23051.83,23051.83,70.05,10
+2024,11,Tulare,Inland,Peach,1226,19,36463.51,36463.51,110.99,19
+2024,11,Yuba,Inland,Walnut,1224,1,16277.85,16277.85,49.1,1
+2025,1,Butte,Inland,Prune,1226,1,861.96,861.96,2.6,1
+2025,1,Fresno,Inland,Almond,1224,1,3265.76,3265.76,9.9,1
+2025,1,Fresno,Inland,Almond,1226,5,29995.33,29995.33,90.85,5
+2025,1,Fresno,Inland,Cherry,1226,1,5165.84,5165.84,16,1
+2025,1,Fresno,Inland,Eggplant,1242,31,18517.33,8518.01,145.7,31
+2025,1,Fresno,Inland,Lemon,1224,2,11915.08,11915.08,36.4,2
+2025,1,Fresno,Inland,Nectarine,1226,4,5124.27,5124.27,15.8,4
+2025,1,Fresno,Inland,Peach,1224,3,11460.85,11460.85,34,3
+2025,1,Fresno,Inland,Peach,1226,13,110261.04,110261.04,438.72,13
+2025,1,Fresno,Inland,Plum,1224,2,8791.83,8791.83,26.6,2
+2025,1,Fresno,Inland,Plum,1226,1,329.55,329.55,1,1
+2025,1,Kern,Inland,Almond,1226,2,21474.87,21474.87,64.8,2
+2025,1,Kern,Inland,Cherry,1226,2,2951.06,2951.06,9.2,2
+2025,1,Kern,Inland,Grapes,1224,16,140148.9,140148.9,468.64,16
+2025,1,Kern,Inland,Potato,1224,1,8777.97,8777.97,74,1
+2025,1,Kern,Inland,Tangerine,1226,1,2939.19,2939.19,9,1
+2025,1,Madera,Inland,Almond,1224,1,10588.99,10588.99,40,1
+2025,1,Madera,Inland,Almond,1226,3,13598.63,13598.63,41.64,3
+2025,1,Madera,Inland,Grapes,1224,1,12001.18,12001.18,36.2,1
+2025,1,Merced,Inland,Almond,1224,4,35864.01,35864.01,141,4
+2025,1,Merced,Inland,Almond,1226,12,48981.39,48981.39,150.71,12
+2025,1,Merced,Inland,Peach,1226,1,5029.27,5029.27,15.4,1
+2025,1,Merced,Inland,Sweet Potato,1224,2,2375.1,2375.1,20,2
+2025,1,Merced,Inland,Sweet Potato,1242,2,1612.96,741.96,11.9,2
+2025,1,Merced,Inland,Walnut,1226,1,2188.06,2188.06,6.6,1
+2025,1,Riverside,Inland,Peppers,1209,7,14286.75,30716.52,130.28,7
+2025,1,San Benito,Inland,Cherry,1226,1,1583.4,1583.4,7.4,1
+2025,1,San Joaquin,Inland,Almond,1226,8,28072.21,28072.21,84.89,8
+2025,1,San Joaquin,Inland,Cherry,1224,1,5635.91,5635.91,17,1
+2025,1,San Joaquin,Inland,Cherry,1226,4,11106.06,11106.06,33.5,4
+2025,1,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,2468.01,5972.62,27.71,4
+2025,1,San Luis Obispo,Coastal,Carrots,1224,3,11045.2,9057.06,93,3
+2025,1,Santa Barbara,Coastal,Carrots,1224,1,12083.32,9908.32,102,1
+2025,1,Stanislaus,Inland,Almond,1226,4,27649.14,27649.14,83.4,4
+2025,1,Stanislaus,Inland,Cherry,1226,1,3116.33,3116.33,9.4,1
+2025,1,Stanislaus,Inland,Peach,1226,1,1392.4,1392.4,4.2,1
+2025,1,Stanislaus,Inland,Sweet Potato,1224,1,321.63,321.63,2.5,1
+2025,1,Stanislaus,Inland,Walnut,1226,1,6796.25,6796.25,20.5,1
+2025,1,Tulare,Inland,Grapes,1224,1,2929.29,2929.29,9,1
+2025,1,Tulare,Inland,Nectarine,1226,3,8035.75,8035.75,24.4,3
+2025,1,Tulare,Inland,Orange,1224,5,11495.48,11495.48,34.8,5
+2025,1,Tulare,Inland,Peach,1224,2,4783.84,4783.84,14.6,2
+2025,1,Tulare,Inland,Peach,1226,7,19370.33,19370.33,58.69,7
+2025,1,Tulare,Inland,Plum,1224,1,2873.87,2873.87,8.7,1
+2025,1,Tulare,Inland,Plum,1226,5,11020.47,11020.47,33.5,5
+2025,1,Tulare,Inland,Tangerine,1224,14,75346.09,75346.09,227.73,14
+2025,1,Tulare,Inland,Walnut,1226,1,4505.76,4505.76,13.8,1
+2025,1,Ventura,Coastal,Blackberry,1242,1,186.87,69.14,1.2,1
+2025,1,Yolo,Inland,Soil Application or Fumigation,1226,1,2652.2,2652.2,8,1
+2025,2,Fresno,Inland,Almond,1226,7,37271.55,37271.55,113.05,7
+2025,2,Fresno,Inland,Balsam Pear,1242,1,151.01,69.46,1.2,1
+2025,2,Fresno,Inland,Cherry,1226,1,6313.81,6313.81,26.67,1
+2025,2,Fresno,Inland,Eggplant,1242,5,1099.52,505.78,8.7,5
+2025,2,Fresno,Inland,"Lettuce, Head",1224,1,890.66,890.66,5,1
+2025,2,Fresno,Inland,Peach,1224,1,2135.61,2135.61,6.5,1
+2025,2,Fresno,Inland,Peach,1226,5,14340.66,14340.66,43.38,5
+2025,2,Fresno,Inland,Peppers,1206,1,2117.8,3663.79,19,1
+2025,2,Fresno,Inland,Plum,1224,1,695.71,695.71,2.1,1
+2025,2,Fresno,Inland,Plum,1226,2,3740.79,3740.79,11.28,2
+2025,2,Fresno,Inland,Prune,1226,2,7767.66,7767.66,23.43,2
+2025,2,Kern,Inland,Almond,1224,6,61448.59,61448.59,188.16,6
+2025,2,Kern,Inland,Almond,1226,3,18782.09,18782.09,57.7,3
+2025,2,Kern,Inland,Grapes,1224,8,94865.46,94865.46,322.9,8
+2025,2,Kings,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1224,1,1127.18,1127.18,3.4,1
+2025,2,Madera,Inland,"Grapes, Wine",1224,2,47195.22,47195.22,142.51,2
+2025,2,Merced,Inland,Almond,1226,7,27635.78,27635.78,98.61,7
+2025,2,Merced,Inland,Sweet Potato,1224,6,18264.52,18264.52,145.4,6
+2025,2,Merced,Inland,Sweet Potato,1259,1,61.34,46.62,0.5,1
+2025,2,Monterey,Coastal,"Grapes, Wine",1224,1,5155.95,4227.88,16.4,1
+2025,2,San Diego,Coastal,Tomato,1224,3,15165.01,12435.31,127.7,3
+2025,2,San Joaquin,Inland,Almond,1226,2,8437.34,8437.34,25.45,2
+2025,2,San Joaquin,Inland,Almond,1227,2,11341.11,11341.11,41.4,2
+2025,2,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,331.33,801.81,3.72,1
+2025,2,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,842.34,311.67,5.1,1
+2025,2,Santa Clara,Inland,Peppers,1209,5,5006.23,10763.4,68.04,5
+2025,2,Stanislaus,Inland,Almond,1224,1,845.44,845.44,2.55,1
+2025,2,Stanislaus,Inland,Almond,1226,4,11098.94,11098.94,33.48,4
+2025,2,Stanislaus,Inland,Sweet Potato,1224,4,13598.44,13598.44,105.7,4
+2025,2,Tulare,Inland,Almond,1226,2,7757.67,7757.67,23.4,2
+2025,2,Tulare,Inland,Grapes,1224,1,2983.72,2983.72,9,1
+2025,2,Tulare,Inland,Grapes,1226,1,6007.02,6007.02,18.5,1
+2025,2,Tulare,Inland,Orange,1226,1,13914.13,13914.13,41.98,1
+2025,2,Tulare,Inland,Peach,1226,2,1275.63,1275.63,3.85,2
+2025,2,Tulare,Inland,Tangerine,1224,1,8906.62,8906.62,26.9,1
+2025,3,Fresno,Inland,Almond,1224,1,6630.49,3182.63,20,1
+2025,3,Fresno,Inland,Almond,1226,2,20999.85,10079.92,63.86,2
+2025,3,Fresno,Inland,Grapes,1224,4,22053.1,10585.49,66.52,4
+2025,3,Fresno,Inland,N-outdr Container/Fld Grwn Plants,1242,1,127.41,26.76,1,1
+2025,3,Fresno,Inland,Nectarine,1226,4,8115.92,3895.64,24.8,4
+2025,3,Fresno,Inland,Peach,1226,1,5944.68,2853.45,18,1
+2025,3,Fresno,Inland,Plum,1226,2,682.84,327.77,2.2,2
+2025,3,Kern,Inland,Almond,1226,18,116148.52,55751.3,355.74,18
+2025,3,Kern,Inland,Grapefruit,1224,1,4641.34,2227.84,14,1
+2025,3,Kern,Inland,Grapes,1224,1,12932.42,6207.56,39.6,1
+2025,3,Kern,Inland,Grapes,1242,2,460.1,96.62,3.9,2
+2025,3,Kern,Inland,Orange,1224,3,3968.4,1904.82,12,3
+2025,3,Kings,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1224,1,403.77,193.81,3.4,1
+2025,3,Merced,Inland,Almond,1224,4,16571.27,7954.2,51.5,4
+2025,3,Merced,Inland,Sweet Potato,1224,92,274833.13,131919.88,2319.64,92
+2025,3,Merced,Inland,Sweet Potato,1225,7,20810.82,9989.2,197.78,7
+2025,3,Merced,Inland,Sweet Potato,1226,1,1769.45,849.34,14.9,1
+2025,3,Monterey,Coastal,"Grapes, Wine",1224,3,9520.19,5807.32,30.3,3
+2025,3,San Joaquin,Inland,Almond,1226,2,13294.13,6381.19,40.1,2
+2025,3,San Joaquin,Inland,Cherry,1226,6,12707.37,6099.55,38.33,6
+2025,3,San Joaquin,Inland,"Grapes, Wine",1224,1,37462.25,17981.88,113,1
+2025,3,San Luis Obispo,Coastal,"Squash, Summer",1259,2,971.07,436.99,17.73,2
+2025,3,San Luis Obispo,Coastal,Strawberry,1259,3,10774.14,4848.35,98.36,3
+2025,3,Santa Barbara,Coastal,Raspberry,1242,1,4954.95,1189.19,37.5,1
+2025,3,Santa Barbara,Coastal,Strawberry,1242,2,4604.8,1105.15,28.4,2
+2025,3,Santa Barbara,Coastal,Strawberry,1259,4,13176.29,5929.33,120.29,4
+2025,3,Santa Clara,Inland,Peppers,1209,22,28917.12,29495.45,442.76,22
+2025,3,Stanislaus,Inland,Almond,1226,1,13957.18,6699.44,42.1,1
+2025,3,Stanislaus,Inland,Sweet Potato,1224,12,24432.36,11727.52,205.85,12
+2025,3,Stanislaus,Inland,Uncultivated Agricultural Areas,1226,3,19228.42,9229.64,58,3
+2025,3,Tulare,Inland,Almond,1226,2,5884.31,2824.47,18,2
+2025,3,Tulare,Inland,Grapes,1224,10,112685.13,54088.86,339.9,10
+2025,3,Tulare,Inland,Persimmon,1226,1,2652.2,1273.05,8,1
+2025,4,Butte,Inland,Uncultivated Agricultural Areas,1224,2,1292.95,620.61,3.9,2
+2025,4,Fresno,Inland,Peach,1224,3,12036.81,5777.66,36.7,3
+2025,4,Glenn,Inland,Uncultivated Agricultural Areas,1226,1,8254.96,3962.38,24.9,1
+2025,4,Kern,Inland,Almond,1226,12,55844.53,26805.37,171,12
+2025,4,Kern,Inland,Grapefruit,1224,1,3315.24,1591.32,10,1
+2025,4,Kern,Inland,Grapes,1224,3,36417.7,17480.5,138.7,3
+2025,4,Kern,Inland,Orange,1224,1,2483.96,1192.3,7.5,1
+2025,4,Kings,Inland,Cherry,1226,2,17762.49,8525.99,54.39,2
+2025,4,Madera,Inland,Grapes,1224,2,14309.97,6868.79,43.32,2
+2025,4,Merced,Inland,Almond,1226,1,4210.36,2020.97,12.7,1
+2025,4,Merced,Inland,Sweet Potato,1206,2,1603.2,1330.64,14,2
+2025,4,Merced,Inland,Sweet Potato,1224,132,333176.36,159924.66,2925.97,132
+2025,4,Merced,Inland,Sweet Potato,1226,1,1533.92,736.28,15.5,1
+2025,4,Monterey,Coastal,Brussels Sprouts,1201,3,2909.5,5178.9,49,3
+2025,4,San Diego,Coastal,Tomato,1224,2,11281.73,6881.85,95,2
+2025,4,San Joaquin,Inland,Almond,1226,1,795.66,381.92,2.4,1
+2025,4,San Joaquin,Inland,Cherry,1224,1,1843.28,884.77,5.56,1
+2025,4,San Joaquin,Inland,Cherry,1226,1,4154.05,1993.94,12.53,1
+2025,4,San Joaquin,Inland,Peach,1226,1,2867.74,1376.51,8.65,1
+2025,4,San Joaquin,Inland,Walnut,1224,1,3381.55,1623.14,10.2,1
+2025,4,San Joaquin,Inland,Walnut,1226,1,1700.77,816.37,5.13,1
+2025,4,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,5,5529.23,9842.04,69.84,5
+2025,4,San Luis Obispo,Coastal,"Squash, Summer",1259,1,781,351.45,14.26,1
+2025,4,San Luis Obispo,Coastal,Strawberry,1242,1,5034.23,1208.22,38.1,1
+2025,4,San Luis Obispo,Coastal,Strawberry,1259,6,19067.69,8580.44,178.03,6
+2025,4,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,5,4846.4,1163.15,29.3,5
+2025,4,Santa Barbara,Coastal,Raspberry,1242,1,1347.75,323.46,10.2,1
+2025,4,Santa Barbara,Coastal,Strawberry,1242,4,5549.54,1331.88,37.1,4
+2025,4,Santa Barbara,Coastal,Strawberry,1259,10,29363.78,13213.69,269.75,10
+2025,4,Santa Cruz,Coastal,Brussels Sprouts,1201,9,9447.36,16816.29,119.33,9
+2025,4,Santa Cruz,Coastal,Brussels Sprouts,1206,1,2295.93,2387.77,29,1
+2025,4,Stanislaus,Inland,Almond,1226,8,45277.53,21733.22,136.59,8
+2025,4,Stanislaus,Inland,Cherry,1224,1,1326.1,636.53,4,1
+2025,4,Stanislaus,Inland,Cherry,1226,1,4972.87,2386.98,15,1
+2025,4,Stanislaus,Inland,Leek,1224,1,2911.48,1397.51,14.71,1
+2025,4,Stanislaus,Inland,Sweet Potato,1224,18,72433.62,34768.11,602.4,18
+2025,4,Sutter,Inland,Peach,1226,1,3679.92,1766.36,11.1,1
+2025,4,Tulare,Inland,Grapes,1224,4,51433.78,24688.2,157,4
+2025,4,Tulare,Inland,Nectarine,1226,1,2751.16,1320.56,8.3,1
+2025,4,Tulare,Inland,Orange,1224,4,10678.04,5125.46,32.3,4
+2025,4,Tulare,Inland,Peach,1224,1,960.93,461.24,2.9,1
+2025,4,Tulare,Inland,Peach,1226,5,23971.68,11506.41,72.5,5
+2025,4,Ventura,Coastal,Orange,1224,1,2784.8,1698.73,8.4,1
+2025,4,Ventura,Coastal,Orange,1242,1,709.5,170.28,3.1,1
+2025,4,Ventura,Coastal,Strawberry,1242,28,50433.01,12103.94,263.65,28
+2025,5,Fresno,Inland,"Grapes, Wine",1224,5,57864.36,27774.89,176.2,5
+2025,5,Kern,Inland,Grapes,1224,1,13559.35,6508.49,40.9,1
+2025,5,Kern,Inland,N-outdr Container/Fld Grwn Plants,1247,1,6298.96,1322.78,19,1
+2025,5,Kings,Inland,Cherry,1226,3,15744.23,7557.24,48.21,3
+2025,5,Madera,Inland,"Grapes, Wine",1224,1,12380.21,5942.5,38,1
+2025,5,Madera,Inland,Uncultivated Agricultural Areas,1224,1,4690.82,2251.59,20,1
+2025,5,Merced,Inland,"Grapes, Wine",1224,1,8085.24,3880.91,24.5,1
+2025,5,Merced,Inland,Sweet Potato,1206,2,2285.05,1896.58,21.79,2
+2025,5,Merced,Inland,Sweet Potato,1224,31,94580.82,45398.8,838.47,31
+2025,5,Monterey,Coastal,Brussels Sprouts,1201,17,8569.64,15254.01,168.39,17
+2025,5,Placer,Inland,Soil Application or Fumigation,1225,3,10724.87,5147.94,32.35,3
+2025,5,San Diego,Coastal,Tomato,1224,4,14155.6,8634.9,119.2,4
+2025,5,San Joaquin,Inland,Almond,1226,1,4972.87,2386.98,15,1
+2025,5,San Joaquin,Inland,Cherry,1224,1,11603.35,5569.61,35,1
+2025,5,San Joaquin,Inland,Pumpkin,1259,5,9124.88,3284.94,134,5
+2025,5,San Joaquin,Inland,Walnut,1224,1,11603.35,5569.61,35,1
+2025,5,San Joaquin,Inland,Walnut,1226,1,1525.01,732.01,4.6,1
+2025,5,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,2565.5,4566.6,30.1,4
+2025,5,San Luis Obispo,Coastal,Strawberry,1242,6,8673.43,2081.62,58.8,6
+2025,5,San Luis Obispo,Coastal,Strawberry,1259,8,31237.97,14057.09,285.18,8
+2025,5,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,3,2477.48,594.6,15,3
+2025,5,Santa Barbara,Coastal,Strawberry,1242,4,3831.83,919.65,29,4
+2025,5,Santa Barbara,Coastal,Strawberry,1259,9,15595.98,7018.19,142.38,9
+2025,5,Santa Cruz,Coastal,Brussels Sprouts,1201,5,6729.45,11978.41,85,5
+2025,5,Santa Cruz,Coastal,Brussels Sprouts,1206,2,3641.82,3787.5,46,2
+2025,5,Solano,Inland,Uncultivated Agricultural Areas,1226,4,19604.97,9410.38,61.6,4
+2025,5,Sonoma,Coastal,Soil Application or Fumigation,1224,1,1193.49,728.03,3.6,1
+2025,5,Stanislaus,Inland,Almond,1226,12,60364.45,28974.94,182.15,12
+2025,5,Stanislaus,Inland,Sweet Potato,1224,3,14139.76,6787.08,120.48,3
+2025,5,Stanislaus,Inland,Sweet Potato,1225,2,9500.4,4560.2,80,2
+2025,5,Tulare,Inland,Grapefruit,1224,1,3248.94,1559.49,9.8,1
+2025,5,Tulare,Inland,Nectarine,1226,1,2777.88,1333.38,8.4,1
+2025,5,Tulare,Inland,Peach,1226,2,9383.62,4504.14,28.6,2
+2025,5,Tulare,Inland,Plum,1224,1,2637.35,1265.93,8.1,1
+2025,5,Tulare,Inland,Tangerine,1224,2,8797.77,4222.92,27,2
+2025,5,Ventura,Coastal,Strawberry,1242,38,96857.95,23245.91,528.1,38
+2025,6,Butte,Inland,Uncultivated Agricultural Areas,1226,2,23110.61,11093.1,69.71,2
+2025,6,Fresno,Inland,Almond,1226,3,13406.84,6435.28,40.44,3
+2025,6,Kern,Inland,Carrots,1206,2,5254.91,4361.58,44.5,2
+2025,6,Kern,Inland,Grapes,1224,2,27516.53,13207.93,83,2
+2025,6,Kern,Inland,Sweet Potato,1206,1,5888.27,4887.26,49.3,1
+2025,6,Kings,Inland,Carrots,1206,2,11776.54,9774.53,85,2
+2025,6,Merced,Inland,Almond,1226,1,5987.33,2873.92,18.06,1
+2025,6,Monterey,Coastal,Strawberry,1242,38,31933,7663.93,239.3,38
+2025,6,Napa,Inland,Soil Application or Fumigation,1224,1,828.81,397.83,2.5,1
+2025,6,San Diego,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,207.07,49.7,1.1,1
+2025,6,San Diego,Coastal,Tomato,1224,2,20318.98,12394.58,171.5,2
+2025,6,San Joaquin,Inland,Almond,1224,1,2375.1,1140.05,10,1
+2025,6,San Joaquin,Inland,Almond,1226,1,2632.4,1263.55,10.5,1
+2025,6,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,2817.36,5014.9,32.96,4
+2025,6,Santa Barbara,Coastal,"Lettuce, Leaf",1242,1,132.13,31.71,0.8,1
+2025,6,Santa Barbara,Coastal,Strawberry,1259,2,4624.69,2081.11,42.22,2
+2025,6,Santa Cruz,Coastal,Raspberry,1242,8,9491.91,2278.06,134.3,8
+2025,6,Santa Cruz,Coastal,Strawberry,1242,8,5456.24,1309.49,70.6,8
+2025,6,Tehama,Inland,Almond,1226,1,12432.16,5967.44,37.5,1
+2025,6,Tehama,Inland,Uncultivated Agricultural Areas,1226,1,24234.43,11632.53,73.1,1
+2025,6,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,216.88,52.05,1.5,1
+2025,6,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,1,187.97,84.59,1.3,1
+2025,6,Ventura,Coastal,Strawberry,1242,2,4806.3,1153.51,21,2
+2025,6,Ventura,Coastal,Strawberry,1259,3,14398.73,6479.43,129.21,3
+2025,7,Del Norte,Coastal,N-outdr Grwn Cut Flwrs or Greens,1224,4,8301.97,5064.2,30.1,4
+2025,7,Kern,Inland,Carrots,1206,4,22405.11,18596.23,188,4
+2025,7,Kern,Inland,Carrots,1224,3,16892.89,8108.59,138,3
+2025,7,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,4,49348.25,10363.13,148.8,4
+2025,7,Kings,Inland,Carrots,1206,2,8867.04,7359.64,64,2
+2025,7,Madera,Inland,"Grapes, Wine",1226,1,3978.29,1909.58,12,1
+2025,7,Merced,Inland,Sweet Potato,1242,2,793.73,166.69,5.8,2
+2025,7,Monterey,Coastal,Strawberry,1242,104,95171.01,22841.03,915.4,104
+2025,7,San Joaquin,Inland,Almond,1226,3,8752.35,4201.12,26.4,3
+2025,7,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,3,3025.88,5386.05,30.31,3
+2025,7,Santa Cruz,Coastal,Raspberry,1242,3,1313.14,315.15,16.1,3
+2025,7,Santa Cruz,Coastal,Strawberry,1242,42,23520.68,5644.95,283.8,42
+2025,7,Stanislaus,Inland,Almond,1226,1,3720.99,1786.08,11.77,1
+2025,7,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,253.03,60.73,1.75,1
+2025,7,Ventura,Coastal,Strawberry,1242,49,155808.97,37394.14,824.4,49
+2025,8,Del Norte,Coastal,N-outdr Grwn Cut Flwrs or Greens,1224,10,25677.8,15663.45,103.6,10
+2025,8,Fresno,Inland,Nectarine,1226,1,494.81,237.51,1.5,1
+2025,8,Imperial,Inland,Carrots,1201,13,41643.41,58300.77,453,13
+2025,8,Imperial,Inland,Carrots,1206,5,15824.09,13134.01,181,5
+2025,8,Kern,Inland,Carrots,1206,1,2958.98,2455.95,25,1
+2025,8,Kern,Inland,Carrots,1224,1,8966,4303.68,76,1
+2025,8,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,6,48412.25,10166.57,146,6
+2025,8,Kings,Inland,Almond,1226,1,4067.36,1952.33,12.4,1
+2025,8,Madera,Inland,"Grapes, Wine",1226,1,6709.66,3220.64,20,1
+2025,8,Merced,Inland,Almond,1226,1,2652.2,1273.05,8,1
+2025,8,Merced,Inland,Sweet Potato,1242,1,613.47,128.83,5,1
+2025,8,Monterey,Coastal,Strawberry,1242,178,146301.76,35112.44,1503.2,178
+2025,8,Monterey,Coastal,Strawberry,1259,31,26183.73,11782.7,298.3,31
+2025,8,Orange,Coastal,Strawberry,1242,9,18954.12,4548.98,140.14,9
+2025,8,San Diego,Coastal,Strawberry,1242,2,804.39,193.06,4.7,2
+2025,8,San Joaquin,Inland,Almond,1226,2,16576.22,7956.59,50,2
+2025,8,San Joaquin,Inland,Cherry,1224,3,8560.25,4108.93,26,3
+2025,8,San Joaquin,Inland,Walnut,1224,1,18981.01,9110.88,57.5,1
+2025,8,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,2,2139.57,3808.44,21.62,2
+2025,8,San Luis Obispo,Coastal,Strawberry,1242,1,5536.33,1328.72,41.9,1
+2025,8,Santa Barbara,Coastal,Strawberry,1242,12,15618.01,3748.33,118.2,12
+2025,8,Santa Barbara,Coastal,Strawberry,1259,13,26103.94,11746.78,238.31,13
+2025,8,Santa Cruz,Coastal,Blackberry,1242,2,1542.6,370.23,21.8,2
+2025,8,Santa Cruz,Coastal,Raspberry,1242,11,4296.99,1031.28,56.8,11
+2025,8,Santa Cruz,Coastal,Strawberry,1242,52,35973.54,8633.63,398.3,52
+2025,8,Santa Cruz,Coastal,Strawberry,1259,10,8798.29,3959.25,79.55,10
+2025,8,Solano,Inland,Uncultivated Agricultural Areas,Unknown,2,0.27,0.38,,0
+2025,8,Stanislaus,Inland,Almond,1226,2,4790.58,2299.47,14.45,2
+2025,8,Tehama,Inland,Walnut,1230,94,3725.22,782.31,11.23,94
+2025,8,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,1,202.43,91.09,1.4,1
+2025,8,Ventura,Coastal,Strawberry,1242,28,27413.73,6579.31,148,28
+2025,8,Ventura,Coastal,Strawberry,1249,3,6087.99,1461.11,26.6,3
+2025,8,Ventura,Coastal,Strawberry,1259,2,10132.24,4559.51,92.5,2
+2025,9,Butte,Inland,Almond,1230,1,1157.07,242.98,3.49,1
+2025,9,Butte,Inland,Walnut,1230,21,2168.45,455.35,6.54,21
+2025,9,Fresno,Inland,Almond,1226,2,11895.3,5709.74,35.9,2
+2025,9,Fresno,Inland,Nectarine,1226,3,2810.53,1349.05,8.8,3
+2025,9,Fresno,Inland,Peach,1224,2,8692.86,4172.57,26.3,2
+2025,9,Fresno,Inland,Peach,1226,3,3631.93,1743.33,11.57,3
+2025,9,Fresno,Inland,Strawberry,1242,1,188.76,39.64,1.5,1
+2025,9,Glenn,Inland,Walnut,1230,52,1048.28,220.12,3.16,52
+2025,9,Imperial,Inland,Carrots,1201,17,53617.87,75065.03,568,17
+2025,9,Imperial,Inland,Carrots,1206,10,51084.45,42400.1,531,10
+2025,9,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,2,23214.9,4875.12,70,2
+2025,9,Kings,Inland,Avocado,1224,1,4049.55,1943.78,12.4,1
+2025,9,Monterey,Coastal,Strawberry,1242,317,311086.99,74660.89,3051.2,317
+2025,9,Monterey,Coastal,Strawberry,1259,82,92681.66,41706.73,918.15,82
+2025,9,San Diego,Coastal,Strawberry,1242,3,2565.72,615.78,13.7,3
+2025,9,San Joaquin,Inland,Almond,1224,1,7293.54,3500.9,22,1
+2025,9,San Joaquin,Inland,Cherry,1224,1,1731.84,831.28,5.25,1
+2025,9,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,2979.95,5304.33,32.11,4
+2025,9,San Luis Obispo,Coastal,Strawberry,1242,8,31236.01,7496.64,236.4,8
+2025,9,San Luis Obispo,Coastal,Strawberry,1259,3,7954.63,3579.58,73.38,3
+2025,9,Santa Barbara,Coastal,Raspberry,1242,1,2076.36,498.33,11,1
+2025,9,Santa Barbara,Coastal,Strawberry,1242,31,37340.51,8961.77,282.6,31
+2025,9,Santa Barbara,Coastal,Strawberry,1259,82,167605.08,75422.26,1536.61,82
+2025,9,Santa Cruz,Coastal,Blackberry,1242,5,1820.08,436.83,25.3,5
+2025,9,Santa Cruz,Coastal,Raspberry,1242,12,6697.59,1607.43,85.2,12
+2025,9,Santa Cruz,Coastal,Strawberry,1242,68,50426.68,12102.4,540.4,68
+2025,9,Santa Cruz,Coastal,Strawberry,1259,21,19601.99,8820.9,165.8,21
+2025,9,Solano,Inland,Soil Application or Fumigation,1242,1,165.16,34.68,1,1
+2025,9,Solano,Inland,Soil Application or Fumigation,Unknown,1,166.92,233.69,1,1
+2025,9,Stanislaus,Inland,Almond,1224,1,2879.81,1382.31,8.89,1
+2025,9,Stanislaus,Inland,Almond,1226,1,3812.53,1830.01,11.5,1
+2025,9,Stanislaus,Inland,Walnut,1224,1,1094.03,525.13,3.3,1
+2025,9,Stanislaus,Inland,Walnut,1226,1,2582.92,1239.8,7.8,1
+2025,9,Tehama,Inland,Walnut,1224,3,15448.05,7415.07,48.2,3
+2025,9,Tehama,Inland,Walnut,1230,26,845.84,177.62,2.55,26
+2025,9,Tulare,Inland,Strawberry,1242,1,254.83,53.51,2,1
+2025,9,Ventura,Coastal,Strawberry,1242,1,915.49,219.72,4,1
+2025,9,Ventura,Coastal,Strawberry,1259,3,19068.33,8580.75,174.08,3
+2025,9,Yuba,Inland,"Kiwifruit, Fuzzy",1224,3,6829.41,3278.12,20.6,3
+2025,9,Yuba,Inland,"Kiwifruit, Fuzzy",1247,1,994.57,208.86,3,1
+2025,10,Butte,Inland,Almond,1224,7,110729.14,53149.99,334,7
+2025,10,Butte,Inland,Peach,1226,2,2585.89,1241.23,7.8,2
+2025,10,Butte,Inland,Uncultivated Agricultural Areas,1224,2,18877.09,9061,57.5,2
+2025,10,Butte,Inland,Walnut,1224,1,12597.93,6047,38,1
+2025,10,Fresno,Inland,Almond,1226,2,11569.8,5553.5,35.53,2
+2025,10,Fresno,Inland,Cantaloupe,1224,3,7926.9,3804.91,178,3
+2025,10,Fresno,Inland,Eggplant,1242,1,467.18,98.11,3.7,1
+2025,10,Fresno,Inland,Melons,1224,9,26541.74,12740.04,596,9
+2025,10,Fresno,Inland,Nectarine,1224,7,24909.87,11956.73,75.6,7
+2025,10,Fresno,Inland,Nectarine,1226,7,18580.61,8918.69,56.21,7
+2025,10,Fresno,Inland,Peach,1224,6,27783.72,13336.18,84.4,6
+2025,10,Fresno,Inland,Peach,1226,10,23749.01,11399.54,71.8,10
+2025,10,Fresno,Inland,Plum,1224,2,10056.57,4827.16,30.4,2
+2025,10,Fresno,Inland,Plum,1226,1,2142.54,1028.42,6.5,1
+2025,10,Glenn,Inland,Walnut,1224,1,23384.84,11224.72,71,1
+2025,10,Imperial,Inland,Carrots,1201,2,4888.75,6844.25,52,2
+2025,10,Kern,Inland,Almond,1226,1,7441.98,3572.15,23.5,1
+2025,10,Kern,Inland,Carrots,1224,2,14834.48,7120.55,125,2
+2025,10,Kern,Inland,Cherry,1242,1,141.57,29.73,1.2,1
+2025,10,Kern,Inland,Grapes,1224,6,80774.67,38771.84,245.9,6
+2025,10,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,3,19898.49,4178.68,60,3
+2025,10,Kings,Inland,Cherry,1224,2,25548.16,12263.12,78.3,2
+2025,10,Kings,Inland,Cherry,1226,1,696.2,334.18,2.1,1
+2025,10,Kings,Inland,Peach,1224,1,2206.86,1059.29,6.9,1
+2025,10,Madera,Inland,Almond,1226,2,13890.87,6667.62,41.9,2
+2025,10,Merced,Inland,Almond,1226,1,2078.21,997.54,6.55,1
+2025,10,Merced,Inland,Cantaloupe,1224,1,2939.19,1410.81,66,1
+2025,10,Merced,Inland,Carrots,1224,6,32954.52,15818.17,277.5,6
+2025,10,Merced,Inland,Sweet Potato,1224,2,4393.94,2109.09,37,2
+2025,10,Monterey,Coastal,Cauliflower,1242,1,711.54,170.77,2.2,1
+2025,10,Monterey,Coastal,Raspberry,1242,12,6543.41,1570.42,88.9,12
+2025,10,Monterey,Coastal,Strawberry,1242,104,92806.11,22273.46,1019.2,104
+2025,10,Monterey,Coastal,Strawberry,1259,112,127900.89,57555.39,1264.4,112
+2025,10,Riverside,Inland,Peach,1224,3,35619.57,17097.39,107.77,3
+2025,10,Sacramento,Inland,Uncultivated Agricultural Areas,1226,2,8248.32,3959.19,24.88,2
+2025,10,San Benito,Inland,Raspberry,1242,1,259.29,54.45,3.7,1
+2025,10,San Benito,Inland,Strawberry,1242,1,424.57,89.16,6,1
+2025,10,San Diego,Coastal,Strawberry,1242,1,763.06,183.13,4.25,1
+2025,10,San Joaquin,Inland,Almond,1224,1,1723.93,827.48,5.2,1
+2025,10,San Joaquin,Inland,Almond,1226,4,20352.43,9769.17,61.39,4
+2025,10,San Joaquin,Inland,Cherry,1224,2,3799.27,1823.65,11.46,2
+2025,10,San Joaquin,Inland,Cherry,1226,4,23468.67,11264.96,70.79,4
+2025,10,San Joaquin,Inland,Walnut,1224,2,11152.48,5353.19,33.64,2
+2025,10,San Joaquin,Inland,Walnut,1226,2,14905.33,7154.56,44.96,2
+2025,10,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,2,1450,2581,17.24,2
+2025,10,San Luis Obispo,Coastal,Strawberry,1242,4,12222.2,2933.33,92.5,4
+2025,10,San Luis Obispo,Coastal,Strawberry,1259,15,40696.04,18313.21,358.31,15
+2025,10,Santa Barbara,Coastal,Raspberry,1242,4,2859.71,686.32,16.5,4
+2025,10,Santa Barbara,Coastal,Strawberry,1242,2,3012.61,723.03,22.8,2
+2025,10,Santa Barbara,Coastal,Strawberry,1259,14,24746.74,11136.04,226.82,14
+2025,10,Santa Cruz,Coastal,Blackberry,1242,5,3293.95,790.55,44.2,5
+2025,10,Santa Cruz,Coastal,Blackberry,1259,2,919.68,413.85,18.4,2
+2025,10,Santa Cruz,Coastal,Raspberry,1242,26,15539.24,3729.43,206.4,26
+2025,10,Santa Cruz,Coastal,Strawberry,1242,19,9573.54,2297.63,120.5,19
+2025,10,Santa Cruz,Coastal,Strawberry,1259,11,6177.49,2779.86,52.4,11
+2025,10,Stanislaus,Inland,Almond,1224,10,64557.8,30987.75,194.73,10
+2025,10,Stanislaus,Inland,Almond,1226,6,11829.49,5678.14,35.7,6
+2025,10,Stanislaus,Inland,Cherry,1224,1,8095.83,3886,24.42,1
+2025,10,Stanislaus,Inland,Nectarine,1224,2,6531.52,3135.14,20,2
+2025,10,Stanislaus,Inland,Peach,1224,2,7837.84,3762.16,24,2
+2025,10,Stanislaus,Inland,Plum,1224,2,3918.92,1881.08,12,2
+2025,10,Stanislaus,Inland,Uncultivated Agricultural Areas,1226,1,1515.12,727.26,4.57,1
+2025,10,Sutter,Inland,Peach,1224,1,1657.62,795.66,5,1
+2025,10,Sutter,Inland,Peach,1226,5,9017.46,4328.39,27.2,5
+2025,10,Sutter,Inland,Walnut,1225,1,331.52,159.13,1,1
+2025,10,Sutter,Inland,"Wheat, General",1224,1,3938.71,1890.58,11.9,1
+2025,10,Tehama,Inland,Walnut,1224,6,56220.6,26985.88,171.24,6
+2025,10,Tulare,Inland,Almond,1226,2,13305.51,6386.65,40.6,2
+2025,10,Tulare,Inland,Grapes,1224,2,21811.33,10469.44,65.8,2
+2025,10,Tulare,Inland,N-outdr Container/Fld Grwn Plants,1224,1,1022.28,490.7,3.1,1
+2025,10,Tulare,Inland,Nectarine,1226,10,37071.34,17794.24,113,10
+2025,10,Tulare,Inland,Peach,1224,6,27766.9,13328.1,84.4,6
+2025,10,Tulare,Inland,Peach,1226,9,14022.18,6730.65,43.22,9
+2025,10,Tulare,Inland,Plum,1226,1,1306.3,627.03,4.4,1
+2025,11,Butte,Inland,Almond,1226,2,5138.63,5138.63,15.5,2
+2025,11,Butte,Inland,Walnut,1224,4,16106.15,16106.15,48.61,4
+2025,11,Fresno,Inland,Almond,1226,2,12637.51,12637.51,38.3,2
+2025,11,Fresno,Inland,Eggplant,1242,3,1944.23,894.35,15.3,3
+2025,11,Fresno,Inland,Grapes,1226,2,7857.13,7857.13,23.7,2
+2025,11,Fresno,Inland,"Grapes, Wine",1224,4,97864.02,97864.02,311,4
+2025,11,Fresno,Inland,"Lettuce, Head",1206,1,3938.71,6813.96,38,1
+2025,11,Fresno,Inland,Melons,1224,1,3250.92,3250.92,73,1
+2025,11,Fresno,Inland,Nectarine,1224,3,7521.15,7521.15,22.8,3
+2025,11,Fresno,Inland,Nectarine,1226,5,4528.02,4528.02,13.8,5
+2025,11,Fresno,Inland,Peach,1224,13,55893.05,55893.05,169.9,13
+2025,11,Fresno,Inland,Peach,1226,4,5314.48,5314.48,16.22,4
+2025,11,Fresno,Inland,"Pear, Asian",1226,1,1088.59,1088.59,3.06,1
+2025,11,Fresno,Inland,Plum,1224,5,11042.32,11042.32,33.4,5
+2025,11,Fresno,Inland,Plum,1226,1,989.62,989.62,3.2,1
+2025,11,Fresno,Inland,Squash,1242,2,1830.97,842.25,14.4,2
+2025,11,Fresno,Inland,Tangerine,1224,2,10678.05,10678.05,38,2
+2025,11,Glenn,Inland,Uncultivated Agricultural Areas,1224,3,29401.75,29401.75,90,3
+2025,11,Glenn,Inland,Walnut,1230,5,69.76,32.1,0.21,5
+2025,11,Kern,Inland,Grapes,1224,13,165228.27,165228.27,504.3,13
+2025,11,Kern,Inland,Tangerine,1227,5,38021.38,38021.38,114.7,5
+2025,11,Kings,Inland,Almond,1226,1,623.46,623.46,1.9,1
+2025,11,Madera,Inland,Almond,1226,4,21084.95,21084.95,63.6,4
+2025,11,Merced,Inland,Almond,1226,8,28302.3,28302.3,85.37,8
+2025,11,Merced,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1242,1,451.61,207.74,3.3,1
+2025,11,Merced,Inland,Sweet Potato,1224,40,137350.36,137350.36,1091.54,40
+2025,11,Merced,Inland,Sweet Potato,1225,2,5914,5914,49.8,2
+2025,11,Merced,Inland,Sweet Potato,1242,1,246.33,113.31,1.8,1
+2025,11,Monterey,Coastal,Spinach,1242,1,110.94,41.05,1.4,1
+2025,11,Monterey,Coastal,Strawberry,1242,2,1364.68,504.94,18,2
+2025,11,Monterey,Coastal,Strawberry,1259,11,10308.89,6391.51,109.18,11
+2025,11,Orange,Coastal,Tomato,1242,1,195.84,72.46,1.4,1
+2025,11,San Joaquin,Inland,Almond,1224,1,13595.07,13595.07,42.4,1
+2025,11,San Joaquin,Inland,Almond,1226,6,23366.04,23366.04,70.48,6
+2025,11,San Joaquin,Inland,Cherry,1224,1,3812.53,3812.53,11.5,1
+2025,11,San Joaquin,Inland,Cherry,1226,7,32986.97,32986.97,99.5,7
+2025,11,San Joaquin,Inland,Peach,1226,2,3481.01,3481.01,10.5,2
+2025,11,San Joaquin,Inland,Walnut,1224,4,30327.95,30327.95,91.48,4
+2025,11,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,5,1840.7,4454.5,23.25,5
+2025,11,San Luis Obispo,Coastal,Strawberry,1259,2,3206.17,1987.83,29.27,2
+2025,11,Santa Barbara,Coastal,Carrots,1206,2,6630.48,9415.3,57,2
+2025,11,Santa Barbara,Coastal,Strawberry,1259,16,29591.46,18346.71,179.05,16
+2025,11,Santa Cruz,Coastal,Blackberry,1242,7,1156.43,427.88,15.6,7
+2025,11,Santa Cruz,Coastal,Raspberry,1242,3,813,300.81,10.7,3
+2025,11,Stanislaus,Inland,Almond,1224,1,4959.6,4959.6,14.96,1
+2025,11,Stanislaus,Inland,Almond,1226,11,34887.16,34887.16,108.3,11
+2025,11,Stanislaus,Inland,Peach,1226,5,3281.13,3281.13,9.9,5
+2025,11,Stanislaus,Inland,Sweet Potato,1224,1,3562.65,3562.65,30,1
+2025,11,Stanislaus,Inland,Walnut,1226,2,7797.75,7797.75,23.8,2
+2025,11,Sutter,Inland,Almond,1224,5,30296.38,30296.38,91.4,5
+2025,11,Sutter,Inland,Almond,1225,1,2552.74,2552.74,7.7,1
+2025,11,Sutter,Inland,Almond,1226,1,2652.2,2652.2,8,1
+2025,11,Sutter,Inland,Peach,1224,1,2983.72,2983.72,9,1
+2025,11,Sutter,Inland,Peach,1226,1,2917.41,2917.41,8.8,1
+2025,11,Sutter,Inland,Peach,1264,1,2652.2,1883.06,8,1
+2025,11,Sutter,Inland,Walnut,1224,1,3255.87,3255.87,10,1
+2025,11,Tehama,Inland,Walnut,1230,1,13.26,6.1,0.04,1
+2025,11,Tulare,Inland,Nectarine,1226,8,14517.8,14517.8,44.55,8
+2025,11,Tulare,Inland,Peach,1224,2,5403.85,5403.85,16.3,2
+2025,11,Tulare,Inland,Peach,1226,11,20575.3,20575.3,63.34,11
+2025,11,Tulare,Inland,Plum,1226,2,3530.98,3530.98,10.71,2
+2025,11,Yolo,Inland,Walnut,1230,5,427.81,196.8,1.29,5
+2025,11,Yuba,Inland,Almond,1224,8,28629.84,28629.84,86.5,8
+2025,11,Yuba,Inland,Walnut,1224,2,25858.9,25858.9,78,2
+2025,11,Yuba,Inland,Walnut,1226,1,11039.76,11039.76,33.3,1
+2026,1,Fresno,Inland,Almond,1226,1,4810.47,4810.47,14.51,1
+2026,1,Fresno,Inland,Eggplant,1242,24,11047.18,5081.73,87,24
+2026,1,Fresno,Inland,Nectarine,1224,1,6274.22,6274.22,23,1
+2026,1,Fresno,Inland,Nectarine,1226,1,845.14,845.14,2.6,1
+2026,1,Fresno,Inland,Peach,1224,4,4970.9,4970.9,15.1,4
+2026,1,Fresno,Inland,Peach,1226,2,2828.35,2828.35,16.13,2
+2026,1,Fresno,Inland,Research Commodity,1226,1,209.8,209.8,1.1,1
+2026,1,Fresno,Inland,Squash,1242,1,698.41,321.27,5.5,1
+2026,1,Kern,Inland,Almond,1226,1,8980.85,8980.85,27.5,1
+2026,1,Kern,Inland,Carrots,1224,1,8867.04,8867.04,74,1
+2026,1,Kern,Inland,Grapes,1224,10,75694.03,75694.03,228.47,10
+2026,1,Kern,Inland,Grapes,1226,3,20547.59,20547.59,62.75,3
+2026,1,Kern,Inland,Peach,1224,6,52513.47,52513.47,158.4,6
+2026,1,Kern,Inland,Tangerine,1227,3,15780.56,15780.56,47.6,3
+2026,1,Kings,Inland,Peach,1226,1,1415.16,1415.16,4.3,1
+2026,1,Merced,Inland,Almond,1226,7,27152.82,27152.82,90.3,7
+2026,1,Merced,Inland,Cherry,1226,1,2539.48,2539.48,7.66,1
+2026,1,Merced,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1242,2,232.65,107.02,1.7,2
+2026,1,Merced,Inland,Peach,1226,1,3766.51,3766.51,11.4,1
+2026,1,Merced,Inland,Sweet Potato,1206,1,1900.08,3287.14,16,1
+2026,1,Merced,Inland,Sweet Potato,1224,11,26288.77,26288.77,220.02,11
+2026,1,Merced,Inland,Sweet Potato,1242,4,1163.24,535.1,8.5,4
+2026,1,San Luis Obispo,Coastal,"Cabbage, Chinese",1242,2,3301.39,1221.51,27.8,2
+2026,1,San Luis Obispo,Coastal,Carrots,1224,3,12162.49,9973.24,102,3
+2026,1,San Luis Obispo,Coastal,Strawberry,1242,2,13688.88,5064.88,103.6,2
+2026,1,Santa Barbara,Coastal,Carrots,1224,3,11875.5,9737.91,100,3
+2026,1,Stanislaus,Inland,Almond,1226,3,13126.39,13126.39,39.6,3
+2026,1,Stanislaus,Inland,Sweet Potato,1224,1,4463.21,4463.21,35.36,1
+2026,1,Tulare,Inland,Nectarine,1226,1,1019.31,1019.31,3.1,1
+2026,1,Tulare,Inland,Peach,1226,11,11763.49,11763.49,35.59,11
+2026,1,Tulare,Inland,Walnut,1224,1,4938.23,4938.23,15.1,1
+2026,2,Fresno,Inland,Balsam Pear,1224,1,445.33,445.33,2.5,1
+2026,2,Fresno,Inland,Eggplant,1242,20,6243.22,2871.92,49.2,20
+2026,2,Fresno,Inland,Grapes,1224,2,7677.51,7677.51,24.8,2
+2026,2,Fresno,Inland,Nectarine,1224,1,3780.37,3780.37,14,1
+2026,2,Fresno,Inland,Peach,1224,3,2978.78,2978.78,10.8,3
+2026,2,Fresno,Inland,Peach,1226,1,958.95,958.95,2.9,1
+2026,2,Fresno,Inland,Plum,1226,1,724.41,724.41,2.2,1
+2026,2,Fresno,Inland,Pluot,1224,2,306.79,306.79,1,2
+2026,2,Fresno,Inland,Pomegranate,1224,2,8698.8,8698.8,29,2
+2026,2,Fresno,Inland,Squash,1242,1,1132.56,520.98,8.9,1
+2026,2,Kern,Inland,Grapes,1224,30,191760.52,191760.52,583.33,30
+2026,2,Kern,Inland,Tangerine,1227,3,9454.88,9454.88,28.94,3
+2026,2,Kings,Inland,Peach,1226,1,1256.82,1256.82,3.8,1
+2026,2,Madera,Inland,Almond,1226,4,48647,48647,148.2,4
+2026,2,Madera,Inland,Grapes,1224,2,11271.83,11271.83,36.15,2
+2026,2,Merced,Inland,"Bean, Yam",1224,1,3186.59,3186.59,23,1
+2026,2,Merced,Inland,Sweet Potato,1224,35,121217.77,121217.77,987.97,35
+2026,2,Merced,Inland,Sweet Potato,1259,1,63.53,48.28,0.5,1
+2026,2,San Joaquin,Inland,Almond,1224,3,11603.36,11603.36,35,3
+2026,2,San Joaquin,Inland,Almond,1226,7,36857.1,36857.1,111.86,7
+2026,2,San Joaquin,Inland,Cherry,1226,2,9213.8,9213.8,27.91,2
+2026,2,San Joaquin,Inland,Peach,1226,1,3433.5,3433.5,10.38,1
+2026,2,San Luis Obispo,Coastal,"Cabbage, Chinese",1242,1,3228.95,1194.71,27.19,1
+2026,2,San Luis Obispo,Coastal,Strawberry,1242,1,7320.11,2708.44,55.4,1
+2026,2,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,5,4277.78,1582.77,25.9,5
+2026,2,Santa Barbara,Coastal,Strawberry,1259,5,5372.83,3331.14,49.05,5
+2026,2,Stanislaus,Inland,Almond,1224,1,4077.75,4077.75,12.3,1
+2026,2,Stanislaus,Inland,Almond,1226,6,39235.17,39235.17,120.57,6
+2026,2,Stanislaus,Inland,Peach,1224,1,464.13,464.13,1.4,1
+2026,2,Stanislaus,Inland,Tomatoes for Processing/Canning,1224,1,7481.57,7481.57,63,1
+2026,2,Stanislaus,Inland,Walnut,1226,1,1624.47,1624.47,4.9,1
+2026,2,Sutter,Inland,Almond,1224,1,9614.21,9614.21,29,1
+2026,2,Sutter,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1225,1,979.73,979.73,3,1
+2026,2,Tulare,Inland,Grapes,1224,4,18768.24,18768.24,56.9,4
+2026,2,Tulare,Inland,Lemon,1226,1,3018.36,3018.36,9.56,1
+2026,2,Tulare,Inland,Orange,1224,1,2788.76,2788.76,8.8,1
+2026,2,Tulare,Inland,Orange,1226,5,35160.39,35160.39,106.6,5
+2026,2,Tulare,Inland,Peach,1226,2,3132.96,3132.96,9.45,2
+2026,2,Tulare,Inland,Plum,1226,1,1157.86,1157.86,3.5,1
+2026,2,Tulare,Inland,Walnut,1224,1,3810.06,3810.06,11.7,1
+2026,3,Butte,Inland,Uncultivated Agricultural Areas,1226,3,4906.56,2355.15,14.8,3
+2026,3,Fresno,Inland,Almond,1224,4,26106.31,12531.03,79.1,4
+2026,3,Fresno,Inland,Almond,1226,3,23603.16,11329.5,71.56,3
+2026,3,Fresno,Inland,Eggplant,1242,3,393.09,82.55,3.1,3
+2026,3,Fresno,Inland,"Grapes, Wine",1224,1,2573.02,1235.05,8.5,1
+2026,3,Fresno,Inland,Peach,1224,2,14448.53,6935.3,44.1,2
+2026,3,Kern,Inland,Almond,1226,8,50632.68,24303.69,155.05,8
+2026,3,Kern,Inland,Grapes,1224,7,44527.39,21373.14,189.74,7
+2026,3,Kern,Inland,Orange,1224,6,44861.76,21533.66,135.34,6
+2026,3,Kings,Inland,Tangerine,1226,1,5076.78,2436.85,15.4,1
+2026,3,Merced,Inland,Almond,1224,3,15012.62,7206.06,55.9,3
+2026,3,Merced,Inland,Almond,1226,5,24215.62,11623.5,73.67,5
+2026,3,Merced,Inland,Sweet Potato,1224,164,484915.9,232759.6,3970.1,164
+2026,3,Merced,Inland,Sweet Potato,1226,2,6828.41,3277.64,58.2,2
+2026,3,Merced,Inland,Sweet Potato,1242,1,2326.47,488.56,17,1
+2026,3,Merced,Inland,Tomatoes for Processing/Canning,1206,2,12660.27,10508.02,116.3,2
+2026,3,San Joaquin,Inland,Almond,1224,1,7151.03,3432.49,21.57,1
+2026,3,San Joaquin,Inland,Almond,1226,3,8758.87,4204.26,26.42,3
+2026,3,San Joaquin,Inland,Cherry,1226,4,13895.22,6669.7,41.93,4
+2026,3,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,2937.99,5229.64,35.24,4
+2026,3,San Luis Obispo,Coastal,"Cabbage, Chinese",1242,1,610.4,146.5,5.14,1
+2026,3,San Luis Obispo,Coastal,Strawberry,1242,1,3820.5,916.92,25.3,1
+2026,3,San Luis Obispo,Coastal,Strawberry,1259,3,7047.67,3171.44,66.5,3
+2026,3,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,1337.84,321.08,8.1,1
+2026,3,Santa Barbara,Coastal,Strawberry,1242,8,8043.52,1930.47,52.9,8
+2026,3,Santa Barbara,Coastal,Strawberry,1259,2,8912.21,4010.5,95.48,2
+2026,3,Santa Clara,Inland,Peppers,1209,22,21647.32,22080.28,282.04,22
+2026,3,Santa Cruz,Coastal,Brussels Sprouts,1201,3,3879.33,6905.21,49,3
+2026,3,Stanislaus,Inland,Almond,1224,1,3331.87,1599.3,10.05,1
+2026,3,Stanislaus,Inland,Almond,1226,6,19207.53,9219.61,57.94,6
+2026,3,Stanislaus,Inland,Sweet Potato,1224,26,65224.38,31307.69,544.89,26
+2026,3,Sutter,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1225,1,1955.99,938.88,5.9,1
+2026,3,Sutter,Inland,Walnut,1224,5,39550.87,18984.41,119.3,5
+2026,3,Tulare,Inland,Almond,1226,1,1310.26,628.93,4,1
+2026,3,Tulare,Inland,Grapes,1224,3,18916.19,9079.77,57.6,3
+2026,3,Tulare,Inland,Orange,1224,3,7333.22,3519.95,24,3
+2026,3,Tulare,Inland,Tangerine,1224,1,5670.55,2721.86,17.2,1
+2026,3,Tulare,Inland,Walnut,1226,3,13625.16,6540.08,41.1,3
+2026,3,Ventura,Coastal,Strawberry,1242,4,21842.59,5242.22,121.3,4
+2026,4,Butte,Inland,Almond,1226,1,25527.38,12253.14,77,1
+2026,4,Fresno,Inland,Almond,1226,7,17655.89,8474.84,53.7,7
+2026,4,Fresno,Inland,Orange,1226,1,2365.2,1135.3,7.5,1
+2026,4,Fresno,Inland,Peach,1226,2,2800.64,1344.31,8.6,2
+2026,4,Kern,Inland,Almond,1226,5,26168.65,12560.96,99.1,5
+2026,4,Kern,Inland,Cherry,1224,3,10529.62,5054.21,33,3
+2026,4,Kern,Inland,Grapes,1224,2,12635.53,6065.05,38.8,2
+2026,4,Kern,Inland,Tangerine,1226,1,6597.34,3166.72,19.9,1
+2026,4,Merced,Inland,Almond,1226,1,8715.83,4183.6,26.29,1
+2026,4,Merced,Inland,"Bean, Yam",1224,1,2889.7,1387.06,22,1
+2026,4,Merced,Inland,Sweet Potato,1224,111,323872.01,155458.6,2665.64,111
+2026,4,Merced,Inland,Sweet Potato,1242,1,2189.62,459.82,16,1
+2026,4,Monterey,Coastal,Brussels Sprouts,1201,4,6234.62,11097.66,90,4
+2026,4,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,513.02,913.18,6.48,1
+2026,4,San Luis Obispo,Coastal,Strawberry,1242,3,15584.03,3740.16,88.8,3
+2026,4,San Luis Obispo,Coastal,Strawberry,1259,12,41888.32,18849.74,383.93,12
+2026,4,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,3,2295.79,550.99,13.9,3
+2026,4,Santa Barbara,Coastal,Strawberry,1242,12,15155.55,3637.33,114.7,12
+2026,4,Santa Barbara,Coastal,Strawberry,1259,16,32589.68,14665.36,315.99,16
+2026,4,Santa Cruz,Coastal,Brussels Sprouts,1201,6,6689.86,11907.95,84.5,6
+2026,4,Santa Cruz,Coastal,Brussels Sprouts,1206,3,5541.9,5763.57,70,3
+2026,4,Stanislaus,Inland,Almond,1226,3,19658.9,9436.28,59.3,3
+2026,4,Stanislaus,Inland,Sweet Potato,1224,11,47229.67,22670.25,375.69,11
+2026,4,Tulare,Inland,Grapes,1224,4,22767.89,10928.58,69.8,4
+2026,4,Tulare,Inland,Orange,1226,4,7310.16,3508.87,22.05,4
+2026,4,Tulare,Inland,Tangerine,1226,4,30168.72,14480.99,91,4
+2026,4,Ventura,Coastal,Strawberry,1242,27,179072.03,42977.28,1042,27
+2026,5,Butte,Inland,Almond,1226,1,34810.06,16708.83,105,1
+2026,5,Fresno,Inland,Uncultivated Agricultural Areas,1247,2,1326.1,278.48,4,2
+2026,5,Kern,Inland,Almond,1226,10,54574.26,26195.63,167.18,10
+2026,5,Kern,Inland,Carrots,1224,2,8342.54,4004.42,70,2
+2026,5,Kern,Inland,Orange,1224,4,9881.41,4743.08,30.41,4
+2026,5,Merced,Inland,Almond,1226,2,13296,6382.08,40.53,2
+2026,5,Merced,Inland,Sweet Potato,1224,15,58976.64,28308.77,506.5,15
+2026,5,Monterey,Coastal,Brussels Sprouts,1201,16,7533.49,13409.72,152.25,16
+2026,5,Riverside,Inland,Nectarine,1224,2,17172.17,8242.64,51.9,2
+2026,5,Riverside,Inland,Peach,1224,6,71449.63,34295.83,216.21,6
+2026,5,San Joaquin,Inland,Almond,1224,1,6534.39,3136.51,19.71,1
+2026,5,San Joaquin,Inland,Almond,1226,5,26140.74,12547.56,78.85,5
+2026,5,San Joaquin,Inland,Almond,1247,1,1160.34,243.67,3.5,1
+2026,5,San Joaquin,Inland,Cherry,1224,1,2107.9,1011.79,7.5,1
+2026,5,San Joaquin,Inland,Cherry,1226,1,1458.71,700.18,4.4,1
+2026,5,San Joaquin,Inland,Uncultivated Agricultural Areas,1224,1,5132,2463.36,15.48,1
+2026,5,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,2,2387.76,4250.22,27.91,2
+2026,5,San Luis Obispo,Coastal,Strawberry,1242,7,10863.51,2607.24,66.4,7
+2026,5,San Luis Obispo,Coastal,Strawberry,1259,8,23104.05,10396.82,216.94,8
+2026,5,Santa Barbara,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,2,2246.24,539.1,13.6,2
+2026,5,Santa Barbara,Coastal,Strawberry,1242,4,3448.64,827.68,26.1,4
+2026,5,Santa Barbara,Coastal,Strawberry,1259,21,31951.09,14377.99,291.69,21
+2026,5,Santa Cruz,Coastal,Brussels Sprouts,1201,5,4671.03,8314.43,59,5
+2026,5,Santa Cruz,Coastal,Brussels Sprouts,1206,3,3166.8,3293.47,40,3
+2026,5,Santa Cruz,Coastal,Raspberry,1242,4,2457.71,589.86,29.5,4
+2026,5,Santa Cruz,Coastal,Strawberry,1242,2,768.52,184.44,9,2
+2026,5,Stanislaus,Inland,Almond,1226,2,13294.13,6381.18,40.1,2
+2026,5,Stanislaus,Inland,Sweet Potato,1224,1,9124.34,4379.68,73,1
+2026,5,Sutter,Inland,N-outdr Grwn Trnsplnt/Prpgtv Mtrl,1225,2,2519.59,1209.41,7.6,2
+2026,5,Tulare,Inland,Orange,1226,1,1157.86,555.77,3.5,1
+2026,5,Tulare,Inland,Tangerine,1224,1,14507.9,6963.79,44.4,1
+2026,5,Tulare,Inland,Tangerine,1226,4,16120.98,7738.07,48.84,4
+2026,5,Ventura,Coastal,Strawberry,1242,14,78942.51,18946.2,426,14
+2026,5,Ventura,Coastal,Strawberry,1259,2,4337.7,1951.96,45,2
+2026,6,Butte,Inland,Uncultivated Agricultural Areas,1224,1,6431.57,3087.15,19.4,1
+2026,6,Fresno,Inland,"Grapes, Wine",1224,3,7376.46,3540.71,22.25,3
+2026,6,Kern,Inland,Almond,1226,11,68891.57,33067.95,210.96,11
+2026,6,Kern,Inland,Almond,1249,1,685.81,144.02,2.1,1
+2026,6,Kern,Inland,Carrots,1206,1,2394.89,1987.76,30,1
+2026,6,Kern,Inland,Carrots,1224,2,11242.14,5396.23,95,2
+2026,6,Merced,Inland,Sweet Potato,1224,1,2212.8,1062.14,17.2,1
+2026,6,Monterey,Coastal,Strawberry,1242,26,22850.8,5484.17,213.2,26
+2026,6,Riverside,Inland,Peach,1224,2,46704.56,22418.18,141.3,2
+2026,6,San Joaquin,Inland,Almond,1226,2,15452.4,7417.15,46.61,2
+2026,6,San Joaquin,Inland,Walnut,1224,1,9282.68,4455.69,28,1
+2026,6,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,1454.35,2588.75,18.37,1
+2026,6,Santa Barbara,Coastal,Strawberry,1259,2,2879.75,1295.88,26.29,2
+2026,6,Santa Cruz,Coastal,Raspberry,1242,4,2853.72,684.9,37.8,4
+2026,6,Santa Cruz,Coastal,Strawberry,1242,8,1861.54,446.78,21.8,8
+2026,6,Sonoma,Coastal,Soil Application or Fumigation,1224,2,4243.51,2588.54,12.8,2
+2026,6,Stanislaus,Inland,Almond,1224,2,4624.02,2219.53,15.5,2
+2026,6,Stanislaus,Inland,Almond,1226,2,7947.18,3814.64,24,2
+2026,6,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1242,1,216.88,52.05,1.5,1
+2026,6,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,1,195.2,87.84,1.35,1
+2026,6,Ventura,Coastal,Strawberry,1242,9,31412.49,7539,144.6,9
+2026,6,Ventura,Coastal,Strawberry,1259,4,15813.96,7116.29,146.07,4
+2026,6,Yuba,Inland,Soil Application or Fumigation,1224,1,6630.49,3182.63,20,1
+2026,7,Butte,Inland,Almond,1226,1,41606.31,19971.03,125.5,1
+2026,7,Del Norte,Coastal,N-outdr Grwn Cut Flwrs or Greens,1224,6,13752.92,8389.29,44.53,6
+2026,7,Fresno,Inland,Almond,1224,1,5304.39,2546.11,16,1
+2026,7,Imperial,Inland,Carrots,1201,2,7125.3,9975.42,60,2
+2026,7,Kern,Inland,Carrots,1224,8,40297.51,19342.81,338.7,8
+2026,7,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,4,28750.09,6037.52,86.7,4
+2026,7,Kings,Inland,Carrots,1206,1,20879.11,17329.66,150.7,1
+2026,7,Merced,Inland,Sweet Potato,1242,2,889.53,186.81,6.5,2
+2026,7,Monterey,Coastal,Strawberry,1242,53,27010.76,6482.58,327.4,53
+2026,7,Monterey,Coastal,Strawberry,1259,6,2256.42,1015.4,44,6
+2026,7,San Joaquin,Inland,Olive,1226,2,5370.79,2577.98,16.2,2
+2026,7,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,4,5032.05,8957.04,44.11,4
+2026,7,Santa Barbara,Coastal,Strawberry,1242,4,4459.45,1070.28,27,4
+2026,7,Santa Cruz,Coastal,Raspberry,1242,6,5982.14,1435.72,71.5,6
+2026,7,Santa Cruz,Coastal,Strawberry,1242,23,15903.19,3816.74,187.1,23
+2026,7,Stanislaus,Inland,Almond,1224,2,27214.68,13063.04,110,2
+2026,7,Stanislaus,Inland,Almond,1226,1,4275.18,2052.09,14.3,1
+2026,7,Ventura,Coastal,N-outdr Grwn Cut Flwrs or Greens,1259,2,448.22,201.7,3.1,2
+2026,7,Ventura,Coastal,Strawberry,1242,110,244284.65,58628.31,1514.8,110
+2026,7,Yolo,Inland,Tomato,1242,1,2981.46,626.11,13,1
+2026,8,Butte,Inland,Walnut,1230,21,1346.09,282.65,4.06,21
+2026,8,Del Norte,Coastal,N-outdr Grwn Cut Flwrs or Greens,1224,6,14310.97,8729.69,45.39,6
+2026,8,Fresno,Inland,Onion,1242,6,5256.58,1103.89,160,6
+2026,8,Glenn,Inland,Walnut,1230,53,1479.67,310.68,4.46,53
+2026,8,Imperial,Inland,Carrots,1201,2,4324.66,6054.52,45,2
+2026,8,Imperial,Inland,Carrots,1206,11,70886.84,58836.07,729,11
+2026,8,Imperial,Inland,Potato,1206,1,8362.33,6940.73,85,1
+2026,8,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,7,42682.25,8963.26,128.7,7
+2026,8,Kings,Inland,Onion,1242,1,229.98,48.29,7,1
+2026,8,Merced,Inland,Sweet Potato,1242,2,1234.49,259.24,9.6,2
+2026,8,Monterey,Coastal,Blackberry,1242,1,42.71,10.25,0.5,1
+2026,8,Monterey,Coastal,Celery,1242,4,409.62,98.32,2,4
+2026,8,Monterey,Coastal,Raspberry,1242,5,2932.56,703.82,39.3,5
+2026,8,Monterey,Coastal,Strawberry,1242,157,162535.29,39008.38,1496.6,157
+2026,8,Monterey,Coastal,Strawberry,1259,27,19070.28,8581.66,216.12,27
+2026,8,Orange,Coastal,Strawberry,1242,14,13833.58,3320.05,104.57,14
+2026,8,Riverside,Inland,Flavoring and Spice Crops,Unknown,1,0.44,0.61,1,1
+2026,8,San Diego,Coastal,Strawberry,1242,2,1125.17,270.05,6,2
+2026,8,San Joaquin,Inland,Cherry,1224,1,12409.9,5956.75,38,1
+2026,8,San Joaquin,Inland,Walnut,1224,2,16576.21,7956.58,50,2
+2026,8,San Luis Obispo,Coastal,"Cabbage, Chinese",1201,1,777.25,1383.51,7.14,1
+2026,8,San Luis Obispo,Coastal,Strawberry,1242,16,16879.84,4051.17,139,16
+2026,8,Santa Barbara,Coastal,Strawberry,1242,12,18709.89,4490.38,133.3,12
+2026,8,Santa Barbara,Coastal,Strawberry,1259,14,44027.61,19812.42,401.94,14
+2026,8,Santa Cruz,Coastal,Blackberry,1242,1,210.52,50.52,2.5,1
+2026,8,Santa Cruz,Coastal,Raspberry,1242,30,16075.79,3858.2,159.8,30
+2026,8,Santa Cruz,Coastal,Strawberry,1242,75,40555.4,9733.31,487.2,75
+2026,8,Santa Cruz,Coastal,Strawberry,1259,16,9202.48,4141.13,77.8,16
+2026,8,Siskiyou,Inland,Soil Application or Fumigation,1242,1,191.1,40.13,0.75,1
+2026,8,Siskiyou,Inland,Soil Application or Fumigation,1243,1,244.92,88.17,1.5,1
+2026,8,Sonoma,Coastal,Soil Application or Fumigation,1224,1,1259.79,768.47,3.8,1
+2026,8,Stanislaus,Inland,Almond,1224,1,3016.87,1448.1,9.1,1
+2026,8,Stanislaus,Inland,Almond,1226,2,5682.33,2727.52,17.14,2
+2026,8,Tehama,Inland,Walnut,1230,102,2929.24,615.17,8.83,102
+2026,8,Ventura,Coastal,Strawberry,1242,28,37504.38,9001.07,311.2,28
+2026,8,Ventura,Coastal,Strawberry,1259,5,20301.03,9135.46,181.28,5
+2026,9,Butte,Inland,Almond,1224,3,50985.48,24473.04,160,3
+2026,9,Kern,Inland,Almond,1226,1,6923.42,3323.24,21.2,1
+2026,9,Kern,Inland,Grapes,1224,1,10492.89,5036.59,32.13,1
+2026,9,Kern,Inland,N-outdr Container/Fld Grwn Plants,1242,8,46429.8,9750.25,140,8
+2026,9,Monterey,Coastal,Strawberry,1242,356,416501.04,99960.19,3462.08,356
+2026,9,Monterey,Coastal,Strawberry,1259,109,113093.95,50892.29,1196.54,109
+2026,9,Orange,Coastal,Strawberry,1242,1,251.05,60.25,1.9,1
+2026,9,San Diego,Coastal,Strawberry,1242,3,3319.82,796.76,17.5,3
+2026,9,Santa Barbara,Coastal,Raspberry,1242,5,6040.32,1449.67,32,5
+2026,9,Santa Barbara,Coastal,Strawberry,1242,49,70808.61,16994.06,424.2,49
+2026,9,Santa Barbara,Coastal,Strawberry,1259,97,205421.42,92439.61,1885.52,97
+2026,9,Stanislaus,Inland,Almond,1224,1,4575.04,2196.02,13.8,1
+2026,9,Stanislaus,Inland,Almond,1226,3,29936.64,14369.59,90.3,3
+2026,9,Ventura,Coastal,Strawberry,1242,2,1025.44,246.1,4.8,2

@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Nagle Analytics is a data visualization brand focused on interactive charts, maps, sports analytics, and visual data stories."
+    content="Nagle Analytics is an independent public-data visualization portfolio focused on California pesticides, environmental monitoring and public health."
   />
 
   <link rel="stylesheet" href="assets/css/site.css" />
@@ -270,72 +270,6 @@
       border-radius: 26px;
     }
 
-    .mini-tracker {
-      position: relative;
-      min-height: clamp(300px, 31vw, 420px);
-      border-radius: 24px;
-      border: 1px solid rgba(255,255,255,0.10);
-      background:
-        linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px),
-        rgba(255,255,255,0.025);
-      background-size: 100% 25%, 20% 100%;
-      overflow: hidden;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03);
-    }
-
-    .mini-tracker::after {
-      content: "GP 14";
-      position: absolute;
-      right: clamp(18px, 3vw, 34px);
-      bottom: clamp(18px, 3vw, 32px);
-      color: rgba(255,255,255,0.07);
-      font-size: clamp(4.5rem, 11vw, 9.5rem);
-      line-height: 1;
-      font-weight: 900;
-      letter-spacing: -0.08em;
-      pointer-events: none;
-    }
-
-    .mini-tracker svg {
-      position: absolute;
-      inset: clamp(14px, 2.2vw, 28px);
-      width: calc(100% - clamp(28px, 4.4vw, 56px));
-      height: calc(100% - clamp(28px, 4.4vw, 56px));
-      overflow: visible;
-    }
-
-    .mini-line {
-      fill: none;
-      stroke-width: 4.1;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      opacity: 0.72;
-    }
-
-    .mini-crest {
-      width: 38px;
-      height: 38px;
-      filter:
-        drop-shadow(0 2px 4px rgba(0,0,0,0.85))
-        drop-shadow(0 0 6px rgba(0,0,0,0.55));
-    }
-
-    .mini-crest.leader {
-      width: 48px;
-      height: 48px;
-    }
-
-    .mini-axis-label {
-      position: absolute;
-      left: clamp(22px, 3vw, 38px);
-      bottom: clamp(18px, 3vw, 30px);
-      color: rgba(248,250,252,0.62);
-      font-size: 0.95rem;
-      font-weight: 850;
-      letter-spacing: 0.01em;
-    }
-
     .hero-actions.compact-actions {
       margin-top: 0;
     }
@@ -476,20 +410,6 @@
         width: min(100% - 24px, var(--max-width));
       }
 
-      .mini-tracker {
-        min-height: 260px;
-      }
-
-      .mini-line {
-        stroke-width: 3.6;
-      }
-
-      .mini-crest,
-      .mini-crest.leader {
-        width: 34px;
-        height: 34px;
-      }
-
       .tool-list {
         grid-template-columns: 1fr;
       }
@@ -511,7 +431,8 @@
         transition-duration: 0.01ms !important;
       }
     }
-  </style>
+  .pesticide-feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(18px,4vw,48px);padding:clamp(14px,3vw,30px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#ffffff08,#52f2c20b)}.pesticide-feature img{width:100%;max-width:450px;display:block;justify-self:center;border-radius:15px}.pesticide-feature strong{display:block;font-size:clamp(32px,6vw,68px);line-height:1.05;color:var(--accent);letter-spacing:-.05em;margin-top:12px}.pesticide-feature span{display:block;color:var(--muted)}.pesticide-feature p{font-weight:700;color:var(--accent);font-size:14px;margin-bottom:0}@media(max-width:640px){.pesticide-feature{grid-template-columns:1fr}.pesticide-feature img{max-width:320px}.pesticide-feature strong{display:inline;margin-right:8px}.pesticide-feature span{margin-bottom:8px}}
+</style>
 <link rel="stylesheet" href="assets/css/navigation.css">
 </head>
 
@@ -519,14 +440,14 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <canvas class="dynamic-bg" id="dynamic-bg" aria-hidden="true"></canvas>
   <div class="page">
-    <header class="nav site-nav"><div class="nav-inner"><a class="brand" href="index.html" aria-label="Nagle Analytics home"><span class="brand-mark" aria-hidden="true"><img src="assets/brand/nagle-analytics-mark-transparent.png" alt="" loading="eager"></span><span>Nagle Analytics</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="viz-gallery.html">Gallery</a><a href="usl-cup-tracker.html">USL Championship</a><a href="maps.html">Maps</a><a href="california-pesticides.html">Pesticide Use</a><a href="california-pesticide-sales.html">Pesticide Sales</a><a href="air-monitoring.html">Air Monitoring</a><a href="articles.html">Articles</a><a href="about.html">About</a><a class="nav-github" href="https://github.com/nagle-analytics" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
+    <header class="nav site-nav"><div class="nav-inner"><a class="brand" href="index.html" aria-label="Nagle Analytics home"><span class="brand-mark" aria-hidden="true"><img src="assets/brand/nagle-analytics-mark-transparent.png" alt="" loading="eager"></span><span>Nagle Analytics</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="viz-gallery.html">Gallery</a><a href="maps.html">Maps</a><a href="california-pesticides.html">Pesticide Use</a><a href="1-3-d-fumigation.html">1,3-D Use</a><a href="california-pesticide-sales.html">Pesticide Sales</a><a href="air-monitoring.html">Air</a><a href="surface-water.html">Surface Water</a><a href="groundwater.html">Groundwater</a><a href="produce-residues.html">Produce Residues</a><a href="pesticide-enforcement.html">Enforcement</a><a href="pesticide-illness.html">Illness Surveillance</a><a href="articles.html">Articles</a><a href="about.html">About</a><a class="nav-github" href="https://github.com/nagle-analytics" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
 
     <main id="main-content">
       <section class="hero">
         <div class="hero-content">
           <span class="eyebrow">
             <span class="pulse" aria-hidden="true"></span>
-            Interactive data visualization lab
+            California pesticide data visualization lab
           </span>
 
           <h1>
@@ -534,8 +455,7 @@
           </h1>
 
           <p class="hero-copy">
-            Nagle Analytics is a home for visual experiments, sports analytics,
-            interactive maps, and data stories built from real-world datasets.
+            Nagle Analytics is an independent collection of interactive maps, charts and data stories exploring California pesticide use, environmental monitoring and public health.
           </p>
 
           <div class="hero-actions">
@@ -545,109 +465,9 @@
         </div>
       </section>
 
-      <section id="featured">
-        <div class="section-heading">
-          <h2>Featured visualization</h2>
-          <p>
-            The flagship project is now live: an interactive USL Championship points-race visualization
-            that follows club movement across the season.
-          </p>
-        </div>
+      <section id="featured"><div class="section-heading"><h2>Featured visualization</h2><p>Explore how California’s reported pesticide use has changed across ten years and 58 counties.</p></div><div class="feature"><div class="feature-copy is-featured"><div class="feature-text"><h3>California Pesticide Use Atlas</h3><p>See the geography of pesticide use, study year-over-year change, and connect local patterns to statewide trends. Public reporting data, documented methods and interactive D3 charts.</p></div><a class="feature-preview" href="california-pesticides.html" aria-label="Open the California Pesticide Use Atlas"><div class="pesticide-feature"><img src="assets/preview/pesticide-use.svg" alt="California county bivariate map preview"><div><span class="eyebrow">2024 PUBLIC DATA SNAPSHOT</span><strong>58</strong><span>California counties</span><strong>10</strong><span>complete reporting years</span><p>Explore the map and statewide trend →</p></div></div></a><div class="hero-actions compact-actions"><a class="button primary" href="california-pesticides.html">Open Pesticide Use Atlas</a><a class="button secondary" href="viz-gallery.html">View all dashboards</a></div><div class="tag-list"><span class="tag">Public data</span><span class="tag">California</span><span class="tag">Interactive maps</span><span class="tag">D3.js</span></div></div></div></section>
 
-        <div class="feature">
-          <div class="feature-copy is-featured">
-            <div class="feature-text">
-              <h3>USL Championship</h3>
-              <p>
-                Explore how clubs climb, fall, separate from the pack, and change position as
-                new match results are added to the standings history.
-              </p>
-              <p>
-                The full project page includes interactive controls for metric, conference, and x-axis,
-                with club crests used as visual endpoints for each trajectory.
-              </p>
-            </div>
-
-            <a class="feature-preview" href="usl-cup-tracker.html" aria-label="Open the USL Championship visualization">
-              <div class="mini-tracker" aria-hidden="true">
-                <svg viewBox="0 0 940 300" preserveAspectRatio="xMidYMid meet">
-                  <path class="mini-line" d="M51,266 C137,238 188,178 278,150 C387,116 434,86 567,58 C687,32 777,38 882,32" stroke="#4C8D2B" />
-                  <path class="mini-line" d="M51,268 C155,214 213,206 300,166 C405,116 510,118 622,88 C730,62 792,64 857,72" stroke="#FFCD00" />
-                  <path class="mini-line" d="M51,270 C159,220 228,198 325,168 C426,136 510,116 611,104 C727,88 792,96 853,92" stroke="#FF6720" />
-                  <path class="mini-line" d="M51,272 C163,216 239,230 329,176 C426,132 546,148 643,118 C730,96 795,108 871,110" stroke="#010101" />
-                  <path class="mini-line" d="M51,274 C152,244 239,210 322,208 C445,206 542,144 647,138 C737,132 781,132 821,126" stroke="#330072" />
-                  <path class="mini-line" d="M51,276 C159,252 231,236 325,206 C430,172 542,158 636,146 C719,138 763,146 810,144" stroke="#FCE300" />
-                  <path class="mini-line" d="M51,278 C148,260 228,248 322,222 C430,190 542,184 636,166 C719,154 763,162 813,160" stroke="#7C2629" />
-                  <path class="mini-line" d="M51,280 C163,266 249,252 336,236 C441,214 542,202 647,184 C741,170 792,176 882,174" stroke="#2CCCD3" />
-                  <path class="mini-line" d="M51,282 C155,270 235,266 325,246 C430,224 546,220 651,206 C741,196 788,198 835,198" stroke="#0C2340" />
-                  <path class="mini-line" d="M51,284 C152,272 235,274 333,252 C426,232 539,232 632,220 C727,208 777,214 824,214" stroke="#00E11E" />
-
-                  <image class="mini-crest leader" href="assets/usl/crests/tbr.png" x="852" y="8" width="50" height="50" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/chs.png" x="835" y="51" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/oc.png" x="829" y="72" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/oak.png" x="850" y="90" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/lou.png" x="799" y="106" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/nm.png" x="789" y="125" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/sac.png" x="792" y="142" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/mb.png" x="857" y="154" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/ri.png" x="814" y="179" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                  <image class="mini-crest" href="assets/usl/crests/lex.png" x="803" y="197" width="42" height="42" preserveAspectRatio="xMidYMid meet" />
-                </svg>
-
-                <span class="mini-axis-label">Points by matches played · Open full project →</span>
-              </div>
-            </a>
-
-            <div class="hero-actions compact-actions">
-              <a class="button primary" href="usl-cup-tracker.html">Open USL visualization</a>
-              <a class="button secondary" href="viz-gallery.html">View all projects</a>
-            </div>
-
-            <div class="tag-list">
-              <span class="tag">Sports analytics</span>
-              <span class="tag">Interactive chart</span>
-              <span class="tag">Club movement</span>
-              <span class="tag">D3.js</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="gallery">
-        <div class="section-heading">
-          <h2>Visualization gallery</h2>
-          <p>
-            A growing collection of chart experiments, public data stories,
-            sports analytics, and interactive maps.
-          </p>
-        </div>
-
-        <div class="gallery">
-          <a class="card" href="usl-cup-tracker.html">
-            <div class="card-icon">⚽</div>
-            <h3>USL Championship</h3>
-            <p>
-              A live interactive points-race visualization with club trajectories,
-              match-by-match movement, filters, and crest endpoints.
-            </p>
-          </a>
-
-          <a class="card" href="california-pesticides.html">
-            <div class="card-icon">🗺️</div>
-            <h3>California Pesticides</h3>
-            <p>
-              Explore reported pesticide use across all 58 California counties with
-              a bivariate map, rankings, and linked interactive charts.
-            </p>
-          </a>
-
-          <a class="card" href="california-pesticide-sales.html">
-            <div class="card-icon">📊</div>
-            <h3>California Pesticide Sales</h3>
-            <p>Explore public statewide MillPay pounds sold by year and active ingredient. Sales are distinct from reported pesticide use.</p>
-          </a>
-        </div>
-      </section>
+      <section id="gallery"><div class="section-heading"><h2>Visualization gallery</h2><p>Nine dashboards organized around reported use, sales, environmental monitoring, oversight and public health.</p></div><div class="gallery"><a class="card" href="california-pesticides.html"><div class="card-icon">🗺️</div><h3>California Pesticide Use Atlas</h3><p>Reported pesticide use and year-over-year change across California’s 58 counties, with the statewide annual trend.</p></a><a class="card" href="1-3-d-fumigation.html"><div class="card-icon">🌱</div><h3>1,3-D Use &amp; Fumigation Trends</h3><p>Explore publicly reported 1,3-D pounds, application methods, crops and regional trends.</p></a><a class="card" href="california-pesticide-sales.html"><div class="card-icon">📊</div><h3>California Pesticide Sales</h3><p>Explore reported statewide pounds of active ingredients sold by year and ingredient. Sales are not applied use.</p></a><a class="card" href="air-monitoring.html"><div class="card-icon">🌬️</div><h3>California Air Monitoring Network</h3><p>Explore site-level monitoring results, detection trends and the public network expansion framework.</p></a><a class="card" href="surface-water.html"><div class="card-icon">💧</div><h3>California Surface Water Pesticide Atlas</h3><p>Explore public water and sediment monitoring by place, chemical, year and season.</p></a><a class="card" href="groundwater.html"><div class="card-icon">🌊</div><h3>California Groundwater Monitoring Atlas</h3><p>Explore pesticide monitoring observations across counties and chemicals, mindful of sampling coverage.</p></a><a class="card" href="produce-residues.html"><div class="card-icon">🍎</div><h3>Fresh Produce Pesticide Residue Explorer</h3><p>Compare monitoring results by commodity, year and origin, with sampling and tolerance limitations.</p></a><a class="card" href="pesticide-enforcement.html"><div class="card-icon">📋</div><h3>Pesticide Enforcement &amp; Compliance</h3><p>Explore inspections, permits, investigations and reported enforcement activity by county and time.</p></a><a class="card" href="pesticide-illness.html"><div class="card-icon">📈</div><h3>Pesticide Illness Surveillance</h3><p>Explore aggregate reported pesticide illness cases and exposure settings over time.</p></a></div></section>
 
       <section id="about">
         <div class="section-heading">
@@ -662,9 +482,7 @@
           <div class="about-panel">
             <p>
               Nagle Analytics is a space for building polished visualizations with
-              a focus on movement, comparison, and storytelling. Projects may
-              include sports analytics, public data, environmental data, maps,
-              dashboards, and visual experiments.
+              a focus on movement, comparison, and storytelling. Projects focus on California pesticide use, sales, environmental monitoring, oversight and public health. All sources are public and interpretation is independent.
             </p>
             <p>
               The goal is to create work that is clean, useful, and engaging:
