@@ -1,0 +1,2030 @@
+{
+  "source_csv": "https://calpip.cdpr.ca.gov/content/well_inventory_database/20251201%20WIDB%20Update/WIDB_Statewide_197708_20241231_corrected20251201.csv",
+  "source_dictionary": "https://calpip.cdpr.ca.gov/content/well_inventory_database/01282025%20WIDB%20Update/Data%20Dictionary%20197708%20to%2020231231.xlsx",
+  "source_gwpa": "https://calpip.cdpr.ca.gov/content/groundwater/shapefiles/ca_statewide_gwpa.zip",
+  "source_csv_sha256": "961183a4ae7bd32f596a417aed65fbe41695812ec572cf594977e611659573e4",
+  "source_csv_bytes": 1437939415,
+  "source_gwpa_sha256": "710c97c7acd2daeb224a5a6e03d849b0021958aad3251d615227cd4ade285d1e",
+  "retrieved": "2026-12-24",
+  "coverage_end": "2024-12-31",
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "audit": {
+    "source_rows": 3649534,
+    "missing_or_unparseable_sample_year": 19634,
+    "window_rows": 1324232,
+    "not_detected": 1302234,
+    "detected": 21970,
+    "trace": 3520,
+    "preliminary": 12336,
+    "unavailable": 28
+  },
+  "statuses": {
+    "('E', 'TRUE')": 1541,
+    "('N', '')": 577110,
+    "('N', 'FALSE')": 712921,
+    "('N', 'TRUE')": 23,
+    "('P', 'FALSE')": 12465,
+    "('P', 'TRUE')": 2,
+    "('R', '')": 3190,
+    "('R', 'FALSE')": 31,
+    "('R', 'TRUE')": 3,
+    "('RE', 'TRUE')": 23,
+    "('RN', 'FALSE')": 9017,
+    "('RU', 'FALSE')": 72,
+    "('U', 'FALSE')": 1865,
+    "('U', 'TRUE')": 144,
+    "('V', '')": 1,
+    "('V', 'FALSE')": 4017,
+    "('V', 'TRUE')": 1,
+    "('VE', 'TRUE')": 1806
+  },
+  "conflicts": {
+    "non_detect_conflicts_with_value": 27,
+    "positive_status_zero_without_trace": 1
+  },
+  "all_source_year_counts": {
+    "1977": 6,
+    "1978": 35,
+    "1979": 347,
+    "1980": 302,
+    "1981": 210,
+    "1982": 218,
+    "1983": 428,
+    "1984": 17855,
+    "1985": 41049,
+    "1986": 35468,
+    "1987": 35991,
+    "1988": 12637,
+    "1989": 41884,
+    "1990": 30115,
+    "1991": 18534,
+    "1992": 52596,
+    "1993": 61456,
+    "1994": 105957,
+    "1995": 84932,
+    "1996": 40111,
+    "1997": 32551,
+    "1998": 50958,
+    "1999": 76084,
+    "2000": 73928,
+    "2001": 81566,
+    "2002": 139814,
+    "2003": 116911,
+    "2004": 111069,
+    "2005": 120468,
+    "2006": 122382,
+    "2007": 109943,
+    "2008": 118671,
+    "2009": 70723,
+    "2010": 76041,
+    "2011": 92815,
+    "2012": 88763,
+    "2013": 125269,
+    "2014": 117581,
+    "2015": 106990,
+    "2016": 106741,
+    "2017": 105531,
+    "2018": 101145,
+    "2019": 107506,
+    "2020": 63210,
+    "2021": 165027,
+    "2022": 176057,
+    "2023": 203266,
+    "2024": 188759
+  },
+  "well_keys_in_multiple_counties": 0,
+  "chemicals": [
+    {
+      "code": "6067",
+      "name": "(Z)-Azoxystrobin (isomer of azoxystrobin)"
+    },
+    {
+      "code": "3560",
+      "name": "1,2,4-Triazole"
+    },
+    {
+      "code": "2501",
+      "name": "1,2-Dichloropropane (1,2-D)"
+    },
+    {
+      "code": "573",
+      "name": "1,3-Dichloropropene (1,3-D; telone)"
+    },
+    {
+      "code": "455",
+      "name": "1,4-Dichlorobenzene (P-DCB)"
+    },
+    {
+      "code": "6481",
+      "name": "1-(3,4-dichlorophenyl)-3-methyl urea (DCPMU, diuron desmethyl, degradate of diuron)"
+    },
+    {
+      "code": "6374",
+      "name": "1-Naphthol (degradate of carbaryl and naphthalene)"
+    },
+    {
+      "code": "6488",
+      "name": "1H-1,2,4-Triazole (tautomer of 1,2,4-Triazole)"
+    },
+    {
+      "code": "777",
+      "name": "2,3,4,6-Tetrachlorophenol"
+    },
+    {
+      "code": "1382",
+      "name": "2,4,5-Trichlorophenol"
+    },
+    {
+      "code": "639",
+      "name": "2,4,5-Trichlorophenoxyacetic acid (2,4,5-T)"
+    },
+    {
+      "code": "640",
+      "name": "2,4,6-Trichlorophenol"
+    },
+    {
+      "code": "636",
+      "name": "2,4-D"
+    },
+    {
+      "code": "5020",
+      "name": "2,4-DB"
+    },
+    {
+      "code": "838",
+      "name": "2,4-DB, dimethylamine salt"
+    },
+    {
+      "code": "2499",
+      "name": "2,4-Dichlorophenol (degradate of 2,4-D)"
+    },
+    {
+      "code": "638",
+      "name": "2,4-Dimethylphenol"
+    },
+    {
+      "code": "5743",
+      "name": "2,6-Diethylaniline (degradate of alachlor)"
+    },
+    {
+      "code": "6375",
+      "name": "2-(1-Hydroxyethyl)-6-methylaniline (degradate of alachlor and acetachlor)"
+    },
+    {
+      "code": "6658",
+      "name": "2-Amino-n-isopropylbenzamide (AIBA, degradate of bentazon)"
+    },
+    {
+      "code": "6704",
+      "name": "2-Aminobenzimidazole (degradate of carbendazim)"
+    },
+    {
+      "code": "6050",
+      "name": "2-Ethyl-6-methylaniline (degradate of diuron and monuron)"
+    },
+    {
+      "code": "6377",
+      "name": "2-Isopropyl-6-methyl-4-pyrimidinol (degradate of diazinon)"
+    },
+    {
+      "code": "3138",
+      "name": "3,4-Dichloroaniline (isomer of the dichloroanilines; degradate of diuron, linuron, propanil and iprodione)"
+    },
+    {
+      "code": "6653",
+      "name": "3,4-Dichlorophenylurea (DCPU; degradate of diuron)"
+    },
+    {
+      "code": "3139",
+      "name": "3,5-Dichloroaniline (isomer of the dichloroanilines; degradate of dichloran, iprodione and other dicarboximide fungicides)"
+    },
+    {
+      "code": "4066",
+      "name": "3,5-Dichlorobenzoic acid"
+    },
+    {
+      "code": "4074",
+      "name": "3-Hydroxycarbofuran (degradate of carbofuran)"
+    },
+    {
+      "code": "2770",
+      "name": "3-PBA (degradate of pyrethroids)"
+    },
+    {
+      "code": "4061",
+      "name": "4-Chloro-ortho-cresol (degradate of MCPA and MCPB)"
+    },
+    {
+      "code": "6654",
+      "name": "4-Chlorobenzyl methyl sulfoxide (degradate of thiobencarb)"
+    },
+    {
+      "code": "6378",
+      "name": "4-Hydroxy chlorothalonil (degradate of chlorothalonil)"
+    },
+    {
+      "code": "6379",
+      "name": "4-Hydroxy molinate (degradate of molinate)"
+    },
+    {
+      "code": "5836",
+      "name": "4-Hydroxyhexazinone A (degradate of hexazinone)"
+    },
+    {
+      "code": "3300",
+      "name": "4-Nitrophenol (degradate of parathion insecticides)"
+    },
+    {
+      "code": "4096",
+      "name": "ACET (degradate of atrazine and simazine)"
+    },
+    {
+      "code": "2254",
+      "name": "Abamectin"
+    },
+    {
+      "code": "1685",
+      "name": "Acephate"
+    },
+    {
+      "code": "2349",
+      "name": "Acetochlor"
+    },
+    {
+      "code": "6381",
+      "name": "Acetochlor ESA (degradate of acetochlor)"
+    },
+    {
+      "code": "6382",
+      "name": "Acetochlor OA (degradate of acetochlor)"
+    },
+    {
+      "code": "6687",
+      "name": "Acetochlor sulfinylacetic acid (degradate of acetochlor)"
+    },
+    {
+      "code": "6672",
+      "name": "Acifluorfen"
+    },
+    {
+      "code": "2218",
+      "name": "Acifluorfen, sodium salt"
+    },
+    {
+      "code": "3",
+      "name": "Acrolein"
+    },
+    {
+      "code": "3019",
+      "name": "Acrylonitrile"
+    },
+    {
+      "code": "678",
+      "name": "Alachlor"
+    },
+    {
+      "code": "6042",
+      "name": "Alachlor 2nd Amide (degradate of alachlor)"
+    },
+    {
+      "code": "5805",
+      "name": "Alachlor OXA (degradate of alachlor)"
+    },
+    {
+      "code": "6383",
+      "name": "Alachlor sulfinylacetic acid (degradate of alachlor)"
+    },
+    {
+      "code": "575",
+      "name": "Aldicarb"
+    },
+    {
+      "code": "2265",
+      "name": "Aldicarb sulfone (degradate of aldicarb)"
+    },
+    {
+      "code": "2361",
+      "name": "Aldicarb sulfoxide (degradate of aldicarb)"
+    },
+    {
+      "code": "9",
+      "name": "Aldrin"
+    },
+    {
+      "code": "3023",
+      "name": "Allyl alcohol"
+    },
+    {
+      "code": "18",
+      "name": "Ametryn"
+    },
+    {
+      "code": "5927",
+      "name": "Aminopyralid"
+    },
+    {
+      "code": "5076",
+      "name": "Asulam"
+    },
+    {
+      "code": "4050",
+      "name": "Atraton"
+    },
+    {
+      "code": "45",
+      "name": "Atrazine"
+    },
+    {
+      "code": "314",
+      "name": "Azinphos-Methyl (guthion)"
+    },
+    {
+      "code": "4054",
+      "name": "Azinphos-Methyl oxygen analog (degradate of azinphos-methyl)"
+    },
+    {
+      "code": "4037",
+      "name": "Azoxystrobin"
+    },
+    {
+      "code": "6066",
+      "name": "Azoxystrobin acid (degradate of azoxystrobin)"
+    },
+    {
+      "code": "90359",
+      "name": "BHC (other than gamma isomer)"
+    },
+    {
+      "code": "55",
+      "name": "Barban"
+    },
+    {
+      "code": "53",
+      "name": "Benefin (benfluralin)"
+    },
+    {
+      "code": "2263",
+      "name": "Bensulfuron methyl"
+    },
+    {
+      "code": "70",
+      "name": "Bensulide (bentasan)"
+    },
+    {
+      "code": "2999",
+      "name": "Bentazon"
+    },
+    {
+      "code": "1329",
+      "name": "Benzoic acid"
+    },
+    {
+      "code": "2300",
+      "name": "Bifenthrin"
+    },
+    {
+      "code": "5749",
+      "name": "Bispyribac-Sodium"
+    },
+    {
+      "code": "83",
+      "name": "Bromacil"
+    },
+    {
+      "code": "2429",
+      "name": "Bromoxynil"
+    },
+    {
+      "code": "834",
+      "name": "Bromoxynil octanoate (ester of bromoxynil)"
+    },
+    {
+      "code": "4056",
+      "name": "Butachlor"
+    },
+    {
+      "code": "1756",
+      "name": "Butralin"
+    },
+    {
+      "code": "1482",
+      "name": "Butyl alcohol"
+    },
+    {
+      "code": "565",
+      "name": "Butylate"
+    },
+    {
+      "code": "102",
+      "name": "Camphor"
+    },
+    {
+      "code": "104",
+      "name": "Captan"
+    },
+    {
+      "code": "105",
+      "name": "Carbaryl"
+    },
+    {
+      "code": "2176",
+      "name": "Carbendazim"
+    },
+    {
+      "code": "106",
+      "name": "Carbofuran"
+    },
+    {
+      "code": "108",
+      "name": "Carbon disulfide"
+    },
+    {
+      "code": "109",
+      "name": "Carbon tetrachloride"
+    },
+    {
+      "code": "110",
+      "name": "Carbophenothion"
+    },
+    {
+      "code": "6385",
+      "name": "Carboxy molinate (degradate of molinate)"
+    },
+    {
+      "code": "5964",
+      "name": "Chlorantraniliprole"
+    },
+    {
+      "code": "130",
+      "name": "Chlordane"
+    },
+    {
+      "code": "6732",
+      "name": "Chlordane, technical"
+    },
+    {
+      "code": "2053",
+      "name": "Chlorine dioxide"
+    },
+    {
+      "code": "132",
+      "name": "Chlorobenzilate"
+    },
+    {
+      "code": "135",
+      "name": "Chloroneb"
+    },
+    {
+      "code": "136",
+      "name": "Chloropicrin"
+    },
+    {
+      "code": "6386",
+      "name": "Chlorosulfonamide acid (degradate of halosulfuron)"
+    },
+    {
+      "code": "677",
+      "name": "Chlorothalonil"
+    },
+    {
+      "code": "141",
+      "name": "Chlorpropham"
+    },
+    {
+      "code": "253",
+      "name": "Chlorpyrifos"
+    },
+    {
+      "code": "5034",
+      "name": "Chlorpyrifos oxon (degradate of chlorpyrifos)"
+    },
+    {
+      "code": "2143",
+      "name": "Chlorsulfuron"
+    },
+    {
+      "code": "179",
+      "name": "Chlorthal-Dimethyl (dacthal/DCPA)"
+    },
+    {
+      "code": "2458",
+      "name": "Chorimuron ethyl"
+    },
+    {
+      "code": "3537",
+      "name": "Clomazone"
+    },
+    {
+      "code": "5792",
+      "name": "Clothianidin"
+    },
+    {
+      "code": "1640",
+      "name": "Cyanazine"
+    },
+    {
+      "code": "2223",
+      "name": "Cyfluthrin"
+    },
+    {
+      "code": "4000",
+      "name": "Cyprodinil"
+    },
+    {
+      "code": "5028",
+      "name": "DACT (diaminochlorotriazine, degradate of atrazine and simazine)"
+    },
+    {
+      "code": "183",
+      "name": "DBCP"
+    },
+    {
+      "code": "4062",
+      "name": "DCPA mono/di-acid degradates (TPA, MTP)"
+    },
+    {
+      "code": "184",
+      "name": "DDD (degradate of DDT)"
+    },
+    {
+      "code": "2092",
+      "name": "DDE (degradate of DDT)"
+    },
+    {
+      "code": "186",
+      "name": "DDT"
+    },
+    {
+      "code": "187",
+      "name": "DDVP (dichlorvos)"
+    },
+    {
+      "code": "4051",
+      "name": "DEA (degradate of atrazine)"
+    },
+    {
+      "code": "189",
+      "name": "DEET"
+    },
+    {
+      "code": "632",
+      "name": "DMPA (Zytron)"
+    },
+    {
+      "code": "3170",
+      "name": "DNOC (4,6-dinitro-o-cresol)"
+    },
+    {
+      "code": "533",
+      "name": "DNOC, sodium salt"
+    },
+    {
+      "code": "5890",
+      "name": "DSMN (degradate of norflurazon)"
+    },
+    {
+      "code": "180",
+      "name": "Dalapon"
+    },
+    {
+      "code": "6389",
+      "name": "Dechlorofipronil (degradate of fipronil)"
+    },
+    {
+      "code": "6390",
+      "name": "Dechlorometolachlor (degradate of metolachlor)"
+    },
+    {
+      "code": "6644",
+      "name": "Deethylhydroxyatrazine (OIAT; degradate of atrazine)"
+    },
+    {
+      "code": "6391",
+      "name": "Deiodo flubendiamide (degradate of flubendiamide)"
+    },
+    {
+      "code": "6392",
+      "name": "Deisopropyl prometryn (degradate of prometryn)"
+    },
+    {
+      "code": "6485",
+      "name": "Deisopropylhydroxyatrazine (degradate of atrazine)"
+    },
+    {
+      "code": "6393",
+      "name": "Demethylfluometuron (degradate of fluometuron)"
+    },
+    {
+      "code": "566",
+      "name": "Demeton"
+    },
+    {
+      "code": "6663",
+      "name": "Desisopropyl desethyl atrazine (degradate of atrazine)"
+    },
+    {
+      "code": "6373",
+      "name": "Desulfinyl fipronil (degradate of fipronil)"
+    },
+    {
+      "code": "6070",
+      "name": "Desulfinyl fipronil amide (degradate of fipronil)"
+    },
+    {
+      "code": "198",
+      "name": "Diazinon"
+    },
+    {
+      "code": "4064",
+      "name": "Diazoxon (degradate of diazinon)"
+    },
+    {
+      "code": "200",
+      "name": "Dicamba"
+    },
+    {
+      "code": "112",
+      "name": "Dichlobenil"
+    },
+    {
+      "code": "81",
+      "name": "Dichloran"
+    },
+    {
+      "code": "185",
+      "name": "Dichloropropane-dichloropropene mixture (1,2-D + 1,3-D + C-3 compounds)"
+    },
+    {
+      "code": "2503",
+      "name": "Dichlorprop (isomer of dichlorprop-P)"
+    },
+    {
+      "code": "923",
+      "name": "Dichlorprop, butoxyethanol ester"
+    },
+    {
+      "code": "72",
+      "name": "Dicrotophos"
+    },
+    {
+      "code": "6394",
+      "name": "Didemethyl tebuthiuron (degradate of tebuthiuron)"
+    },
+    {
+      "code": "210",
+      "name": "Dieldrin"
+    },
+    {
+      "code": "1992",
+      "name": "Diflubenzuron"
+    },
+    {
+      "code": "5750",
+      "name": "Diflufenzopyr"
+    },
+    {
+      "code": "5112",
+      "name": "Dimethenamid"
+    },
+    {
+      "code": "6395",
+      "name": "Dimethenamid OA (degradate of dimethanamid)"
+    },
+    {
+      "code": "6396",
+      "name": "Dimethenamid sulfinylacetic acid (dimethenamid SAA, degradate of dimethenamid)"
+    },
+    {
+      "code": "216",
+      "name": "Dimethoate"
+    },
+    {
+      "code": "238",
+      "name": "Dinoseb"
+    },
+    {
+      "code": "226",
+      "name": "Diphenamid"
+    },
+    {
+      "code": "6730",
+      "name": "Diquat"
+    },
+    {
+      "code": "229",
+      "name": "Diquat dibromide (salt of diquat)"
+    },
+    {
+      "code": "230",
+      "name": "Disulfoton"
+    },
+    {
+      "code": "6397",
+      "name": "Disulfoton oxon sulfone (degradate of disulfoton)"
+    },
+    {
+      "code": "6398",
+      "name": "Disulfoton oxon sulfoxide (degradate of disulfoton)"
+    },
+    {
+      "code": "6043",
+      "name": "Disulfoton sulfone (degradate of disulfoton)"
+    },
+    {
+      "code": "231",
+      "name": "Diuron"
+    },
+    {
+      "code": "263",
+      "name": "EPN"
+    },
+    {
+      "code": "264",
+      "name": "EPTC"
+    },
+    {
+      "code": "6480",
+      "name": "EPTC degradate R248722 (degradate of EPTC)"
+    },
+    {
+      "code": "259",
+      "name": "Endosulfan"
+    },
+    {
+      "code": "4046",
+      "name": "Endosulfan II (isomer of endosulfan)"
+    },
+    {
+      "code": "4047",
+      "name": "Endosulfan sulfate (degradate of endosulfan)"
+    },
+    {
+      "code": "5813",
+      "name": "Endothall"
+    },
+    {
+      "code": "262",
+      "name": "Endrin"
+    },
+    {
+      "code": "4069",
+      "name": "Endrin aldehyde (degradate of endrin)"
+    },
+    {
+      "code": "268",
+      "name": "Ethion"
+    },
+    {
+      "code": "6044",
+      "name": "Ethion monooxon (degradate of ethion)"
+    },
+    {
+      "code": "1900",
+      "name": "Ethofumesate"
+    },
+    {
+      "code": "404",
+      "name": "Ethoprop (prophos)"
+    },
+    {
+      "code": "8",
+      "name": "Ethyl Alcohol"
+    },
+    {
+      "code": "6715",
+      "name": "Ethyl-methylphenyl-aminopropanol (degradate of metolachlor)"
+    },
+    {
+      "code": "271",
+      "name": "Ethylene dibromide (Dibromoethane)"
+    },
+    {
+      "code": "274",
+      "name": "Ethylene dichloride (1,2-Dichloroethane)"
+    },
+    {
+      "code": "2292",
+      "name": "Etofenprox"
+    },
+    {
+      "code": "5849",
+      "name": "Etoxazole"
+    },
+    {
+      "code": "5878",
+      "name": "Famoxadone"
+    },
+    {
+      "code": "1857",
+      "name": "Fenamiphos"
+    },
+    {
+      "code": "4070",
+      "name": "Fenamiphos sulfone (degradate of fenamiphos)"
+    },
+    {
+      "code": "4071",
+      "name": "Fenamiphos sulfoxide (degradate of fenamiphos)"
+    },
+    {
+      "code": "1876",
+      "name": "Fenbutatin-oxide"
+    },
+    {
+      "code": "599",
+      "name": "Fentin"
+    },
+    {
+      "code": "4072",
+      "name": "Fenuron"
+    },
+    {
+      "code": "3995",
+      "name": "Fipronil"
+    },
+    {
+      "code": "6037",
+      "name": "Fipronil sulfide (degradate of fipronil)"
+    },
+    {
+      "code": "6399",
+      "name": "Fipronil sulfonate (degradate of fipronil)"
+    },
+    {
+      "code": "6038",
+      "name": "Fipronil sulfone (degradate of fipronil)"
+    },
+    {
+      "code": "6040",
+      "name": "Fipronil-Carboxamide (degradate of fipronil)"
+    },
+    {
+      "code": "5948",
+      "name": "Flubendiamide"
+    },
+    {
+      "code": "5027",
+      "name": "Fludioxonil"
+    },
+    {
+      "code": "3927",
+      "name": "Flumetsulam"
+    },
+    {
+      "code": "166",
+      "name": "Fluometuron"
+    },
+    {
+      "code": "6098",
+      "name": "Flupyradifurone"
+    },
+    {
+      "code": "5971",
+      "name": "Flutriafol"
+    },
+    {
+      "code": "254",
+      "name": "Fonofos (dyfonate)"
+    },
+    {
+      "code": "295",
+      "name": "Formaldehyde"
+    },
+    {
+      "code": "2997",
+      "name": "Glyphosate"
+    },
+    {
+      "code": "3919",
+      "name": "Halosulfuron-Methyl"
+    },
+    {
+      "code": "317",
+      "name": "Heptachlor"
+    },
+    {
+      "code": "4073",
+      "name": "Heptachlor epoxide (degradate of heptachlor)"
+    },
+    {
+      "code": "321",
+      "name": "Hexachlorobenzene"
+    },
+    {
+      "code": "1871",
+      "name": "Hexazinone"
+    },
+    {
+      "code": "6400",
+      "name": "Hydroxy didemethyl fluometuron (degradate of fluometuron)"
+    },
+    {
+      "code": "6401",
+      "name": "Hydroxy monodemethyl fluometuron (degradate of fluometuron)"
+    },
+    {
+      "code": "6402",
+      "name": "Hydroxyacetochlor (degradate of acetochlor)"
+    },
+    {
+      "code": "2602",
+      "name": "Hydroxyalachlor (degradate of alachlor)"
+    },
+    {
+      "code": "6403",
+      "name": "Hydroxydiazinon (degradate of diazinon)"
+    },
+    {
+      "code": "6404",
+      "name": "Hydroxyfluometuron (degradate of fluometuron)"
+    },
+    {
+      "code": "6405",
+      "name": "Hydroxymetolachlor (degradate of metolachor)"
+    },
+    {
+      "code": "5030",
+      "name": "Hydroxysimazine (degradate of simazine)"
+    },
+    {
+      "code": "6406",
+      "name": "Hydroxytebuthiuron (degradate of tebuthiuron)"
+    },
+    {
+      "code": "5756",
+      "name": "Imazamox"
+    },
+    {
+      "code": "2613",
+      "name": "Imazaquin"
+    },
+    {
+      "code": "2340",
+      "name": "Imazethapyr"
+    },
+    {
+      "code": "3849",
+      "name": "Imidacloprid"
+    },
+    {
+      "code": "5900",
+      "name": "Imidacloprid guanidine (degradate of imidacloprid)"
+    },
+    {
+      "code": "5901",
+      "name": "Imidacloprid olefin (degradate of imidacloprid)"
+    },
+    {
+      "code": "5902",
+      "name": "Imidacloprid olfenic-guanidine (degradate of imidacloprid)"
+    },
+    {
+      "code": "5903",
+      "name": "Imidacloprid urea (degradate of imidacloprid)"
+    },
+    {
+      "code": "2614",
+      "name": "Indole"
+    },
+    {
+      "code": "5331",
+      "name": "Indoxacarb"
+    },
+    {
+      "code": "2081",
+      "name": "Iprodione"
+    },
+    {
+      "code": "2194",
+      "name": "Isofenphos"
+    },
+    {
+      "code": "342",
+      "name": "Isopropyl alcohol"
+    },
+    {
+      "code": "2289",
+      "name": "Isoxaben"
+    },
+    {
+      "code": "6209",
+      "name": "Isoxaflutole"
+    },
+    {
+      "code": "6639",
+      "name": "Isoxaflutole diketonitrile (degradate of isoxaflutole)"
+    },
+    {
+      "code": "5451",
+      "name": "Kresoxim-Methyl"
+    },
+    {
+      "code": "3538",
+      "name": "Lactofen"
+    },
+    {
+      "code": "979",
+      "name": "Limonene"
+    },
+    {
+      "code": "359",
+      "name": "Lindane (gamma-BHC) (isomer of BHC)"
+    },
+    {
+      "code": "361",
+      "name": "Linuron"
+    },
+    {
+      "code": "2326",
+      "name": "MCPA"
+    },
+    {
+      "code": "786",
+      "name": "MCPA, dimethylamine salt"
+    },
+    {
+      "code": "4081",
+      "name": "MTP (degradate of DCPA)"
+    },
+    {
+      "code": "4076",
+      "name": "Malaoxon (degradate of malathion)"
+    },
+    {
+      "code": "367",
+      "name": "Malathion"
+    },
+    {
+      "code": "374",
+      "name": "Mecoprop (MCPP)"
+    },
+    {
+      "code": "4011",
+      "name": "Mefenoxam (metalaxyl-m; isomer of metalaxyl)"
+    },
+    {
+      "code": "293",
+      "name": "Merphos"
+    },
+    {
+      "code": "2132",
+      "name": "Metalaxyl (isomer of mefenoxam/metalaxyl-m)"
+    },
+    {
+      "code": "5983",
+      "name": "Metconazole"
+    },
+    {
+      "code": "1697",
+      "name": "Methamidophos"
+    },
+    {
+      "code": "1689",
+      "name": "Methidathion"
+    },
+    {
+      "code": "375",
+      "name": "Methiocarb"
+    },
+    {
+      "code": "383",
+      "name": "Methomyl"
+    },
+    {
+      "code": "6407",
+      "name": "Methomyl Oxime (degradate of methomyl)"
+    },
+    {
+      "code": "384",
+      "name": "Methoxychlor"
+    },
+    {
+      "code": "5698",
+      "name": "Methoxyfenozide"
+    },
+    {
+      "code": "385",
+      "name": "Methyl bromide"
+    },
+    {
+      "code": "5783",
+      "name": "Methyl iodide"
+    },
+    {
+      "code": "4083",
+      "name": "Methyl paraoxon (degradate of methyl parathion)"
+    },
+    {
+      "code": "394",
+      "name": "Methyl parathion"
+    },
+    {
+      "code": "746",
+      "name": "Methyl salicylate"
+    },
+    {
+      "code": "1996",
+      "name": "Metolachlor"
+    },
+    {
+      "code": "5806",
+      "name": "Metolachlor ESA (degradate of metolachlor)"
+    },
+    {
+      "code": "5807",
+      "name": "Metolachlor OXA (degradate of metolachlor)"
+    },
+    {
+      "code": "6686",
+      "name": "Metolachlor hydroxy morpholinone (degradate of metolachlor)"
+    },
+    {
+      "code": "1692",
+      "name": "Metribuzin"
+    },
+    {
+      "code": "4079",
+      "name": "Metribuzin DA (degradate of metribuzin)"
+    },
+    {
+      "code": "6408",
+      "name": "Metribuzin DK (degradate of metribuzin)"
+    },
+    {
+      "code": "402",
+      "name": "Mirex"
+    },
+    {
+      "code": "449",
+      "name": "Molinate"
+    },
+    {
+      "code": "5834",
+      "name": "Monomethyl hexazinone (degradate of hexazinone)"
+    },
+    {
+      "code": "408",
+      "name": "Monuron"
+    },
+    {
+      "code": "2245",
+      "name": "Myclobutanil"
+    },
+    {
+      "code": "418",
+      "name": "Naled"
+    },
+    {
+      "code": "421",
+      "name": "Naphthalene"
+    },
+    {
+      "code": "1728",
+      "name": "Napropamide"
+    },
+    {
+      "code": "424",
+      "name": "Neburon"
+    },
+    {
+      "code": "3829",
+      "name": "Nicosulfuron"
+    },
+    {
+      "code": "2019",
+      "name": "Norflurazon"
+    },
+    {
+      "code": "5754",
+      "name": "Novaluron"
+    },
+    {
+      "code": "6409",
+      "name": "O-Ethyl O-methyl S-propyl phosphorothioate (degradate of profenofos)"
+    },
+    {
+      "code": "6410",
+      "name": "O-Ethyl S-methyl S-propyl phosphorodithioate (degradate of profenofos)"
+    },
+    {
+      "code": "6411",
+      "name": "O-Ethyl S-propyl phosphorothioate (degradate of profenofos)"
+    },
+    {
+      "code": "6087",
+      "name": "OIET (2-Hydroxyatrazine; degradate of atrazine)"
+    },
+    {
+      "code": "5920",
+      "name": "Octanol"
+    },
+    {
+      "code": "2285",
+      "name": "Omethoate (degradate of dimethoate)"
+    },
+    {
+      "code": "578",
+      "name": "Ortho-dichlorobenzene (1,2-Dichlorobenzene)"
+    },
+    {
+      "code": "5904",
+      "name": "Orthosulfamuron"
+    },
+    {
+      "code": "1868",
+      "name": "Oryzalin"
+    },
+    {
+      "code": "2017",
+      "name": "Oxadiazon"
+    },
+    {
+      "code": "1910",
+      "name": "Oxamyl"
+    },
+    {
+      "code": "6412",
+      "name": "Oxamyl oxime (degradate of oxamyl)"
+    },
+    {
+      "code": "6413",
+      "name": "Oxydisulfoton (degradate of disulfoton)"
+    },
+    {
+      "code": "1973",
+      "name": "Oxyfluorfen"
+    },
+    {
+      "code": "464",
+      "name": "PCNB"
+    },
+    {
+      "code": "4082",
+      "name": "Paraoxon (degradate of parathion)"
+    },
+    {
+      "code": "6729",
+      "name": "Paraquat"
+    },
+    {
+      "code": "1601",
+      "name": "Paraquat dichloride (salt of paraquat)"
+    },
+    {
+      "code": "459",
+      "name": "Parathion or ethyl parathion"
+    },
+    {
+      "code": "1929",
+      "name": "Pendimethalin"
+    },
+    {
+      "code": "6718",
+      "name": "Pendimethalin metabolite (degradate of pendimethalin)"
+    },
+    {
+      "code": "5889",
+      "name": "Penoxsulam"
+    },
+    {
+      "code": "465",
+      "name": "Pentachlorophenol (PCP)"
+    },
+    {
+      "code": "2008",
+      "name": "Permethrin"
+    },
+    {
+      "code": "92008",
+      "name": "Permethrin, other related compounds"
+    },
+    {
+      "code": "107",
+      "name": "Phenol"
+    },
+    {
+      "code": "478",
+      "name": "Phorate"
+    },
+    {
+      "code": "4088",
+      "name": "Phorate oxon sulfoxide (degradate of phorate)"
+    },
+    {
+      "code": "4087",
+      "name": "Phorate oxygen analog sulfone (degradate of phorate)"
+    },
+    {
+      "code": "4084",
+      "name": "Phorate sulfone (degradate of phorate)"
+    },
+    {
+      "code": "4085",
+      "name": "Phorate sulfoxide (degradate of phorate)"
+    },
+    {
+      "code": "4086",
+      "name": "Phoratoxon (degradate of phorate)"
+    },
+    {
+      "code": "480",
+      "name": "Phosdrin"
+    },
+    {
+      "code": "335",
+      "name": "Phosmet (imidan)"
+    },
+    {
+      "code": "4089",
+      "name": "Phosmetoxon (degradate of phosmet)"
+    },
+    {
+      "code": "5122",
+      "name": "Phostebupirim"
+    },
+    {
+      "code": "593",
+      "name": "Picloram"
+    },
+    {
+      "code": "486",
+      "name": "Piperonyl butoxide"
+    },
+    {
+      "code": "2042",
+      "name": "Profenofos"
+    },
+    {
+      "code": "499",
+      "name": "Prometon"
+    },
+    {
+      "code": "502",
+      "name": "Prometryn"
+    },
+    {
+      "code": "511",
+      "name": "Propachlor"
+    },
+    {
+      "code": "503",
+      "name": "Propanil"
+    },
+    {
+      "code": "445",
+      "name": "Propargite"
+    },
+    {
+      "code": "504",
+      "name": "Propazine"
+    },
+    {
+      "code": "339",
+      "name": "Propham"
+    },
+    {
+      "code": "2276",
+      "name": "Propiconazole"
+    },
+    {
+      "code": "505",
+      "name": "Propionic acid"
+    },
+    {
+      "code": "62",
+      "name": "Propoxur"
+    },
+    {
+      "code": "694",
+      "name": "Propyzamide"
+    },
+    {
+      "code": "5115",
+      "name": "Prosulfuron"
+    },
+    {
+      "code": "5232",
+      "name": "Pymetrozine"
+    },
+    {
+      "code": "5759",
+      "name": "Pyraclostrobin"
+    },
+    {
+      "code": "3959",
+      "name": "Pyridaben"
+    },
+    {
+      "code": "4019",
+      "name": "Pyriproxyfen"
+    },
+    {
+      "code": "5787",
+      "name": "Quinoxyfen"
+    },
+    {
+      "code": "2849",
+      "name": "Secbumeton"
+    },
+    {
+      "code": "603",
+      "name": "Siduron"
+    },
+    {
+      "code": "530",
+      "name": "Silvex"
+    },
+    {
+      "code": "531",
+      "name": "Simazine"
+    },
+    {
+      "code": "5923",
+      "name": "Sulfentrazone"
+    },
+    {
+      "code": "2149",
+      "name": "Sulfometuron-methyl"
+    },
+    {
+      "code": "5136",
+      "name": "Sulfosulfuron"
+    },
+    {
+      "code": "6418",
+      "name": "Sulfosulfuron ethyl sulfone (degradate of sulfosulfuron)"
+    },
+    {
+      "code": "6690",
+      "name": "TCPSA, sodium salt (degradate of triallate)"
+    },
+    {
+      "code": "4099",
+      "name": "TPA (degradate of DCPA)"
+    },
+    {
+      "code": "3850",
+      "name": "Tebuconazole"
+    },
+    {
+      "code": "3957",
+      "name": "Tebufenozide"
+    },
+    {
+      "code": "6620",
+      "name": "Tebupirimphos oxon (degradate of tebupirimphos/phostebupirim)"
+    },
+    {
+      "code": "1810",
+      "name": "Tebuthiuron"
+    },
+    {
+      "code": "5996",
+      "name": "Tebuthiuron TP 108 (degradate of tebuthiuron)"
+    },
+    {
+      "code": "6419",
+      "name": "Tebuthiuron TP 109 (OH) (degradate of tebuthiuron)"
+    },
+    {
+      "code": "5993",
+      "name": "Tebuthiuron degradate 104"
+    },
+    {
+      "code": "3839",
+      "name": "Tefluthrin"
+    },
+    {
+      "code": "532",
+      "name": "Terbacil"
+    },
+    {
+      "code": "2925",
+      "name": "Terbufos"
+    },
+    {
+      "code": "6681",
+      "name": "Terbufos oxon (degradate of terbufos)"
+    },
+    {
+      "code": "6045",
+      "name": "Terbufos oxon sulfone (degradate of terbufos)"
+    },
+    {
+      "code": "6421",
+      "name": "Terbufos oxon sulfoxide (degradate of terbufos)"
+    },
+    {
+      "code": "6728",
+      "name": "Terbufos sulfone (degradate of terbufos)"
+    },
+    {
+      "code": "6420",
+      "name": "Terbufos sulfoxide (degradate of terbufos)"
+    },
+    {
+      "code": "3004",
+      "name": "Terbuthylazine"
+    },
+    {
+      "code": "1691",
+      "name": "Terbutryn"
+    },
+    {
+      "code": "3559",
+      "name": "Tetrachloroethane"
+    },
+    {
+      "code": "5939",
+      "name": "Tetraconazole"
+    },
+    {
+      "code": "587",
+      "name": "Thiabendazole"
+    },
+    {
+      "code": "5598",
+      "name": "Thiamethoxam"
+    },
+    {
+      "code": "1933",
+      "name": "Thiobencarb"
+    },
+    {
+      "code": "594",
+      "name": "Toxaphene"
+    },
+    {
+      "code": "6688",
+      "name": "Trans-Permethrin (isomer of permethrin)"
+    },
+    {
+      "code": "49",
+      "name": "Triallate"
+    },
+    {
+      "code": "190",
+      "name": "Tribufos"
+    },
+    {
+      "code": "6615",
+      "name": "Triclopyr"
+    },
+    {
+      "code": "2131",
+      "name": "Triclopyr, triethylamine salt"
+    },
+    {
+      "code": "1371",
+      "name": "Triclosan"
+    },
+    {
+      "code": "5321",
+      "name": "Trifloxystrobin"
+    },
+    {
+      "code": "597",
+      "name": "Trifluralin"
+    },
+    {
+      "code": "2312",
+      "name": "Uniconazole"
+    },
+    {
+      "code": "1987",
+      "name": "Vernolate"
+    },
+    {
+      "code": "621",
+      "name": "Warfarin"
+    },
+    {
+      "code": "622",
+      "name": "Xylene"
+    },
+    {
+      "code": "6726",
+      "name": "Xylene, m- and p- (isomers of o-xylene)"
+    },
+    {
+      "code": "6659",
+      "name": "alpha-BHC (isomer of BHC)"
+    },
+    {
+      "code": "6673",
+      "name": "alpha-Chlordane (isomer of chlordane)"
+    },
+    {
+      "code": "6380",
+      "name": "alpha-Endosulfan (isomer of endosulfan)"
+    },
+    {
+      "code": "3467",
+      "name": "alpha-Terpineol (isomer of beta-, gamma-, and 4-terpineol)"
+    },
+    {
+      "code": "6660",
+      "name": "beta-BHC (isomer of BHC)"
+    },
+    {
+      "code": "2171",
+      "name": "beta-Cypermethrin (isomer of cypermethrin)"
+    },
+    {
+      "code": "6617",
+      "name": "cis-1,3-Dichloropropene (isomer of 1,3-Dichloropropene)"
+    },
+    {
+      "code": "6388",
+      "name": "cis-Cyhalothric acid (degradate of bifenthrin, cyhalothrin, tefluthrin)"
+    },
+    {
+      "code": "6678",
+      "name": "cis-Permethrin (isomer of permethrin)"
+    },
+    {
+      "code": "6710",
+      "name": "cis-Propiconazole (isomer of propiconazole)"
+    },
+    {
+      "code": "6661",
+      "name": "delta-BHC (isomer of BHC)"
+    },
+    {
+      "code": "6675",
+      "name": "gamma-Chlordane (isomer of chlordane)"
+    },
+    {
+      "code": "2297",
+      "name": "lambda-Cyhalothrin"
+    },
+    {
+      "code": "6641",
+      "name": "m-Cresol compound with p-cresol (2:1) (isomeric mixture)"
+    },
+    {
+      "code": "6624",
+      "name": "m-Xylene (isomer of p- and o-xylene)"
+    },
+    {
+      "code": "3113",
+      "name": "o-Cresol (isomer of p- and m-cresol)"
+    },
+    {
+      "code": "6705",
+      "name": "o-Xylene (isomer of m- and p-xylene)"
+    },
+    {
+      "code": "1813",
+      "name": "p-Chlorocresol (p-Chloro-m-cresol)"
+    },
+    {
+      "code": "3114",
+      "name": "p-Cresol (isomer of o- and m-cresol)"
+    },
+    {
+      "code": "6618",
+      "name": "trans-1,3-Dichloropropene (isomer of 1,3-Dichloropropene)"
+    },
+    {
+      "code": "6669",
+      "name": "trans-Nonachlor (component of chlordane, isomer of nonachlor and cis-nonachlor)"
+    },
+    {
+      "code": "6725",
+      "name": "trans-Propiconazole (isomer of propiconazole)"
+    }
+  ],
+  "gwpa": [
+    {
+      "county": "Butte",
+      "type": "Runoff",
+      "sections": 5
+    },
+    {
+      "county": "Colusa",
+      "type": "Runoff",
+      "sections": 4
+    },
+    {
+      "county": "Contra Costa",
+      "type": "Runoff",
+      "sections": 4
+    },
+    {
+      "county": "Fresno",
+      "type": "Leach/Runoff",
+      "sections": 9
+    },
+    {
+      "county": "Fresno",
+      "type": "Leaching",
+      "sections": 370
+    },
+    {
+      "county": "Fresno",
+      "type": "Runoff",
+      "sections": 210
+    },
+    {
+      "county": "Glenn",
+      "type": "Leach/Runoff",
+      "sections": 1
+    },
+    {
+      "county": "Glenn",
+      "type": "Leaching",
+      "sections": 3
+    },
+    {
+      "county": "Glenn",
+      "type": "Runoff",
+      "sections": 35
+    },
+    {
+      "county": "Kern",
+      "type": "Leaching",
+      "sections": 8
+    },
+    {
+      "county": "Kern",
+      "type": "Runoff",
+      "sections": 15
+    },
+    {
+      "county": "Kings",
+      "type": "Leaching",
+      "sections": 1
+    },
+    {
+      "county": "Kings",
+      "type": "Runoff",
+      "sections": 18
+    },
+    {
+      "county": "Los Angeles",
+      "type": "Leaching",
+      "sections": 34
+    },
+    {
+      "county": "Los Angeles",
+      "type": "Runoff",
+      "sections": 63
+    },
+    {
+      "county": "Madera",
+      "type": "Leach/Runoff",
+      "sections": 1
+    },
+    {
+      "county": "Madera",
+      "type": "Leaching",
+      "sections": 76
+    },
+    {
+      "county": "Madera",
+      "type": "Runoff",
+      "sections": 132
+    },
+    {
+      "county": "Mendocino",
+      "type": "Leaching",
+      "sections": 1
+    },
+    {
+      "county": "Merced",
+      "type": "Leach/Runoff",
+      "sections": 4
+    },
+    {
+      "county": "Merced",
+      "type": "Leaching",
+      "sections": 221
+    },
+    {
+      "county": "Merced",
+      "type": "Runoff",
+      "sections": 129
+    },
+    {
+      "county": "Modoc",
+      "type": "Runoff",
+      "sections": 27
+    },
+    {
+      "county": "Monterey",
+      "type": "Leaching",
+      "sections": 56
+    },
+    {
+      "county": "Monterey",
+      "type": "Runoff",
+      "sections": 6
+    },
+    {
+      "county": "Orange",
+      "type": "Leaching",
+      "sections": 48
+    },
+    {
+      "county": "Placer",
+      "type": "Leaching",
+      "sections": 4
+    },
+    {
+      "county": "Placer",
+      "type": "Runoff",
+      "sections": 50
+    },
+    {
+      "county": "Riverside",
+      "type": "Leach/Runoff",
+      "sections": 2
+    },
+    {
+      "county": "Riverside",
+      "type": "Leaching",
+      "sections": 55
+    },
+    {
+      "county": "Riverside",
+      "type": "Runoff",
+      "sections": 157
+    },
+    {
+      "county": "Sacramento",
+      "type": "Leaching",
+      "sections": 1
+    },
+    {
+      "county": "Sacramento",
+      "type": "Runoff",
+      "sections": 151
+    },
+    {
+      "county": "San Bernardino",
+      "type": "Leach/Runoff",
+      "sections": 2
+    },
+    {
+      "county": "San Bernardino",
+      "type": "Leaching",
+      "sections": 1
+    },
+    {
+      "county": "San Joaquin",
+      "type": "Leach/Runoff",
+      "sections": 24
+    },
+    {
+      "county": "San Joaquin",
+      "type": "Leaching",
+      "sections": 194
+    },
+    {
+      "county": "San Joaquin",
+      "type": "Runoff",
+      "sections": 53
+    },
+    {
+      "county": "San Luis Obispo",
+      "type": "Leaching",
+      "sections": 44
+    },
+    {
+      "county": "Shasta",
+      "type": "Leaching",
+      "sections": 16
+    },
+    {
+      "county": "Shasta",
+      "type": "Runoff",
+      "sections": 72
+    },
+    {
+      "county": "Siskiyou",
+      "type": "Leaching",
+      "sections": 5
+    },
+    {
+      "county": "Siskiyou",
+      "type": "Runoff",
+      "sections": 93
+    },
+    {
+      "county": "Solano",
+      "type": "Leaching",
+      "sections": 16
+    },
+    {
+      "county": "Solano",
+      "type": "Runoff",
+      "sections": 23
+    },
+    {
+      "county": "Sonoma",
+      "type": "Leaching",
+      "sections": 2
+    },
+    {
+      "county": "Sonoma",
+      "type": "Runoff",
+      "sections": 12
+    },
+    {
+      "county": "Stanislaus",
+      "type": "Leaching",
+      "sections": 250
+    },
+    {
+      "county": "Stanislaus",
+      "type": "Runoff",
+      "sections": 26
+    },
+    {
+      "county": "Sutter",
+      "type": "Leaching",
+      "sections": 35
+    },
+    {
+      "county": "Sutter",
+      "type": "Runoff",
+      "sections": 51
+    },
+    {
+      "county": "Tehama",
+      "type": "Leaching",
+      "sections": 32
+    },
+    {
+      "county": "Tehama",
+      "type": "Runoff",
+      "sections": 46
+    },
+    {
+      "county": "Tulare",
+      "type": "Leach/Runoff",
+      "sections": 11
+    },
+    {
+      "county": "Tulare",
+      "type": "Leaching",
+      "sections": 72
+    },
+    {
+      "county": "Tulare",
+      "type": "Runoff",
+      "sections": 557
+    },
+    {
+      "county": "Ventura",
+      "type": "Leaching",
+      "sections": 75
+    },
+    {
+      "county": "Yolo",
+      "type": "Leaching",
+      "sections": 25
+    },
+    {
+      "county": "Yolo",
+      "type": "Runoff",
+      "sections": 5
+    },
+    {
+      "county": "Yuba",
+      "type": "Leaching",
+      "sections": 52
+    },
+    {
+      "county": "Yuba",
+      "type": "Runoff",
+      "sections": 145
+    }
+  ],
+  "gwpa_feature_records": 3865,
+  "aggregate_sha256": "8cfed887cb2da4907c59cc12976657cf971459fabb426aefad355cd6ebc0fcd2",
+  "year_file_sha256": {
+    "county-year-2015.csv": "66349494c5bea3f74396cd9df9ead1bcf04b1e6708bc18e5c7d289f4ebe9c0a4",
+    "county-year-2016.csv": "94682336340ae68dac9d418f82eaae481555fa9742c0fc45db12f69b5031a968",
+    "county-year-2017.csv": "d70e39fe751b99524313161d44ecf7238d2a4e87533a58ee8e2d7e3ce7d178f1",
+    "county-year-2018.csv": "f82e1835b06dad7169dc3ac1372c7bb76b5b135d583f8822f38e06dec62d4439",
+    "county-year-2019.csv": "ecae5780fede13e23136650e55de9ec1c7ec8ec4f4e1d52fe9d42f7719b09412",
+    "county-year-2020.csv": "25b23c18b61aae9ef42c0d631fe19f096342f6e05cbaf9f6be2cd0b0e2b01179",
+    "county-year-2021.csv": "2bb6690658e5cf3a3a6096be0dd40c52bf0a1d25d1052c373ca98cdad9eb29f1",
+    "county-year-2022.csv": "873ef39838421e7211aa16379c32e163b795ae68c4d6331957f371bc19301801",
+    "county-year-2023.csv": "a626cb6946ddfeb5b3e383d8767cbf47a1d5c76570a9a22f948f33d35b8a8e68",
+    "county-year-2024.csv": "1d066e2330b3467646bb896c65fe7b6ce7267e2801c72703f35f72911f465a81"
+  }
+}
