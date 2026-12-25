@@ -1,0 +1,259 @@
+{
+  "source": "https://apps.cdpr.ca.gov/calpiq/calpiq_input.cfm",
+  "summaryEndpoint": "https://apps.cdpr.ca.gov/calpiq/calpiq_group.cfm",
+  "retrieved": "2026-12-24",
+  "first": 2015,
+  "last": 2024,
+  "records": [
+    {
+      "year": 2015,
+      "cases": 1205,
+      "episodes": 782,
+      "disabilityDays": 223,
+      "disabilityCases": 102,
+      "hospitalDays": 53,
+      "hospitalCases": 26,
+      "agriculture": 398,
+      "otherUse": 807,
+      "exposure": {
+        "Off-site movement": 506,
+        "Residue": 129,
+        "Direct spray / squirt": 87,
+        "Spill / other direct": 228,
+        "Other / multiple / unknown": 255
+      },
+      "activity": {
+        "Handling / application": 365,
+        "Field work": 207,
+        "Routine indoor": 206,
+        "Routine outdoor": 148,
+        "Other / unspecified": 279
+      }
+    },
+    {
+      "year": 2016,
+      "cases": 977,
+      "episodes": 749,
+      "disabilityDays": 251,
+      "disabilityCases": 111,
+      "hospitalDays": 60,
+      "hospitalCases": 26,
+      "agriculture": 235,
+      "otherUse": 742,
+      "exposure": {
+        "Off-site movement": 278,
+        "Residue": 159,
+        "Direct spray / squirt": 78,
+        "Spill / other direct": 196,
+        "Other / multiple / unknown": 266
+      },
+      "activity": {
+        "Handling / application": 340,
+        "Field work": 134,
+        "Routine indoor": 212,
+        "Routine outdoor": 68,
+        "Other / unspecified": 223
+      }
+    },
+    {
+      "year": 2017,
+      "cases": 1349,
+      "episodes": 825,
+      "disabilityDays": 319,
+      "disabilityCases": 143,
+      "hospitalDays": 105,
+      "hospitalCases": 24,
+      "agriculture": 475,
+      "otherUse": 874,
+      "exposure": {
+        "Off-site movement": 446,
+        "Residue": 245,
+        "Direct spray / squirt": 77,
+        "Spill / other direct": 209,
+        "Other / multiple / unknown": 372
+      },
+      "activity": {
+        "Handling / application": 367,
+        "Field work": 323,
+        "Routine indoor": 262,
+        "Routine outdoor": 83,
+        "Other / unspecified": 314
+      }
+    },
+    {
+      "year": 2018,
+      "cases": 1081,
+      "episodes": 783,
+      "disabilityDays": 207,
+      "disabilityCases": 112,
+      "hospitalDays": 26,
+      "hospitalCases": 21,
+      "agriculture": 286,
+      "otherUse": 795,
+      "exposure": {
+        "Off-site movement": 368,
+        "Residue": 148,
+        "Direct spray / squirt": 78,
+        "Spill / other direct": 256,
+        "Other / multiple / unknown": 231
+      },
+      "activity": {
+        "Handling / application": 345,
+        "Field work": 182,
+        "Routine indoor": 187,
+        "Routine outdoor": 109,
+        "Other / unspecified": 258
+      }
+    },
+    {
+      "year": 2019,
+      "cases": 1197,
+      "episodes": 813,
+      "disabilityDays": 246,
+      "disabilityCases": 124,
+      "hospitalDays": 53,
+      "hospitalCases": 22,
+      "agriculture": 407,
+      "otherUse": 790,
+      "exposure": {
+        "Off-site movement": 433,
+        "Residue": 194,
+        "Direct spray / squirt": 88,
+        "Spill / other direct": 303,
+        "Other / multiple / unknown": 179
+      },
+      "activity": {
+        "Handling / application": 357,
+        "Field work": 312,
+        "Routine indoor": 176,
+        "Routine outdoor": 59,
+        "Other / unspecified": 293
+      }
+    },
+    {
+      "year": 2020,
+      "cases": 918,
+      "episodes": 705,
+      "disabilityDays": 407,
+      "disabilityCases": 139,
+      "hospitalDays": 79,
+      "hospitalCases": 32,
+      "agriculture": 158,
+      "otherUse": 760,
+      "exposure": {
+        "Off-site movement": 379,
+        "Residue": 109,
+        "Direct spray / squirt": 75,
+        "Spill / other direct": 242,
+        "Other / multiple / unknown": 113
+      },
+      "activity": {
+        "Handling / application": 357,
+        "Field work": 38,
+        "Routine indoor": 188,
+        "Routine outdoor": 62,
+        "Other / unspecified": 273
+      }
+    },
+    {
+      "year": 2021,
+      "cases": 847,
+      "episodes": 610,
+      "disabilityDays": 145,
+      "disabilityCases": 97,
+      "hospitalDays": 41,
+      "hospitalCases": 35,
+      "agriculture": 200,
+      "otherUse": 647,
+      "exposure": {
+        "Off-site movement": 355,
+        "Residue": 67,
+        "Direct spray / squirt": 57,
+        "Spill / other direct": 237,
+        "Other / multiple / unknown": 131
+      },
+      "activity": {
+        "Handling / application": 278,
+        "Field work": 120,
+        "Routine indoor": 165,
+        "Routine outdoor": 101,
+        "Other / unspecified": 183
+      }
+    },
+    {
+      "year": 2022,
+      "cases": 1041,
+      "episodes": 709,
+      "disabilityDays": 203,
+      "disabilityCases": 118,
+      "hospitalDays": 26,
+      "hospitalCases": 23,
+      "agriculture": 311,
+      "otherUse": 730,
+      "exposure": {
+        "Off-site movement": 466,
+        "Residue": 123,
+        "Direct spray / squirt": 67,
+        "Spill / other direct": 265,
+        "Other / multiple / unknown": 120
+      },
+      "activity": {
+        "Handling / application": 325,
+        "Field work": 227,
+        "Routine indoor": 224,
+        "Routine outdoor": 67,
+        "Other / unspecified": 198
+      }
+    },
+    {
+      "year": 2023,
+      "cases": 1026,
+      "episodes": 707,
+      "disabilityDays": 208,
+      "disabilityCases": 90,
+      "hospitalDays": 15,
+      "hospitalCases": 24,
+      "agriculture": 326,
+      "otherUse": 700,
+      "exposure": {
+        "Off-site movement": 330,
+        "Residue": 214,
+        "Direct spray / squirt": 83,
+        "Spill / other direct": 264,
+        "Other / multiple / unknown": 135
+      },
+      "activity": {
+        "Handling / application": 324,
+        "Field work": 211,
+        "Routine indoor": 172,
+        "Routine outdoor": 96,
+        "Other / unspecified": 223
+      }
+    },
+    {
+      "year": 2024,
+      "cases": 917,
+      "episodes": 703,
+      "disabilityDays": 175,
+      "disabilityCases": 78,
+      "hospitalDays": 49,
+      "hospitalCases": 24,
+      "agriculture": 186,
+      "otherUse": 731,
+      "exposure": {
+        "Off-site movement": 286,
+        "Residue": 132,
+        "Direct spray / squirt": 75,
+        "Spill / other direct": 278,
+        "Other / multiple / unknown": 146
+      },
+      "activity": {
+        "Handling / application": 336,
+        "Field work": 59,
+        "Routine indoor": 212,
+        "Routine outdoor": 89,
+        "Other / unspecified": 221
+      }
+    }
+  ]
+}
