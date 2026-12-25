@@ -11,14 +11,15 @@ Nagle Analytics is a personal data-visualization site for interactive charts, sp
 - `california-pesticides.html` — California county pesticide use atlas (2023–2024)
 - `california-pesticide-sales.html` — California statewide pesticide pounds sold from public MillPay data
 - `about.html` — background and project philosophy
-- `featured.html` — preserved featured-project page, omitted from primary navigation
-- `articles.html` — preserved articles page, omitted from primary navigation
+- `featured.html` — USL project notes, linked from Articles
+- `articles.html` — public project notes and planned article topics
 - `backup-index-old.html` — preserved historical backup, intentionally not linked
 
 ## Repository structure
 
 - `assets/brand/` contains brand artwork.
-- `assets/css/site.css` contains shared, low-risk site foundations; page-specific styles remain with their pages.
+- `assets/css/site.css` contains shared site foundations. `navigation.css` provides the consistent primary navigation; `editorial.css` provides the light portfolio layout for gallery, About, Maps, Articles and project notes. The homepage retains its original dark style. `usl-editorial.css` restyles the USL page without changing its chart logic.
+- `assets/preview/` contains small data-derived static previews for gallery cards: selected 2026 USL team trajectories, the 2024 county bivariate map and 2015–2026 MillPay annual sales (partial 2026 distinguished). These are labeled historical snapshots, not live charts.
 - `assets/usl/crests/` contains local team crest images.
 - `data/usl/` contains the tracker CSV and JSON data, logs, and update diagnostics.
 - `scripts/` contains the Python data-discovery and standings-update scripts.

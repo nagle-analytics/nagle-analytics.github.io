@@ -1,0 +1,2 @@
+"use strict";
+const buttons=[...document.querySelectorAll("[data-filter]")];const projects=[...document.querySelectorAll(".project-card[data-category]")];const count=document.getElementById("projectCount");buttons.forEach(button=>button.addEventListener("click",()=>{const filter=button.dataset.filter;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));let n=0;projects.forEach(card=>{card.hidden=filter!=="all"&&!card.dataset.category.split(" ").includes(filter);if(!card.hidden)n++});count.textContent=n+" project"+(n===1?"":"s")}));
