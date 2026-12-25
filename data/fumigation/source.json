@@ -1,0 +1,35 @@
+{
+  "source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/10/1_3d_data_use_summary.xlsx",
+  "source_sha256": "448b86a94b8e56de230743160115a88592178c43764e6916bb5da26ba0873f6c",
+  "source_bytes": 1584790,
+  "edition": "2026 Q3",
+  "updated": "2026-10-30",
+  "coverage_start": "2024-01-01",
+  "coverage_end": "2026-09-30",
+  "retrieved": "2026-12-24",
+  "source_records": 8775,
+  "aggregate_rows": 1119,
+  "annual_totals": {
+    "2024": {
+      "records": 2781,
+      "pounds_ai": "7019747.59",
+      "adjusted_pounds": "4064019.77",
+      "treated_acres": "43768.13",
+      "acre_records": 2780
+    },
+    "2025": {
+      "records": 3395,
+      "pounds_ai": "8028726.47",
+      "adjusted_pounds": "4874055.41",
+      "treated_acres": "47685.19",
+      "acre_records": 3393
+    },
+    "2026": {
+      "records": 2599,
+      "pounds_ai": "5795911.63",
+      "adjusted_pounds": "2966955.25",
+      "treated_acres": "36978.47",
+      "acre_records": 2599
+    }
+  }
+}
