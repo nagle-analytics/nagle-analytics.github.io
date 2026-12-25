@@ -8,7 +8,7 @@ Nagle Analytics is a personal data-visualization site for interactive charts, sp
 - `viz-gallery.html` — visualization gallery
 - `usl-cup-tracker.html` — interactive USL Championship season tracker
 - `maps.html` — spatial-visualization projects
-- `california-pesticides.html` — California county pesticide use atlas (2023–2024)
+- `california-pesticides.html` — California county pesticide use atlas (1990–2024)
 - `california-pesticide-sales.html` — California statewide pesticide pounds sold from public MillPay data
 - `about.html` — background and project philosophy
 - `featured.html` — USL project notes, linked from Articles
@@ -43,7 +43,7 @@ The tracker reads historical standings from `data/usl/standings-history.csv` and
 
 ## California pesticide atlas
 
-The self-contained atlas uses D3 v7, `data/pesticides/county-pesticide-use-2023-2024.csv` (58 county rows from DPR’s 2024 county comparison and county totals tables), and `data/pesticides/ca-counties-2024.geojson` (U.S. Census 2024 cartographic boundary file, 1:5m; CA features only, coordinates rounded to five decimals). All 2024 pounds matched between the two DPR tables. See the page and data README for exact sources and interpretation limits. No internal, confidential, or unpublished data are used. To update the annual snapshot, obtain the new annual county comparison and total tables, verify the join, update dataset/labels and check fixed thresholds before publishing.
+The self-contained atlas uses D3 v7, `data/pesticides/county-pesticide-use-1990-2024.csv` (2,030 county-years, all 35 official annual public archives and separate 2015–2024 published comparison editions), and `data/pesticides/ca-counties-2024.geojson` (U.S. Census 2024 cartographic boundary file, 1:5m; CA features only, coordinates rounded to five decimals). The two distinct bases are never mixed for year-over-year comparisons: public archive disclosed pounds (1990–2024), and DPR published county totals (2015–2024), preserving the original 2024 edition. Comparison across the 2003 archive disclosure-scope break is suppressed. See data README and year-sources.json for exact sources and interpretation limits; scripts/aggregate-pur-history.py and scripts/package-pur-history.py reproduce the site data. No internal, confidential, or unpublished data are used. Annual updates must be verified and versioned.
 
 ## California pesticide sales
 
