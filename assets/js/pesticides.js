@@ -21,7 +21,7 @@
     if(history.length!==35*58||geo.features.length!==58)throw Error("Incomplete annual county dataset");
     const groups=d3.group(history,d=>d.year),geoIDs=new Set(geo.features.map(f=>f.properties.fips));
     if(groups.size!==35||[...groups.values()].some(list=>list.length!==58||new Set(list.map(d=>d.fips)).size!==58||list.some(d=>!geoIDs.has(d.fips))))throw Error("County/year keys did not join");
-    const years=d3.range(1990,2025).reverse(),publishedYears=new Set(years.filter(y=>groups.get(y).some(d=>d.published_pounds!==null)));
+    const years=d3.range(2015,2025).reverse(),publishedYears=new Set(years.filter(y=>groups.get(y).some(d=>d.published_pounds!==null)));
     geo.features.forEach(f=>{
       if(d3.geoArea(f)>2*Math.PI){const polys=f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates;polys.forEach(poly=>poly.forEach(ring=>ring.reverse()));}
       if(d3.geoArea(f)>0.1)throw Error("Unexpected county geometry "+f.properties.county);
@@ -132,7 +132,7 @@
         el("selectedSource").href=src.published_comparison_url;el("totalScope").textContent="DPR published county-level pounds";
       }else{
         const blanks=d3.sum(rows,d=>d.archive_blank_pounds);
-        el("basisNote").textContent=(!publishedYears.has(year)?"No verified DPR published county total edition for "+year+"; showing public archive. ":"")+"Sum of disclosed numeric AI pounds; "+whole.format(blanks)+" blank pound records excluded, not zero. "+(year>=2003?"DPR omits adjuvant chemical components from archives from 2003. ":"")+(comparisonReason||"");
+        el("basisNote").textContent=(!publishedYears.has(year)?"No verified DPR published county total edition for "+year+"; showing public archive. ":"")+"Sum of disclosed numeric AI pounds; "+whole.format(blanks)+" blank pound records excluded, not zero. "+(year>=2003?"DPR omits adjuvant chemical components from archives from 2003. ":"")+(comparisonReason||"")+(year===2015?" The 2014 archive is used solely as the comparison baseline.":"");
         el("selectedSource").href=src.archive_url;el("totalScope").textContent="Public archive disclosed numeric AI pounds";
       }
       el("totalLabel").textContent=(available<58?"Available county subtotal":"Reported pounds")+" · "+year;el("stateTotal").textContent=millions(total)+" lb";
