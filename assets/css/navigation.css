@@ -1,0 +1,12 @@
+/* One predictable primary navigation across home, project and reference pages. */
+.site-nav{position:sticky;top:0;z-index:90;background:#071018;color:#f8fafc;border-bottom:1px solid #ffffff14;backdrop-filter:none}
+.site-nav .nav-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;width:min(100% - 32px,1280px);max-width:1280px;min-height:68px;margin:0 auto;padding:10px 0}
+.site-nav .brand{flex-shrink:0;text-decoration:none;color:#f8fafc;font-size:16px}
+.site-nav .nav-links{display:flex;flex:1 1 auto;align-items:center;justify-content:flex-end;gap:8px 17px;flex-wrap:wrap;color:#bac6d0;font-size:13px;line-height:1.4;width:auto}
+.site-nav .nav-links a{color:#bac6d0;white-space:nowrap;text-decoration:none;display:inline-block;padding:5px 0}
+.site-nav .nav-links a:hover{color:#f8fafc}
+.site-nav .nav-links a[aria-current="page"]{color:#52f2c2;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.site-nav .nav-links a.nav-github{color:#a4b9c5}
+.site-nav .nav-links a:focus-visible{outline:3px solid #52f2c2;outline-offset:3px}
+@media(max-width:1090px){.site-nav .nav-inner{gap:8px 12px}.site-nav .nav-links{justify-content:flex-start;flex-basis:100%;gap:4px 16px}}
+@media(max-width:650px){.site-nav{position:relative}.site-nav .nav-inner{width:calc(100% - 24px)}.site-nav .nav-links{gap:2px 12px;font-size:12px}.site-nav .brand{font-size:15px}.site-nav .brand-mark{width:35px;height:35px}}

@@ -15,3 +15,6 @@
 - Purchases/sales and applied use are different measures and reporting systems, with differing scope and timing. Do not equate them or subtract the two to infer unreported applications.
 
 Independent analysis by Nagle Analytics. Not an official DPR publication.
+
+## Visible dashboard window
+The dashboard and `pounds-sold-2016-2026.csv` download cover 2016-2025 complete calendar years plus 2026 partial. Only ingredient names with at least one record in this window are included in the download; original values and blanks remain intact. The full validated 2015-2026 file is retained and 2015 is the comparison baseline only for 2016. Reproduce the public window with `python scripts/export-pesticide-dashboard-windows.py`.
