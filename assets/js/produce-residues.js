@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const $=id=>document.getElementById(id), fields=["total","detected","none","unknown","one","two","three_plus","tolerance_eligible","tolerance_flag","nte","ot"];
 const fmt=d3.format(",d"), pct=(n,d)=>d>=10?d3.format(".1%")(n/d):"—", nfmt=n=>fmt(n||0);
-const palette={detected:"#52f2c2",none:"#426076",unknown:"#b09cf8",one:"#77bff3",two:"#52f2c2",three_plus:"#f2b667"};
+const palette={detected:"#176d69",none:"#c9d3d2",unknown:"#6b5891",one:"#86a9bf",two:"#176d69",three_plus:"#d9b67c"};
 const groups=["California","Other US / unspecified","Imported","Unknown"];
 const short=(s,len)=>s.length>len?s.slice(0,len-1)+"…":s;
 const display=s=>s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
@@ -18,8 +18,8 @@ function updateOrigins(){const v=vals(),opts=origins.filter(o=>v.originGroup==="
 function filter(ignore=[]){const v=vals();return all.filter(r=>(ignore.includes("year")||v.year==="all"||r.year===+v.year)&&(ignore.includes("commodity")||v.commodity==="all"||r.commodity===v.commodity)&&(ignore.includes("originGroup")||v.originGroup==="all"||r.origin_group===v.originGroup)&&(ignore.includes("origin")||v.origin==="all"||r.origin===v.origin));}
 function setMetric(id,n,detail){$(id).textContent=n;$(id+"Note").textContent=detail;}
 function selectFilter(id,v){choose($(id),v);if(id==="originGroup"){$("origin").value="all";updateOrigins();}render();}
-function frame(id,h){const el=$(id),W=Math.max(280,Math.round(el.parentElement.clientWidth));const svg=d3.select(el).attr("viewBox",[0,0,W,h]).attr("height",h);svg.selectAll("*").remove();return {svg,W,H:h};}
-function interact(g,label,read,action){g.attr("tabindex",0).attr("role",action?"button":"img").attr("aria-label",label).on("focus mouseenter",()=>$(read).textContent=label);if(action)g.on("click",action).on("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();action();}});g.append("title").text(label);}
+function frame(id,h){const el=$(id),W=Math.max(id==="chemicals"?480:id==="commodities"||id==="origins"?410:350,Math.round(el.parentElement.clientWidth));const svg=d3.select(el).attr("viewBox",[0,0,W,h]).attr("height",h);svg.selectAll("*").remove();return {svg,W,H:h};}
+function interact(g,label,read,action){g.attr("tabindex",0).attr("role",action?"button":"img").attr("aria-label",label).on("focus mouseenter",()=>$(read).textContent=label);if(action)g.on("click",action).on("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();const chart=g.node().ownerSVGElement;action();const replacement=Array.from(chart.querySelectorAll('[role="button"]')).find(node=>node.getAttribute("aria-label")===label);if(replacement)replacement.focus({preventScroll:true});}});g.append("title").text(label);}
 function emptyChart(s,W,h,msg="No samples in this selection."){s.append("text").attr("x",W/2).attr("y",h/2).attr("text-anchor","middle").text(msg);}
 function annual(){
  const rs=filter(["year"]),yrows=yearValues.map(y=>({year:y,...sum(rs.filter(r=>r.year===y))})),mode=$("annualMode").value;
@@ -47,7 +47,7 @@ function barRows(id,read,rows,opts={}){
  const frac=r.total?r.detected/r.total:0,base=opts.percent?1:r.total,positive=opts.percent?frac:r.detected;
  const desc=opts.description?opts.description(r):label+": "+nfmt(r.total)+" samples, "+nfmt(r.detected)+" positive ("+pct(r.detected,r.total)+").";
  g.append("text").attr("class","chart-label").attr("x",0).attr("y",yy+rowH*.52).attr("dominant-baseline","middle").text(short(label,Math.max(11,Math.floor(labelWidth/6.3))));
- g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",inner).attr("height",rowH-7).attr("rx",3).attr("fill","#ffffff08");
+ g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",inner).attr("height",rowH-7).attr("rx",3).attr("fill","#e8ece7");
  if(r.total){g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",x(base)).attr("height",rowH-7).attr("rx",3).attr("fill",opts.single?opts.color||palette.detected:palette.none);
  if(!opts.single){g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",x(positive)).attr("height",rowH-7).attr("rx",3).attr("fill",palette.detected);}}
  g.append("text").attr("x",W-2).attr("y",yy+rowH*.52).attr("text-anchor","end").attr("dominant-baseline","middle").attr("class","chart-label").text(opts.percent?pct(r.detected,r.total):nfmt(r.total));
@@ -60,7 +60,7 @@ function burden(t){
  const rs=[{name:"No positive",total:t.none,color:palette.none},{name:"1 pesticide",total:t.one,color:palette.one},{name:"2 pesticides",total:t.two,color:palette.two},{name:"3+ pesticides",total:t.three_plus,color:palette.three_plus}];
  if(t.unknown)rs.push({name:"Unknown",total:t.unknown,color:palette.unknown});
  const {svg,W,H}=frame("burden",260);if(!t.total){emptyChart(svg,W,H);return;}
- let x=0;rs.forEach(r=>{const w=(r.total/t.total)*W,g=svg.append("g");g.append("rect").attr("x",x).attr("y",18).attr("width",Math.max(0,w)).attr("height",38).attr("fill",r.color);if(w>55)g.append("text").attr("x",x+w/2).attr("y",42).attr("text-anchor","middle").style("fill",r.name==="No positive"?"white":"#071018").style("font-weight",800).text(t.total>=10?d3.format(".0%")(r.total/t.total):nfmt(r.total));interact(g,r.name+": "+nfmt(r.total)+" of "+nfmt(t.total)+" ("+pct(r.total,t.total)+")","burdenRead",null);x+=w;});
+ let x=0;rs.forEach(r=>{const w=(r.total/t.total)*W,g=svg.append("g");g.append("rect").attr("x",x).attr("y",18).attr("width",Math.max(0,w)).attr("height",38).attr("fill",r.color);if(w>55)g.append("text").attr("x",x+w/2).attr("y",42).attr("text-anchor","middle").style("fill",r.name==="2 pesticides"||r.name==="Unknown"?"white":"#222d31").style("font-weight",800).text(t.total>=10?d3.format(".0%")(r.total/t.total):nfmt(r.total));interact(g,r.name+": "+nfmt(r.total)+" of "+nfmt(t.total)+" ("+pct(r.total,t.total)+")","burdenRead",null);x+=w;});
  rs.forEach((r,i)=>{const yy=86+i*32;svg.append("rect").attr("x",0).attr("y",yy-10).attr("width",13).attr("height",13).attr("rx",2).attr("fill",r.color);svg.append("text").attr("x",23).attr("y",yy).attr("class","chart-label").text(r.name);svg.append("text").attr("x",W).attr("y",yy).attr("text-anchor","end").text(nfmt(r.total)+" · "+pct(r.total,t.total));});
 }
 function tolerance(t){const wrap=$("toleranceChart");wrap.replaceChildren();[["Any tolerance finding","tolerance_flag"],["No tolerance established","nte"],["Above reported tolerance","ot"]].forEach(([name,k])=>{const el=document.createElement("div"),s=document.createElement("span"),b=document.createElement("strong"),small=document.createElement("small");s.textContent=name;b.textContent=t.tolerance_eligible?nfmt(t[k]):"—";small.textContent=t.tolerance_eligible?pct(t[k],t.tolerance_eligible)+" of "+nfmt(t.tolerance_eligible)+" original samples":"Not available for selection";el.append(s,b,small);wrap.append(el);});$("toleranceSummary").textContent=t.tolerance_eligible?"Denominator: "+nfmt(t.tolerance_eligible)+" original samples from 2023–24 only; "+nfmt(t.nte+t.ot-t.tolerance_flag)+" had both types of findings.":"This selection contains no 2023–24 original samples.";}
