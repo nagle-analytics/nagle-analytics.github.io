@@ -69,7 +69,7 @@ function table(){
  if(!shownTable.length){let tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=6;td.textContent="No commodities match.";tr.append(td);tbody.append(tr);}
  shownTable.forEach(r=>{let tr=document.createElement("tr"),td=document.createElement("td"),button=document.createElement("button");button.type="button";button.textContent=display(r.name);button.onclick=()=>selectFilter("commodity",r.name);td.append(button);tr.append(td);[nfmt(r.total),nfmt(r.detected),nfmt(r.none),pct(r.detected,r.total),r.tolerance_eligible?nfmt(r.tolerance_flag)+" / "+nfmt(r.tolerance_eligible):"—"].forEach(x=>{let cell=document.createElement("td");cell.textContent=x;tr.append(cell);});tbody.append(tr);});$("tableNote").textContent=shownTable.length+" commodity labels shown. Tolerance findings / eligible original samples (2023–24 only). Counts add within the selected filters; rates use sample denominators, not result rows."; $("download").disabled=!shownTable.length;
 }
-function csvExport(){const rows=shownTable.map(r=>({commodity:r.name,...Object.fromEntries(fields.map(k=>[k,r[k]]))}));const blob=new Blob([d3.csvFormat(rows)],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="produce-residues-filtered.csv";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+function csvExport(){const rows=shownTable.map(r=>({commodity:r.name,...Object.fromEntries(fields.map(k=>[k,r[k]]))}));const blob=new Blob([NagleSecurity.csvFormat(rows)],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="produce-residues-filtered.csv";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 function render(){
  const v=vals(),rows=filter(),t=sum(rows);$("scope").textContent=(v.year==="all"?"2020–2024 · Mixed workbook scope":v.year+" · "+(+v.year<2023?"All lab IDs; sample type not supplied":"Original samples only"))+" · "+(v.commodity==="all"?"All commodities":display(v.commodity))+" · "+(v.origin==="all"?(v.originGroup==="all"?"All origins":v.originGroup):v.origin);
  setMetric("total",nfmt(t.total),v.year==="all"?"Mixed scope: see methods":+v.year<2023?"All lab IDs in workbook":"Original samples only");
@@ -86,7 +86,7 @@ function render(){
  table();
 }
 async function start(){try{
- [all,chem,prov]=await Promise.all([d3.csv("data/produce-residues/samples.csv",d3.autoType),d3.csv("data/produce-residues/pesticides.csv",d3.autoType),d3.json("data/produce-residues/provenance.json")]);
+ [all,chem,prov]=await Promise.all([NagleSecurity.csv("data/produce-residues/samples.csv",d3.autoType),NagleSecurity.csv("data/produce-residues/pesticides.csv",d3.autoType),d3.json("data/produce-residues/provenance.json")]);
  if(!all.length||!chem.length)throw Error("No records");
  yearValues=[...new Set(all.map(r=>r.year))].sort();
  crops=[...new Set(all.map(r=>r.commodity))].sort();
@@ -97,7 +97,7 @@ async function start(){try{
  ["year","commodity","originGroup","origin","annualMode","commodityMode"].forEach(id=>{$(id).disabled=false;$(id).addEventListener("change",()=>{if(id==="originGroup"){$("origin").value="all";updateOrigins();}render();});});
  $("reset").disabled=false;$("reset").onclick=()=>{$("year").value=String(yearValues.at(-1));$("commodity").value="all";$("originGroup").value="all";updateOrigins();$("origin").value="all";$("annualMode").value="count";$("commodityMode").value="count";$("searchCrop").value="";render();};
  $("searchCrop").oninput=table;$("download").onclick=csvExport;
- prov.years.forEach(o=>{const li=document.createElement("li"),a=document.createElement("a");a.href=o.url;a.textContent=o.year+" annual workbook (XLSX)";li.append(a, " · "+o.scope);$("sourceLinks").append(li);});render();
+ prov.years.forEach(o=>{const li=document.createElement("li"),a=document.createElement("a");NagleSecurity.setSourceLink(a,o.url);a.textContent=o.year+" annual workbook (XLSX)";li.append(a, " · "+o.scope);$("sourceLinks").append(li);});render();
  let lastWidth=document.documentElement.clientWidth, timer;window.addEventListener("resize",()=>{if(document.documentElement.clientWidth===lastWidth)return;lastWidth=document.documentElement.clientWidth;clearTimeout(timer);timer=setTimeout(render,120);});
  }catch(e){console.error(e);$("error").hidden=false;$("scope").textContent="Data unavailable.";}
 }

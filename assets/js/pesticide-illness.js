@@ -92,7 +92,7 @@ function download() {
   const rows=records.map(r=>({...Object.fromEntries(["year","cases","episodes","disabilityCases","disabilityDays","hospitalCases","hospitalDays","agriculture","otherUse"].map(k=>[k,r[k]])),
     ...Object.fromEntries(Object.entries(r.exposure).map(([k,v])=>["Exposure: "+k,v])),
     ...Object.fromEntries(Object.entries(r.activity).map(([k,v])=>["Activity: "+k,v]))}));
-  const url=URL.createObjectURL(new Blob([d3.csvFormat(rows)],{type:"text/csv;charset=utf-8;"}));
+  const url=URL.createObjectURL(new Blob([NagleSecurity.csvFormat(rows)],{type:"text/csv;charset=utf-8;"}));
   const a=document.createElement("a");a.href=url;a.download="calpiq-statewide-2015-2024.csv";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 async function init() {
