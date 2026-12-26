@@ -137,7 +137,7 @@
     selectedYear=+year;el("year").value=String(year);renderSummary();renderTrend();renderRank();renderIngredient();
   }
   try {
-    const csv=await d3.csv("data/mill/pounds-sold-2015-2026.csv");
+    const csv=await NagleSecurity.csv("data/mill/pounds-sold-2015-2026.csv");
     rows=csv.map(r=>({name:r.ai_name,values:Object.fromEntries(sourceYears.map(y=>[y,r[y]===""?null:Number(r[y])]))}));
     if(rows.length!==1061||new Set(rows.map(r=>r.name)).size!==1061||rows.some(r=>!r.name||sourceYears.some(y=>r.values[y]!==null&&!Number.isFinite(r.values[y]))))throw Error("Invalid MillPay file");
     const totalRecords=d3.sum(rows,r=>sourceYears.filter(y=>r.values[y]!==null).length);

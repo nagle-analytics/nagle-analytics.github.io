@@ -72,11 +72,11 @@ function render(){
  const tb=d3.select("#table");tb.selectAll("*").remove();const tr=tb.selectAll("tr").data(rows).join("tr");
  [d=>d.year,d=>months[d.month-1],d=>d.county,d=>d.region,d=>d.crop,d=>d.ffm,d=>fmt.format(d.records),d=>fmt.format(d.pounds_ai),d=>fmt.format(d.adjusted_pounds),d=>d.treated_acres===null?"Unavailable":fmt.format(d.treated_acres)].forEach(fn=>tr.append("td").text(fn));
  if(url)URL.revokeObjectURL(url);
- url=URL.createObjectURL(new Blob([d3.csvFormat(rows,["year","month","county","region","crop","ffm","records","pounds_ai","adjusted_pounds","treated_acres","acre_records"])],{type:"text/csv;charset=utf-8"}));
+ url=URL.createObjectURL(new Blob([NagleSecurity.csvFormat(rows,["year","month","county","region","crop","ffm","records","pounds_ai","adjusted_pounds","treated_acres","acre_records"])],{type:"text/csv;charset=utf-8"}));
  el("download").href=url;el("download").download="california-13d-filtered.csv";
 }
 try{
- [data,geo]=await Promise.all([d3.csv("data/fumigation/quarterly-use-2024-2026q3.csv",d=>({...d,year:+d.year,month:+d.month,records:+d.records,pounds_ai:+d.pounds_ai,adjusted_pounds:+d.adjusted_pounds,treated_acres:d.treated_acres===""?null:+d.treated_acres,acre_records:+d.acre_records})),d3.json("data/pesticides/ca-counties-2024.geojson")]);
+ [data,geo]=await Promise.all([NagleSecurity.csv("data/fumigation/quarterly-use-2024-2026q3.csv",d=>({...d,year:+d.year,month:+d.month,records:+d.records,pounds_ai:+d.pounds_ai,adjusted_pounds:+d.adjusted_pounds,treated_acres:d.treated_acres===""?null:+d.treated_acres,acre_records:+d.acre_records})),d3.json("data/pesticides/ca-counties-2024.geojson")]);
  if(data.length!==1119||d3.sum(data,d=>d.records)!==8775||geo.features.length!==58||data.some(d=>!years.includes(d.year)||d.month<1||d.month>12||d.year===2026&&d.month>9||!geo.features.some(f=>f.properties.county===d.county)))throw Error("Unexpected source snapshot");
  geo.features.forEach(f=>{if(d3.geoArea(f)>2*Math.PI){const polys=f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates;polys.forEach(poly=>poly.forEach(ring=>ring.reverse()))}});
  project=d3.geoConicConformal().parallels([34,40.5]).rotate([120,0]).center([0,37.25]).fitExtent([[48,15],[486,551]],geo);path=d3.geoPath(project);
