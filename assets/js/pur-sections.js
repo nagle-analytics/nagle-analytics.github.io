@@ -3,6 +3,7 @@ window.PurSections=(()=>{
   const el=id=>document.getElementById(id), fmt=new Intl.NumberFormat("en-US",{maximumFractionDigits:2}), palette=[["#b4ded1","#55a99c","#176c64"],["#ded9e4","#a497b1","#584e70"],["#f0c0cf","#cc729b","#842f63"],["#e1e5ed","#9daac3","#4b648b"]];
   const volume=["<100","100–<1k","≥1k"], changes=["Falling","Stable","Rising","No prior"];
   const label=n=>n===null?"No numeric disclosed pounds":fmt.format(n)+" lb";
+  let mapView=null, mapCounty=null, viewTransform=null;
   let token=0, active=null, current=null, prior=null, geo=null, selectedAI="", filter=null, marks=null, records=[], cachedGeo=new Map(), cachedYear=new Map(), indexPromise=null;
   function memo(cache,key,request){
     if(!cache.has(key)){
@@ -35,11 +36,17 @@ window.PurSections=(()=>{
     tip.style("left",Math.max(4,Math.min(innerWidth-box.offsetWidth-8,event.clientX+14))+"px").style("top",Math.max(4,Math.min(innerHeight-box.offsetHeight-8,event.clientY+14))+"px");
   }
   function visible(isOpen){
-    for(const name of ["sectionControls","sectionToolbar","sectionMap","sectionReadout"])el(name).toggleAttribute("hidden",!isOpen);
+    for(const name of ["sectionControls","sectionToolbar","sectionMap","sectionReadout","sectionMapTools","sectionAttribution"])el(name).toggleAttribute("hidden",!isOpen);
     el("countyLegend").hidden=isOpen;el("countyMap").toggleAttribute("hidden",isOpen);
-    el("mapHelp").textContent=isOpen?"Hover or tap a section to read its disclosed pounds. Change the active ingredient, county or data edition to update the map.":"Hover for county details. Click, tap or select a county to explore its COMTRS sections.";
+    el("mapHelp").textContent=isOpen?"Hover or tap a section for details. Drag to pan; pinch or Ctrl+scroll to zoom, or use the buttons. Fit county restores the original view.":"Hover for county details. Click, tap or select a county to explore its COMTRS sections.";
   }
-  function close(){hideTip();token++;active=null;current=null;prior=null;geo=null;marks=null;records=[];filter=null;selectedAI="";visible(false);}
+  function disposeMap(reset){
+    if(mapView){viewTransform=mapView.transform();mapView.destroy();mapView=null;}
+    if(reset){mapCounty=null;viewTransform=null;}
+    for(const id of ["sectionZoomIn","sectionZoomOut","sectionZoomFit"])el(id).disabled=true;
+    el("sectionBasemapStatus").textContent="";
+  }
+  function close(){disposeMap(true);hideTip();token++;active=null;current=null;prior=null;geo=null;marks=null;records=[];filter=null;selectedAI="";visible(false);}
   async function open(q){
     const same=active&&active.fips===q.fips&&active.year===q.year;
     if(same){
@@ -49,7 +56,7 @@ window.PurSections=(()=>{
       el("mapType").textContent="COMTRS CHOROPLETH";
       return;
     }
-    const prev=active, id=++token;active=q;filter=null;hideTip();
+    const prev=active, id=++token;disposeMap(!prev||prev.fips!==q.fips);active=q;filter=null;hideTip();
     if(!prev||prev.fips!==q.fips)selectedAI="";
     visible(true);
     el("mapHeading").textContent=q.county+" County · pesticide use by section";
@@ -121,18 +128,26 @@ window.PurSections=(()=>{
   }
   function draw(){
     hideTip();const a=aggregate(current),b=aggregate(prior);
-    records=geo.features.map((feature,i)=>{
+    const svg=d3.select("#sectionMap");
+    if(!mapView){
+      svg.selectAll("*").remove();
+      mapView=PurBasemap.create(svg,geo,{
+        mode:el("basemapSelect").value,initial:mapCounty===active.fips?viewTransform:null,
+        changed:(k,max)=>{hideTip();el("sectionZoomValue").textContent=(Math.round(k*10)/10)+"×";el("sectionZoomIn").disabled=k>=max-.001;el("sectionZoomOut").disabled=k<=.751;el("sectionZoomFit").disabled=false;},
+        loading:text=>{el("sectionBasemapStatus").textContent=text?text+" ":"";}
+      });
+      mapCounty=active.fips;
+    }
+    records=mapView.geo.features.map((feature,i)=>{
       const x=a.get(i),y=b.get(i),pounds=x?.pounds??null,p=y?.pounds??null;
       return {feature,pounds,prior:p,blank:x?.blank??0,change:pounds!==null&&p!==null&&p>0?100*(pounds-p)/p:null};
     });
-    const svg=d3.select("#sectionMap");svg.selectAll("*").remove();
-    // DPR geometry is already in California Albers equal-area metres.
-    const projection=d3.geoIdentity().reflectY(true).fitExtent([[26,30],[714,700]],geo),path=d3.geoPath(projection);
-    marks=svg.append("g").selectAll("path").data(records).join("path").attr("class","pur-section").attr("d",d=>path(d.feature)).attr("fill",color).on("pointerenter",(e,d)=>{read(d);showTip(e,d)}).on("pointermove",showTip).on("pointerleave",hideTip).on("click",(_,d)=>read(d));
+    marks=mapView.layer.selectAll("path").data(records,d=>d.feature.id).join("path").attr("class","pur-section").attr("d",d=>mapView.path(d.feature)).attr("fill",color).on("pointerenter",(e,d)=>{read(d);showTip(e,d)}).on("pointermove",showTip).on("pointerleave",hideTip).on("click",(_,d)=>read(d));
+    setOpacity();
     const title=selectedAI===""?"All active ingredients":current.chemicals.find(x=>String(x[0])===selectedAI)?.[1]??"Selected ingredient";
     const values=records.filter(d=>d.pounds!==null);
     const subtotal=d3.sum(values,d=>d.pounds);
-    el("sectionMap").setAttribute("aria-label",active.county+" County COMTRS map, "+active.year+", "+title);
+    el("sectionMap").setAttribute("aria-label",active.county+" County COMTRS map, "+active.year+", "+title+". Drag to pan, Control plus scroll or zoom buttons to zoom. Arrow keys pan and plus or minus zoom.");
     el("sectionReadout").textContent=title+" · "+fmt.format(subtotal)+" disclosed lb across "+values.length.toLocaleString()+" sections. Select a section to read its values.";
     const sectionSelect=el("sectionSelect");sectionSelect.replaceChildren(new Option("Choose a COMTRS section",""),...values.map(d=>new Option(d.feature.id,d.feature.id)));
     sectionSelect.disabled=values.length===0;
@@ -140,8 +155,24 @@ window.PurSections=(()=>{
     el("sectionCoverage").textContent="All ingredients: "+fmt.format(current.mappedPounds)+" lb mapped; "+fmt.format(current.unmappedAgPounds)+" disclosed agricultural lb could not be assigned a section or chemical.";
     legend();updateFilter();
   }
+  function setOpacity(){
+    const value=Number(el("overlayOpacity").value)/100;el("opacityValue").textContent=Math.round(value*100)+"%";
+    marks?.attr("fill-opacity",d=>d.pounds===null?value*(el("basemapSelect").value==="none"?.85:.15):value)
+      .attr("stroke-opacity",value===0?0:Math.max(.25,value)).classed("no-disclosed",d=>d.pounds===null);
+  }
+  el("basemapSelect").addEventListener("change",()=>{mapView?.mode(el("basemapSelect").value);setOpacity();});
+  el("overlayOpacity").addEventListener("input",setOpacity);
+  el("sectionZoomIn").addEventListener("click",()=>mapView?.scale(2));
+  el("sectionZoomOut").addEventListener("click",()=>mapView?.scale(.5));
+  el("sectionZoomFit").addEventListener("click",()=>mapView?.fit());
+  el("sectionMap").addEventListener("keydown",e=>{
+    if(!mapView)return;
+    const dirs={ArrowLeft:[100,0],ArrowRight:[-100,0],ArrowUp:[0,100],ArrowDown:[0,-100]};
+    if(Object.hasOwn(dirs,e.key)){e.preventDefault();mapView.pan(...dirs[e.key]);}
+    else if(["+","=","-","0"].includes(e.key)){e.preventDefault();if(e.key==="0")mapView.fit();else mapView.scale(e.key==="-"?.5:2);}
+  });
   el("ingredientSelect").addEventListener("change",e=>{selectedAI=e.target.value;filter=null;if(current&&geo&&active)draw();});
   el("clearSectionFilter").addEventListener("click",()=>{filter=null;updateFilter()});
-  el("sectionSelect").addEventListener("change",e=>{const d=records.find(r=>r.feature.id===e.target.value);if(d){read(d);marks.classed("section-active",r=>r===d);}});
+  el("sectionSelect").addEventListener("change",e=>{const d=records.find(r=>r.feature.id===e.target.value);if(d){read(d);marks.classed("section-active",r=>r===d);mapView?.fit(d.feature);}});
   return {open,close};
 })();

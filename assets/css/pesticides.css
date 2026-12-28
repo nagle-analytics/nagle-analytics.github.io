@@ -33,3 +33,17 @@
 .pur-section:hover{stroke:#172a31;stroke-width:1.6}
 .pur-section.dim{opacity:.14}
 .pur-section.section-active{stroke:#172a31;stroke-width:2;opacity:1}
+
+/* Transparent section overlays and zoomable USGS tiles. */
+#sectionMapTools[hidden],#sectionAttribution[hidden]{display:none!important}
+.section-map-tools{display:flex;flex-wrap:wrap;align-items:end;gap:12px;padding:10px 12px;background:#fffdf8;border-bottom:1px solid #dce0d7;text-align:left}
+.map-tool-label{display:grid;gap:4px;flex:1;min-width:138px;font-size:11px;letter-spacing:.045em;font-weight:700;color:var(--muted);text-transform:uppercase}
+.map-tool-label select{padding:6px;font-size:13px;text-transform:none;letter-spacing:normal}
+.opacity-tool{grid-template-columns:1fr auto;min-width:142px}.opacity-tool input{grid-column:1/-1;width:100%;accent-color:var(--teal);margin:5px 0}
+#opacityValue{font-variant-numeric:tabular-nums}
+.section-zoom{display:flex;gap:4px;align-items:center;flex-wrap:wrap}.section-zoom button{min-width:38px;min-height:36px;background:var(--panel);font-size:14px}.section-zoom button:disabled{cursor:default;opacity:.48}.section-zoom output{font-size:12px;min-width:42px;text-align:center;font-variant-numeric:tabular-nums;color:var(--muted)}
+#sectionMap{cursor:grab;touch-action:none;overflow:hidden}#sectionMap:active{cursor:grabbing}.pur-basemap-tiles,.pur-basemap-tile{pointer-events:none}.tile-error{display:none}
+.pur-section{cursor:crosshair;stroke:#f8f4e8;stroke-width:.48}.pur-section.no-disclosed{stroke:#758079;stroke-width:.34}
+.pur-section.section-active{stroke:#111;stroke-width:2.5}
+.section-attribution{font-size:10px;line-height:1.5;padding:5px 10px;color:#4b6058;background:#f0f1eb;text-align:left;border-top:1px solid #dce0d7}.section-attribution a{color:var(--teal);font-weight:700}
+@media(max-width:540px){.section-map-tools{gap:8px;padding:8px}.map-tool-label{min-width:120px}.section-zoom{flex:1 1 100%;justify-content:center}.section-zoom button{min-height:40px;min-width:44px}}

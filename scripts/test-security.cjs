@@ -50,3 +50,6 @@ console.log("Published static CSV formula scan passed.");
 if(fs.existsSync(path.join(repo,"data/pesticides/sections/index.json"))) {
   require("node:child_process").execFileSync("python3",[path.join(repo,"scripts/test-pur-sections.py")],{stdio:"inherit"});
 }
+if(fs.existsSync(path.join(repo,"scripts/test-pur-basemap.cjs"))) {
+  require("node:child_process").execFileSync(process.execPath,[path.join(repo,"scripts/test-pur-basemap.cjs")],{stdio:"inherit"});
+}
