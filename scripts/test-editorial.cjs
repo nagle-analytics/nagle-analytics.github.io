@@ -21,7 +21,7 @@ for(const [file,accent] of Object.entries(expected)){
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
  assert(styles.includes("assets/css/theme.css?v=20261228-palettes"),file);
- assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-palettes":"assets/css/theme.css?v=20261228-palettes"),file+" stylesheet order");
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-minimal":"assets/css/theme.css?v=20261228-palettes"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
  assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
@@ -43,3 +43,19 @@ const homeHtml=fs.readFileSync(path.join(root,"index.html"),"utf8");
 assert(homeHtml.includes('M4 10 16 3l12 7H4')&&homeHtml.includes('M3 10h17a4 4'));
 assert(home.includes('linear-gradient(100deg,#176d69'));
 console.log("Lilac illness, blue enforcement, custom well/wind icons and gradient wordmark passed.");
+
+// Marketing copy must not imply continuously refreshed data.
+for(const file of ["maps.html","viz-gallery.html"]){
+ const text=fs.readFileSync(path.join(root,file),"utf8");
+ assert(!/>[^<]*\blive\b[^<]*</i.test(text),file+" ambiguous visible live label");
+ assert(text.includes("Published data"),file);
+ assert(text.includes("publication dates vary by source"),file);
+}
+const cardIcons=[...homeHtml.matchAll(/<div class="card-icon">([^]*?)<\/div>/g)];
+assert.equal(cardIcons.length,9);
+for(const icon of cardIcons) {
+ assert(icon[1].startsWith('<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"'),"Inconsistent gallery icon");
+}
+assert(!homeHtml.includes('>Explore featured visualization<')&&!homeHtml.includes('>View gallery<'));
+assert(home.includes('linear-gradient(145deg,#faf7f0,#f6f1e9 70%,#f8f3ee)'));
+console.log("Gallery wording, all nine matching line icons and lighter homepage verified.");
