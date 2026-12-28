@@ -20,6 +20,7 @@ for(const county of fs.readdirSync(data).filter(n=>/^\d\d$/.test(n))){
     for(const mode of ["relief","topo","imagery"]){
       const tiles=B.tileGrid(projection,t,mode);
       assert(tiles.length>0&&tiles.length<=64,"Unexpected visible tile count");
+      if(mode==="relief")assert(tiles.every(x=>!x.href.includes("/tile/9/")&&x.fallback.startsWith("https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/")),"Relief coverage fallback");
       assert(tiles.every(x=>x.href.startsWith("https://basemap.nationalmap.gov/arcgis/rest/services/"+({relief:"USGSShadedReliefOnly",topo:"USGSTopo",imagery:"USGSImageryOnly"}[mode])+"/MapServer/tile/")&&Number.isFinite(x.x)&&Number.isFinite(x.y)&&x.size>0));
       assert(tiles.some(x=>x.x<=0&&x.x+x.size>=0&&x.y<=0&&x.y+x.size>=0),"Tiles do not cover viewport origin");
       assert(tiles.some(x=>x.x<=740&&x.x+x.size>=740&&x.y<=730&&x.y+x.size>=730),"Tiles do not cover viewport far corner");

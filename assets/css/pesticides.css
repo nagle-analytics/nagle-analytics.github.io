@@ -50,3 +50,5 @@
 
 /* Minimal terrain background keeps the default heatmap visually quiet. */
 .pur-basemap-tile.relief-tile{opacity:.78}
+
+.pur-basemap-tile.tile-fallback{filter:grayscale(1);opacity:.38}

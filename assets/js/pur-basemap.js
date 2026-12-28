@@ -41,7 +41,10 @@ globalThis.PurBasemap=(()=>{
   }
   function tileGrid(projection,t,mode){
     if(mode==="none")return [];
-    const z=Math.max(0,Math.min(maxTileZoom,Math.round(Math.log2(world*projection.scale()*t.k/256))));
+    const requested=Math.max(0,Math.min(maxTileZoom,Math.round(Math.log2(world*projection.scale()*t.k/256))));
+    // USGS relief currently publishes level 8 and 10 tiles in California,
+    // but level 9 returns HTTP 404. Overzoom the available level 8 cache.
+    const z=mode==="relief"&&requested===9?8:requested;
     const span=world/2**z;
     const a=projection.invert([t.invertX(0),t.invertY(0)]),b=projection.invert([t.invertX(W),t.invertY(H)]);
     const xs=Math.max(0,Math.floor((a[0]+origin)/span)),xe=Math.min(2**z-1,Math.floor((b[0]+origin)/span));
@@ -50,7 +53,7 @@ globalThis.PurBasemap=(()=>{
     const tiles=[];
     for(let y=ys;y<=ye;y++)for(let x=xs;x<=xe;x++){
       const p=projection([-origin+x*span,origin-y*span]);
-      tiles.push({mode,key:mode+":"+z+":"+x+":"+y,href:tileURL(mode,z,y,x),x:t.applyX(p[0]),y:t.applyY(p[1]),size:span*projection.scale()*t.k});
+      tiles.push({mode,key:mode+":"+z+":"+x+":"+y,href:tileURL(mode,z,y,x),fallback:mode==="relief"?tileURL("topo",z,y,x):null,x:t.applyX(p[0]),y:t.applyY(p[1]),size:span*projection.scale()*t.k});
     }
     return tiles;
   }
@@ -65,7 +68,8 @@ globalThis.PurBasemap=(()=>{
       if(disposed)return;
       const images=tileLayer.selectAll("image");
       const failed=images.filter(function(){return this.classList.contains("tile-error")}).size();
-      loading(basemap==="none"?"Basemap off.":failed?"Some basemap tiles are unavailable; section data remain visible.":"");
+      const fallback=images.filter(function(){return this.classList.contains("tile-fallback")}).size();
+      loading(basemap==="none"?"Basemap off.":failed?"Some basemap tiles are unavailable; section data remain visible.":fallback?"Missing relief tiles use muted street/terrain context.":"");
     }
     function refresh(){
       if(disposed)return;
@@ -73,7 +77,13 @@ globalThis.PurBasemap=(()=>{
       const tiles=tileGrid(projection,transform,basemap);
       const images=tileLayer.selectAll("image").data(tiles,d=>d.key).join(
         enter=>enter.append("image").attr("class",d=>"pur-basemap-tile"+(d.mode==="relief"?" relief-tile":"")).attr("href",d=>d.href).attr("preserveAspectRatio","none")
-          .on("error",function(){d3.select(this).classed("tile-error",true);tileState();})
+          .on("error",function(_,d){
+            const node=d3.select(this);
+            if(d.fallback&&!node.classed("tile-fallback")){
+              node.classed("tile-fallback",true).attr("href",d.fallback);tileState();return;
+            }
+            node.classed("tile-error",true);tileState();
+          })
           .on("load",function(){d3.select(this).classed("tile-error",false);tileState();}),
         update=>update,
         exit=>exit.remove()
