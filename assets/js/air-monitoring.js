@@ -1,7 +1,7 @@
 (() => {
 "use strict";
 const $=id=>document.getElementById(id),fmt=d3.format(","),pct=n=>n==null?"—":d3.format(".1%")(n),ppb=n=>n==null?"—":d3.format(".4~g")(n);
-const colors={nd:"#c9d3d2",trace:"#b6803d",q:"#176d69",void:"#9b6a68",nr:"#8d8f99",fum:"#176d69",op:"#6b5891"};
+const colors={nd:"#c9d3d2",trace:"#b6803d",q:"#625688",void:"#9b6a68",nr:"#8d8f99",fum:"#625688",op:"#986541"};
 const studyNames={"257":"Air Monitoring Network","309":"Long-term 1,3-D (Merced/Fresno)","336":"2024 Stanislaus seasonal fumigants","311":"2017 Kern seasonal MITC","987":"2018 Kern organophosphates","989":"2018 Fresno/Tulare organophosphates","990":"2017 Siskiyou seasonal fumigants","991":"2017 Fresno seasonal MITC","992":"Santa Barbara seasonal chloropicrin","993":"2018 Imperial organophosphates","999":"Toxic Air Contaminant monitoring"};
 let meta,expansion,geo,rows=[],downloadRows=[];
 const state={study:"257",year:2024,site:"all",chemical:"all",quality:"all",detail:"1,3-dichloropropene"};
@@ -54,7 +54,7 @@ svg.append("g").attr("class","axis").attr("transform","translate("+m.l+",0)").ca
 svg.append("g").attr("class","axis").attr("transform","translate(0,"+(H-m.b)+")").call(d3.axisBottom(x).tickFormat(v=>{const d=data.find(q=>q.year===v);return String(v).slice(-2)+(d.prelim?"*":"")+(v===2026?"†":"");}));
 svg.append("text").attr("x",m.l).attr("y",12).attr("class","axisLabel").text(p?"% of valid results":"Valid result records");
 const pick=data.find(d=>d.year===state.year);
-if(pick)svg.append("rect").attr("x",x(state.year)-3).attr("y",m.t).attr("width",x.bandwidth()+6).attr("height",H-m.b-m.t).attr("fill","#efe9d8");
+if(pick)svg.append("rect").attr("x",x(state.year)-3).attr("y",m.t).attr("width",x.bandwidth()+6).attr("height",H-m.b-m.t).attr("fill","#ebe7f2");
 for(const d of data){let low=0;const label=d.year+(d.prelim?" preliminary":"")+(d.year===2026?" partial":"")+": "+description(d)+", detected "+pct(rate(d));for(const key of keys){let height=p?(valid(d)?d[key]/valid(d):0):d[key];if(height>0)svg.append("rect").attr("x",x(d.year)).attr("width",x.bandwidth()).attr("y",y(low+height)).attr("height",Math.max(0,y(low)-y(low+height))).attr("fill",colors[key]).attr("opacity",d.prelim?.73:1);low+=height;}
 if(d.v+d.nr)svg.append("path").attr("d","M"+(x(d.year)+x.bandwidth()/2-4)+","+(H-m.b+6)+"l4,5l4,-5").attr("stroke","#9b6a68").attr("stroke-width",1.4).attr("fill","none");
 const target=svg.append("rect").attr("x",x(d.year)).attr("width",x.bandwidth()).attr("y",m.t).attr("height",H-m.b-m.t).attr("fill","transparent");makeMark(target,label,"annualRead",()=>{state.year=d.year;recalc();});}
@@ -64,7 +64,7 @@ function renderMatrix(){const svg=d3.select("#matrix");svg.selectAll("*").remove
 const byChem=d3.rollup(scope,sum,r=>r.chemical);chem.sort((a,b)=>(rate(byChem.get(b))??-1)-(rate(byChem.get(a))??-1)||a.localeCompare(b));const byCell=d3.rollup(scope,sum,r=>r.chemical,r=>r.site.code);const mode=$("matrixMode").value,cell=32,W=Math.max(820,230+78*sites.length),H=85+cell*chem.length;svg.attr("viewBox","0 0 "+W+" "+H).style("min-width",Math.min(3000,W)+"px");
 if(!scope.length){empty(svg,"No valid records match the filters",W,120);svg.attr("viewBox","0 0 "+W+" 130");return;}
 const max=mode==="coverage"?(d3.max(scope,valid)||1):1;let maxCell=mode==="coverage"?d3.max(Array.from(byCell.values()).flatMap(m=>Array.from(m.values())),valid)||1:max;
-const cscale=d3.scaleSequential(d3.interpolateRgb("#edf0e6","#176d69")).domain([0,maxCell]);const x=d3.scaleBand().domain(sites).range([208,W-12]).padding(.09);const y=d3.scaleBand().domain(chem).range([70,H-10]).padding(.08);
+const cscale=d3.scaleSequential(d3.interpolateRgb("#eee9f5","#625688")).domain([0,maxCell]);const x=d3.scaleBand().domain(sites).range([208,W-12]).padding(.09);const y=d3.scaleBand().domain(chem).range([70,H-10]).padding(.08);
 svg.append("g").selectAll("text").data(sites).join("text").attr("x",d=>x(d)+x.bandwidth()/2).attr("y",46).attr("text-anchor","middle").attr("class","axisLabel").attr("font-size","10px").text(d=>meta.sites.find(s=>s.code===d).name.length>13?meta.sites.find(s=>s.code===d).name.slice(0,12)+"…":meta.sites.find(s=>s.code===d).name);
 svg.append("g").selectAll("text").data(sites).join("text").attr("x",d=>x(d)+x.bandwidth()/2).attr("y",59).attr("text-anchor","middle").style("font-size","10px").text(d=>d);
 svg.append("g").selectAll("text").data(chem).join("text").attr("x",198).attr("y",d=>y(d)+y.bandwidth()/2+4).attr("text-anchor","end").style("font-size","11px").attr("font-weight",d=>state.chemical===d?750:400).text(d=>d);

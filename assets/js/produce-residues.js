@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const $=id=>document.getElementById(id), fields=["total","detected","none","unknown","one","two","three_plus","tolerance_eligible","tolerance_flag","nte","ot"];
 const fmt=d3.format(",d"), pct=(n,d)=>d>=10?d3.format(".1%")(n/d):"—", nfmt=n=>fmt(n||0);
-const palette={detected:"#176d69",none:"#c9d3d2",unknown:"#6b5891",one:"#86a9bf",two:"#176d69",three_plus:"#d9b67c"};
+const palette={detected:"#476c46",none:"#c9d3d2",unknown:"#6b5891",one:"#a7c1a2",two:"#476c46",three_plus:"#d9b67c"};
 const groups=["California","Other US / unspecified","Imported","Unknown"];
 const short=(s,len)=>s.length>len?s.slice(0,len-1)+"…":s;
 const display=s=>s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
@@ -47,7 +47,7 @@ function barRows(id,read,rows,opts={}){
  const frac=r.total?r.detected/r.total:0,base=opts.percent?1:r.total,positive=opts.percent?frac:r.detected;
  const desc=opts.description?opts.description(r):label+": "+nfmt(r.total)+" samples, "+nfmt(r.detected)+" positive ("+pct(r.detected,r.total)+").";
  g.append("text").attr("class","chart-label").attr("x",0).attr("y",yy+rowH*.52).attr("dominant-baseline","middle").text(short(label,Math.max(11,Math.floor(labelWidth/6.3))));
- g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",inner).attr("height",rowH-7).attr("rx",3).attr("fill","#e8ece7");
+ g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",inner).attr("height",rowH-7).attr("rx",3).attr("fill","#e7eee2");
  if(r.total){g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",x(base)).attr("height",rowH-7).attr("rx",3).attr("fill",opts.single?opts.color||palette.detected:palette.none);
  if(!opts.single){g.append("rect").attr("x",labelWidth).attr("y",yy+3).attr("width",x(positive)).attr("height",rowH-7).attr("rx",3).attr("fill",palette.detected);}}
  g.append("text").attr("x",W-2).attr("y",yy+rowH*.52).attr("text-anchor","end").attr("dominant-baseline","middle").attr("class","chart-label").text(opts.percent?pct(r.detected,r.total):nfmt(r.total));

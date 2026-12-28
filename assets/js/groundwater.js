@@ -21,7 +21,7 @@ function renderMetrics(){const d=get(state.year,state.county,state.chemical);not
 function renderMap(){const svg=d3.select('#map');svg.selectAll('*').remove();const mode=$('mapMode').value;
  const data=geo.features.map(f=>{const county=f.properties.county,d=get(state.year,county,state.chemical);return {f,county,d,v:mode==='gwpa'?(gwMap.get(county)||0):d.valid?getv(d,mode):null}});
  const vals=data.map(d=>d.v).filter(v=>v!=null), max=Math.max(1,d3.max(vals)||0);
- const color=d3.scaleSequential(d3.interpolateYlGnBu).domain([0,max]);
+ const color=d3.scaleSequential(d3.interpolateRgb("#efe9dc","#665a42")).domain([0,max]);
  const path=d3.geoPath(d3.geoConicConformal().parallels([34,40.5]).rotate([120,0]).center([0,37.25]).fitExtent([[18,10],[503,475]],geo));
  const marks=svg.selectAll('path').data(data).join('path').attr('d',d=>path(d.f)).attr('fill',d=>d.v==null?'#d8d9d3':color(d.v)).attr('stroke',d=>d.county===state.county?'#242f35':'#fcfaf5').attr('stroke-width',d=>d.county===state.county?2.8:.75).attr('aria-label',d=>d.county+', '+labels[mode]+': '+num(d.v,mode));
  marks.append('title').text(d=>d.county+': '+num(d.v,mode));
@@ -37,12 +37,12 @@ function renderTrend(){const svg=d3.select('#annual');svg.selectAll('*').remove(
  svg.append('g').attr('class','grid').attr('transform','translate('+P.l+',0)').call(d3.axisLeft(y).ticks(5).tickSize(-(W-P.l-P.r)).tickFormat(''));
  svg.append('g').attr('class','axis').attr('transform','translate('+P.l+',0)').call(d3.axisLeft(y).ticks(5).tickFormat(v=>rates?d3.format('.0f')(v)+'%':d3.format('~s')(v)));
  svg.append('g').attr('class','axis').attr('transform','translate(0,'+(H-P.b)+')').call(d3.axisBottom(x).tickSizeOuter(0)).selectAll('text').attr('transform','rotate(-32)').attr('text-anchor','end').attr('dx','-.3em').attr('dy','.4em');
- const marks=svg.selectAll('.trendBar').data(data).join('rect').attr('class','trendBar').attr('x',a=>x(a.year)).attr('width',x.bandwidth()).attr('y',a=>y(getv(a.d,m)||0)).attr('height',a=>Math.max(0,y(0)-y(getv(a.d,m)||0))).attr('fill',a=>a.year===state.year?'#176d69':'#a8c6bd').attr('stroke',a=>a.year===state.year?'#24494a':'none').attr('rx',2);
- if(!rates)svg.selectAll('.detbar').data(data).join('rect').attr('class','detbar').attr('x',a=>x(a.year)).attr('width',x.bandwidth()).attr('y',a=>y(m==='wells'?a.d.wells_detected:a.d.detected)).attr('height',a=>Math.max(0,y(0)-y(m==='wells'?a.d.wells_detected:a.d.detected))).attr('fill','#b6803d').attr('pointer-events','none');
+ const marks=svg.selectAll('.trendBar').data(data).join('rect').attr('class','trendBar').attr('x',a=>x(a.year)).attr('width',x.bandwidth()).attr('y',a=>y(getv(a.d,m)||0)).attr('height',a=>Math.max(0,y(0)-y(getv(a.d,m)||0))).attr('fill',a=>a.year===state.year?'#665a42':'#c8bda5').attr('stroke',a=>a.year===state.year?'#453c2c':'none').attr('rx',2);
+ if(!rates)svg.selectAll('.detbar').data(data).join('rect').attr('class','detbar').attr('x',a=>x(a.year)).attr('width',x.bandwidth()).attr('y',a=>y(m==='wells'?a.d.wells_detected:a.d.detected)).attr('height',a=>Math.max(0,y(0)-y(m==='wells'?a.d.wells_detected:a.d.detected))).attr('fill','#287184').attr('pointer-events','none');
  svg.selectAll('.missingTrend').data(data.filter(a=>!a.d.valid)).join('text').attr('class','missingTrend').attr('x',a=>x(a.year)+x.bandwidth()/2).attr('y',H-P.b-5).attr('text-anchor','middle').attr('font-weight',700).text('—');
  const hit=svg.selectAll('.trendHit').data(data).join('rect').attr('class','trendHit').attr('x',a=>x(a.year)).attr('width',x.bandwidth()).attr('y',P.t).attr('height',H-P.b-P.t).attr('fill','transparent').attr('aria-label',a=>a.year+' '+num(getv(a.d,m),m));
  clickFocus(hit,a=>setFilter('year',a.year),a=>note('trendRead',a.year+' · '+details(a.d)));
- legend('trendLegend',rates?[['#176d69','Selected year'],['#a8c6bd','Other years']]:[['#176d69','Selected year total'],['#a8c6bd','Other totals'],['#b6803d','Detected subset']]);
+ legend('trendLegend',rates?[['#665a42','Selected year'],['#c8bda5','Other years']]:[['#665a42','Selected year total'],['#c8bda5','Other totals'],['#287184','Detected subset']]);
  note('trendRead',state.year+' · '+details(get(state.year,state.county,state.chemical)));
 }
 function renderChem(){const svg=d3.select('#chemRank');svg.selectAll('*').remove();const mode=$('rankMode').value, data=rows.filter(d=>d.year===state.year&&d.county===state.county&&d.chemical_code!=='*').sort((a,b)=>getv(b,mode)-getv(a,mode)||name(a.chemical_code).localeCompare(name(b.chemical_code))).slice(0,15);
@@ -50,7 +50,7 @@ function renderChem(){const svg=d3.select('#chemRank');svg.selectAll('*').remove
  svg.append('g').attr('class','grid').attr('transform','translate(0,'+(H-P.b)+')').call(d3.axisBottom(x).ticks(6).tickSize(-(H-P.t-P.b)).tickFormat(''));
  svg.append('g').attr('class','axis').attr('transform','translate(0,'+(H-P.b)+')').call(d3.axisBottom(x).ticks(6).tickFormat(d3.format('~s')));
  svg.append('g').attr('class','axis').attr('transform','translate('+P.l+',0)').call(d3.axisLeft(y).tickFormat(h=>{const n=name(h);return n.length>44?n.slice(0,42)+'…':n}).tickSize(0)).selectAll('text').attr('dx','-.6em');
- const bars=svg.selectAll('.chem').data(data).join('rect').attr('class','chem').attr('x',P.l).attr('width',d=>Math.max(0,x(getv(d,mode))-P.l)).attr('y',d=>y(d.chemical_code)).attr('height',y.bandwidth()).attr('fill',d=>d.chemical_code===state.chemical?'#b6803d':'#176d69').attr('rx',2).attr('aria-label',d=>name(d.chemical_code)+': '+fmt(getv(d,mode)));
+ const bars=svg.selectAll('.chem').data(data).join('rect').attr('class','chem').attr('x',P.l).attr('width',d=>Math.max(0,x(getv(d,mode))-P.l)).attr('y',d=>y(d.chemical_code)).attr('height',y.bandwidth()).attr('fill',d=>d.chemical_code===state.chemical?'#287184':'#665a42').attr('rx',2).attr('aria-label',d=>name(d.chemical_code)+': '+fmt(getv(d,mode)));
  bars.append('title').text(d=>name(d.chemical_code)+' · '+details(d));
  const hit=svg.selectAll('.chemHit').data(data).join('rect').attr('class','chemHit').attr('x',0).attr('width',W).attr('y',d=>y(d.chemical_code)).attr('height',y.bandwidth()).attr('fill','transparent').attr('aria-label',d=>name(d.chemical_code)+': '+fmt(getv(d,mode)));
  clickFocus(hit,d=>setFilter('chemical',d.chemical_code),d=>note('chemRead',name(d.chemical_code)+' · '+details(d)));
@@ -61,7 +61,7 @@ function renderChem(){const svg=d3.select('#chemRank');svg.selectAll('*').remove
 function renderGwpa(){const svg=d3.select('#gwpa');svg.selectAll('*').remove();const types=[...new Set(meta.gwpa.map(d=>d.type))].sort(), map=d3.rollup(meta.gwpa,a=>d3.sum(a,d=>d.sections),d=>d.county,d=>d.type);
  const data=[...map].map(([c,mm])=>Object.assign({county:c,total:d3.sum(mm.values())},Object.fromEntries(mm))).sort((a,b)=>b.total-a.total).slice(0,15);
  note('gwTotal',fmt(d3.sum(meta.gwpa,d=>d.sections)));note('gwCounties',fmt(map.size));note('gwTypes',types.length);
- const W=1080,H=380,P={l:65,r:20,t:24,b:100},x=d3.scaleBand().domain(data.map(d=>d.county)).range([P.l,W-P.r]).padding(.23),y=d3.scaleLinear().domain([0,d3.max(data,d=>d.total)||1]).nice().range([H-P.b,P.t]), colors=d3.scaleOrdinal(types,['#176d69','#b6803d','#7a8eae','#b1c6c0']);
+ const W=1080,H=380,P={l:65,r:20,t:24,b:100},x=d3.scaleBand().domain(data.map(d=>d.county)).range([P.l,W-P.r]).padding(.23),y=d3.scaleLinear().domain([0,d3.max(data,d=>d.total)||1]).nice().range([H-P.b,P.t]), colors=d3.scaleOrdinal(types,['#665a42','#287184','#7a8eae','#cfb784']);
  svg.append('g').attr('class','grid').attr('transform','translate('+P.l+',0)').call(d3.axisLeft(y).ticks(5).tickSize(-(W-P.l-P.r)).tickFormat(''));
  svg.append('g').attr('class','axis').attr('transform','translate('+P.l+',0)').call(d3.axisLeft(y).ticks(5));
  svg.append('g').attr('class','axis').attr('transform','translate(0,'+(H-P.b)+')').call(d3.axisBottom(x).tickSize(0)).selectAll('text').attr('transform','rotate(-38)').attr('text-anchor','end').attr('dx','-.5em').attr('dy','.3em');

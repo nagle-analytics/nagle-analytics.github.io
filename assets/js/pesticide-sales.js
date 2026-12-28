@@ -3,7 +3,7 @@
   const el=id=>document.getElementById(id);
   if(typeof d3==="undefined"){el("error").hidden=false;return}
   const years=d3.range(2016,2027), sourceYears=d3.range(2015,2027), partial=2026, initialYear=2025;
-  const palette={normal:"#78b6ab",selected:"#176d69",partial:"#e5c78b",partialBorder:"#a9732d",missing:"#d4d4cc",rank:"#7faeaa",ingredient:"#6b5891"};
+  const palette={normal:"#cbb98e",selected:"#82602b",partial:"#e5c78b",partialBorder:"#a9732d",missing:"#d4d4cc",rank:"#bfa77b",ingredient:"#6b5891"};
   const number=new Intl.NumberFormat("en-US",{maximumFractionDigits:4}),whole=new Intl.NumberFormat("en-US",{maximumFractionDigits:0});
   const precise=n=>n===null?"Not in source":Math.abs(n)>0&&Math.abs(n)<0.0001?n.toExponential(3):number.format(n);
   const compact=n=>{
@@ -48,13 +48,13 @@
     horizontalGrid(g,y,width);
     g.append("line").attr("x1",0).attr("x2",width).attr("y1",y(0)).attr("y2",y(0)).attr("stroke","#9ea9a2");
     g.append("g").attr("class","axis").attr("transform","translate(0,"+height+")").call(d3.axisBottom(x).tickSizeOuter(0).tickFormat(y=>y===partial?"2026*":String(y)));
-    g.selectAll(".axis text").filter(d=>+d===selectedYear).attr("font-weight","700").attr("fill","#176d69");
+    g.selectAll(".axis text").filter(d=>+d===selectedYear).attr("font-weight","700").attr("fill","#82602b");
     const data=datum.filter(d=>d.value!==null);
     const bars=g.selectAll("rect.bar").data(data).join("rect").attr("class","bar")
       .attr("x",d=>x(d.year)).attr("y",d=>Math.min(y(0),y(d.value))).attr("width",x.bandwidth())
       .attr("height",d=>Math.max(1,Math.abs(y(d.value)-y(0)))).attr("rx",2)
       .attr("fill",d=>d.year===partial?palette.partial:d.year===selectedYear?palette.selected:fill)
-      .attr("stroke",d=>d.year===partial?palette.partialBorder:d.year===selectedYear?"#0e4c4b":"none")
+      .attr("stroke",d=>d.year===partial?palette.partialBorder:d.year===selectedYear?"#533d1b":"none")
       .attr("stroke-dasharray",d=>d.year===partial?"5 3":null).attr("stroke-width",d=>d.year===partial||d.year===selectedYear?1.8:0);
     const label=d=>titleYear(d.year)+": "+precise(d.value)+" pounds sold";
     bind(bars,label,onReveal,d=>changeYear(d.year));
