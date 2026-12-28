@@ -4,9 +4,9 @@ body[data-theme] {
   --page-accent: #176d69;
   --page-tint: #e4eeea;
   --page-ink: #242c31;
-  --page-paper: #f4f1e9;
-  --page-panel: #fcfaf5;
-  --page-line: #d9d7cc;
+  --page-paper: #f0e7da;
+  --page-panel: #fcf8f2;
+  --page-line: #d8cdbd;
   --page-muted: #546166;
   margin: 0;
   background: var(--page-paper);
@@ -16,12 +16,12 @@ body[data-theme] {
 body[data-theme="fumigation"] { --page-accent: #8c4e35; --page-tint: #f1e5dc; }
 body[data-theme="sales"] { --page-accent: #82602b; --page-tint: #f1ead9; }
 body[data-theme="air"] { --page-accent: #625688; --page-tint: #ebe7f2; }
-body[data-theme="water"] { --page-accent: #245e84; --page-tint: #e2edf4; }
+body[data-theme="water"] { --page-accent: #176b8b; --page-tint: #e2edf4; }
 body[data-theme="groundwater"] { --page-accent: #665a42; --page-tint: #ebe6db; }
 body[data-theme="residues"] { --page-accent: #476c46; --page-tint: #e7eee2; }
 body[data-theme="enforcement"] { --page-accent: #435f75; --page-tint: #e4ebef; }
-body[data-theme="illness"] { --page-accent: #8b4e58; --page-tint: #f2e6e8; }
-body[data-theme="home"] { --page-accent: #176d69; --page-tint: #e4eeea; }
+body[data-theme="illness"] { --page-accent: #71528e; --page-tint: #eee5f3; }
+body[data-theme="home"] { --page-accent: #34546f; --page-tint: #e6eaf0; --page-paper: #f5eadc; }
 
 body[data-theme]:not([data-theme="home"]) main#main-content {
   width: 100%; max-width: 1280px; margin: 0 auto;
@@ -102,3 +102,51 @@ body[data-theme="enforcement"] main#main-content a.back { text-decoration: none;
     animation-duration: .01ms !important; transition-duration: .01ms !important;
   }
 }
+
+/* Consistent topic accents for typography, metrics, controls and readouts.
+   Warm paper is shared; meaningful warning/partial/void encodings stay distinct. */
+body[data-theme] {
+  --paper: var(--page-paper);
+  --panel: var(--page-panel);
+  --line: var(--page-line);
+  --teal: var(--page-accent);
+  --teal2: var(--page-tint);
+}
+body[data-theme="water"][data-matrix="sediment"] {
+  --page-accent: #8c542e; --page-tint: #f1e7d9;
+  --teal: #8c542e; --teal2: #c6a784; --quant: #8c542e;
+  --nd: #dfd7ca; --trace: #ad8d65;
+}
+body[data-theme="water"]:not([data-matrix="sediment"]) {
+  --teal: #176b8b; --teal2: #9cc6d2; --quant: #176b8b;
+}
+body[data-theme="air"] { --quant: #625688; --violet: #986541; }
+body[data-theme="residues"] { --quant: #476c46; }
+body[data-theme="illness"] { --soft: #cbb9df; --gold: #4d3269; }
+body[data-theme] .site-nav {
+  background: #172a32; border-bottom: 1px solid #e8d9c54a;
+}
+body[data-theme] .site-nav .nav-inner { margin-inline: auto; }
+body[data-theme] .site-nav .nav-links a { color: #d3dde1; }
+body[data-theme] .site-nav .nav-links a:hover { color: white; }
+body[data-theme] .site-nav .nav-links a[aria-current="page"] {
+  color: var(--page-tint); text-decoration-color: var(--page-tint);
+  text-decoration-thickness: 2px; text-underline-offset: .4em;
+}
+body[data-theme] #main-content :is(.scope,.readout,.back,.county-link) { color: var(--page-accent); }
+body[data-theme] #main-content :is(.readout,.button-link) { background: var(--page-tint); }
+body[data-theme] #main-content :is(.table-scroll th,.data-panel th) { background: var(--page-tint); }
+body[data-theme] #main-content :is(.table-scroll tbody tr:nth-child(even),.data-panel tbody tr:nth-child(even)) { background: #f0f0ed; }
+body[data-theme] #main-content :is(.table-scroll tbody tr:hover,.data-panel tbody tr:hover) { background: var(--page-tint); }
+body[data-theme]:not([data-theme="pur"]) #main-content .metrics strong:not(.down) { color: var(--page-accent); }
+body[data-theme] #main-content button:not(:disabled):not(.swatch):not(.data-mark):not(.matrix-button):hover { border-color: var(--page-accent); }
+body[data-theme="enforcement"] .enforcement { --accent: var(--page-accent); --warm: #29485e; --border: #ccd5db; }
+body[data-theme="enforcement"] #main-content .context { background: var(--page-tint); border-left-color: var(--page-accent); }
+body[data-theme="enforcement"] #main-content .context p,body[data-theme="enforcement"] #main-content .context a { color: var(--page-accent); }
+body[data-theme="enforcement"] #main-content button:not(.quiet):not(:disabled) { background: var(--page-accent); color: white; }
+body[data-theme="illness"] #main-content .callout { background: var(--page-tint); color: #4d3269; border-left-color: #71528e; }
+body[data-theme="illness"] #main-content .legend .other { background: #cbb9df; }
+/* Avoid making exceptional findings look identical to ordinary results. */
+body[data-theme="residues"] #main-content .metrics > div:nth-child(4) strong,
+body[data-theme="residues"] #main-content .tolerance-grid strong { color: #986122; }
+body[data-theme="sales"] #main-content .metrics .down { color: #974a35; }

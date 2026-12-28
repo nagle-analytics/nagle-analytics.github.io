@@ -3,8 +3,14 @@
 const $ = id => document.getElementById(id);
 const fmt = d3.format(","), pct = d3.format(".1%"), signed = d3.format("+.1%");
 const metricLabels = {cases:"Associated cases",episodes:"Associated incidents",disabilityCases:"Cases with disability",hospitalCases:"Cases hospitalized",disabilityDays:"Reported disability days",hospitalDays:"Reported hospitalization days"};
-const colors = {teal:"#176d69",gold:"#b98246",muted:"#b9cec5",ink:"#243137"};
+const colors = {teal:"#71528e",gold:"#4d3269",muted:"#cbb9df",ink:"#243137"};
 let data, records, year = 2024;
+// Choose the higher-contrast label color for each lilac heatmap cell.
+function heatText(fill) {
+  const c=d3.rgb(fill),linear=v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;};
+  const l=.2126*linear(c.r)+.7152*linear(c.g)+.0722*linear(c.b);
+  return (1.05/(l+.05))>=4.5?"#fff":"#17101e";
+}
 function svg(id) { const s=d3.select("#"+id);s.selectAll("*").remove();return s; }
 function mark(sel,label,readId,fn) {
   sel.attr("tabindex",0).attr("class","mark").attr("aria-label",label).attr("role",fn?"button":"img")
@@ -34,7 +40,7 @@ function renderTrend() {
   const x=d3.scalePoint().domain(records.map(r=>r.year)).range([L+10,W-R-10]);
   const y=d3.scaleLinear().domain([0,d3.max(records,r=>r[m])*1.12]).nice().range([H-B,T]);
   axes(s,x,y,L,T,w,h,d3.axisBottom(x).tickFormat(String));
-  s.append("path").datum(records).attr("fill","#c5dbd1").attr("fill-opacity",.55).attr("d",d3.area().x(r=>x(r.year)).y0(y(0)).y1(r=>y(r[m])));
+  s.append("path").datum(records).attr("fill","#ddcdea").attr("fill-opacity",.55).attr("d",d3.area().x(r=>x(r.year)).y0(y(0)).y1(r=>y(r[m])));
   s.append("path").datum(records).attr("fill","none").attr("stroke",colors.teal).attr("stroke-width",3).attr("d",d3.line().x(r=>x(r.year)).y(r=>y(r[m])));
   s.append("line").attr("x1",x(year)).attr("x2",x(year)).attr("y1",T).attr("y2",H-B).attr("stroke",colors.gold).attr("stroke-width",1.4).attr("stroke-dasharray","4,4");
   const dots=s.selectAll(".point").data(records).join("circle").attr("class","point").attr("cx",r=>x(r.year)).attr("cy",r=>y(r[m])).attr("r",r=>r.year===year?7:5).attr("fill",r=>r.year===year?colors.gold:colors.teal).attr("stroke","#fbfaf5").attr("stroke-width",2);
@@ -70,10 +76,10 @@ function renderHeat(type) {
   const s=svg("heatmap"), labels=Object.keys(records[0][type]), W=670,H=340,L=158,R=14,T=26,B=56;
   const x=d3.scaleBand().domain(records.map(r=>r.year)).range([L,W-R]).padding(.045), y=d3.scaleBand().domain(labels).range([T,H-B]).padding(.075);
   const cells=records.flatMap(r=>labels.map(label=>({r,label,n:r[type][label],share:r[type][label]/r.cases})));
-  const maxShare=d3.max(cells,d=>d.share),col=d3.scaleSequential(d3.interpolateRgb("#e7ede6","#146b65")).domain([0,maxShare]);
+  const maxShare=d3.max(cells,d=>d.share),col=d3.scaleSequential(d3.interpolateRgb("#f0e9f5","#71528e")).domain([0,maxShare]);
   const rects=s.selectAll(".cell").data(cells).join("rect").attr("x",d=>x(d.r.year)).attr("y",d=>y(d.label)).attr("width",x.bandwidth()).attr("height",y.bandwidth()).attr("rx",2).attr("fill",d=>col(d.share)).attr("stroke",d=>d.r.year===year?colors.gold:"none").attr("stroke-width",2);
   rects.each(function(d){mark(d3.select(this),d.r.year+" • "+d.label+": "+fmt(d.n)+" of "+fmt(d.r.cases)+" cases ("+pct(d.share)+")","heatRead",()=>choose(d.r.year));});
-  s.selectAll(".numbers").data(cells).join("text").attr("x",d=>x(d.r.year)+x.bandwidth()/2).attr("y",d=>y(d.label)+y.bandwidth()/2+4).attr("text-anchor","middle").attr("fill",d=>d.share/maxShare>.57?"white":"#21353b").attr("font-size",10).attr("pointer-events","none").text(d=>d3.format(".0%")(d.share));
+  s.selectAll(".numbers").data(cells).join("text").attr("x",d=>x(d.r.year)+x.bandwidth()/2).attr("y",d=>y(d.label)+y.bandwidth()/2+4).attr("text-anchor","middle").attr("fill",d=>heatText(col(d.share))).attr("font-size",10).attr("pointer-events","none").text(d=>d3.format(".0%")(d.share));
   s.append("g").attr("class","axis").attr("transform","translate("+L+",0)").call(d3.axisLeft(y).tickSize(0)).selectAll("text").attr("dx","-4").attr("font-size",10);
   s.append("g").attr("class","axis").attr("transform","translate(0,"+(H-B)+")").call(d3.axisBottom(x).tickFormat(String).tickSize(0)).selectAll("text").attr("font-weight",d=>d===year?700:400);
   const g=s.append("g").attr("transform","translate("+L+","+(H-13)+")");

@@ -1,10 +1,10 @@
 /* Homepage shares dashboard paper and type, with animation confined to gutters. */
-body[data-theme="home"] { --home-width: 1180px; background: #fff; }
+body[data-theme="home"] { --home-width: 1280px; background: #fffdf9; }
 .home .dynamic-bg {
   position: fixed; inset: 0; width: 100%; height: 100%;
   pointer-events: none; z-index: 0;
 }
-.home .page { position: relative; z-index: 1; }
+.home .page { position: relative; z-index: 1; width: 100%; max-width: none; margin-inline: auto; }
 .home #main-content, .home footer {
   width: min(calc(100% - clamp(48px,14vw,260px)),var(--home-width));
   margin: 0 auto; box-sizing: border-box; background: var(--page-paper);
@@ -71,11 +71,11 @@ body[data-theme="home"] { --home-width: 1180px; background: #fff; }
 .home .card[href="1-3-d-fumigation.html"] { --card-accent: #8c4e35; --card-tint: #f1e5dc; }
 .home .card[href="california-pesticide-sales.html"] { --card-accent: #82602b; --card-tint: #f1ead9; }
 .home .card[href="air-monitoring.html"] { --card-accent: #625688; --card-tint: #ebe7f2; }
-.home .card[href="surface-water.html"] { --card-accent: #245e84; --card-tint: #e2edf4; }
+.home .card[href="surface-water.html"] { --card-accent: #176b8b; --card-tint: #e2edf4; }
 .home .card[href="groundwater.html"] { --card-accent: #665a42; --card-tint: #ebe6db; }
 .home .card[href="produce-residues.html"] { --card-accent: #476c46; --card-tint: #e7eee2; }
 .home .card[href="pesticide-enforcement.html"] { --card-accent: #435f75; --card-tint: #e4ebef; }
-.home .card[href="pesticide-illness.html"] { --card-accent: #8b4e58; --card-tint: #f2e6e8; }
+.home .card[href="pesticide-illness.html"] { --card-accent: #71528e; --card-tint: #eee5f3; }
 .home .about-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; }
 .home .about-panel { padding: 20px; }
 .home .about-panel p + p { margin-top: 12px; }
@@ -98,3 +98,23 @@ body[data-theme="home"] { --home-width: 1180px; background: #fff; }
   .home .hero { padding: 4px 0 24px; }
   .home section:not(.hero) { padding: 23px 0; }
 }
+
+/* Home is a warm champagne canvas with an original restrained teal-to-plum
+   wordmark gradient; the topic-specific dashboard colors remain on cards. */
+html:has(body.home),body.home { width: 100%; max-width: none; margin: 0; }
+.home #main-content { background: linear-gradient(145deg,#f6eddf,#f1e7dc 70%,#eee5e3); }
+body[data-theme="home"] #main-content .hero h1 em {
+  color: #34546f;
+  background-image: linear-gradient(100deg,#176d69 0%,#3e6682 36%,#655588 68%,#8b4e68 100%);
+  background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+@media(forced-colors:active) {
+  body[data-theme="home"] #main-content .hero h1 em {
+    background: none; color: CanvasText; -webkit-text-fill-color: CanvasText;
+  }
+}
+.home .button.primary { background: #34546f; border-color: #34546f; }
+.home .button.primary:hover { background: #243e52; }
+.home .pesticide-feature { background: #e7ecf0; border-color: #ccd6dc; }
+.home .card-icon { color: var(--card-accent); }
+.home .card-icon svg { width: 27px; height: 27px; display: block; }

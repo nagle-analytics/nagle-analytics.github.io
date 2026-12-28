@@ -33,13 +33,13 @@ function renderMap(){
  const svg=d3.select("#map");svg.selectAll("*").remove();
  const projection=d3.geoConicConformal().parallels([34,40.5]).rotate([120,0]).center([0,37.25]).fitExtent([[17,12],[496,558]],geo);
  const stats=names().map((c,i)=>({i,c,...tally(get(state.year,i))}));
- const max=d3.max(stats,d=>d.n??0)||1,scale=d3.scaleSequentialSqrt(d3.interpolateGnBu).domain([0,max]);
+ const max=d3.max(stats,d=>d.n??0)||1,scale=d3.scaleSequentialSqrt(d3.interpolateRgb("#e5edf2","#435f75")).domain([0,max]);
  const legend=$("mapLegend");legend.replaceChildren();
  [0,.25,.5,.75,1].forEach(q=>{let sp=document.createElement("span"),i=document.createElement("i");i.style.background=scale(q*max);sp.append(i,document.createTextNode(fmt(Math.round(q*max))));legend.append(sp);});
  let sp=document.createElement("span"),i=document.createElement("i");i.style.background="#dedbd1";sp.append(i,document.createTextNode("No reported rows"));legend.append(sp);
  for(const f of geo.features){
   const item=stats.find(a=>a.c===f.properties.county);if(!item)continue;
-  const path=svg.append("path").datum(f).attr("d",d3.geoPath(projection)).attr("fill",item.n==null?"#dedbd1":scale(item.n)).attr("stroke",state.county===String(item.i)?"#8b432e":"#fff").attr("stroke-width",state.county===String(item.i)?2.5:.8).attr("opacity",state.county==="all"||state.county===String(item.i)?1:.65);
+  const path=svg.append("path").datum(f).attr("d",d3.geoPath(projection)).attr("fill",item.n==null?"#dedbd1":scale(item.n)).attr("stroke",state.county===String(item.i)?"#29485e":"#fff").attr("stroke-width",state.county===String(item.i)?2.5:.8).attr("opacity",state.county==="all"||state.county===String(item.i)?1:.65);
   const l=item.c+": "+(item.n==null?"no reported rows":fmt(item.n)+" reported count")+" · "+item.slots+" / "+(months(state.year)*catCount())+" category-months";mark(path,l,"mapRead",()=>selectCounty(item.i));
  }
  $("mapRead").textContent=state.county==="all"?"All counties; dark shades indicate higher reported counts, not a violation rate.":names()[+state.county]+": "+show(stats[+state.county].n)+" reported count; select again to clear.";
@@ -48,11 +48,11 @@ function renderAnnual(){
  const svg=d3.select("#annual"),W=620,H=350,m={l:66,r:20,t:35,b:48};svg.selectAll("*").remove();
  const data=Object.keys(meta().months).map(Number).map(y=>({y,...tally(get(y,state.county)),partial:months(y)<12}));
  const x=d3.scaleBand().domain(data.map(d=>d.y)).range([m.l,W-m.r]).padding(.24),y=d3.scaleLinear().domain([0,d3.max(data,d=>d.n??0)||1]).nice().range([H-m.b,m.t]);
- const pattern=svg.append("defs").append("pattern").attr("id","partial").attr("patternUnits","userSpaceOnUse").attr("width",7).attr("height",7).attr("patternTransform","rotate(45)");pattern.append("rect").attr("width",7).attr("height",7).attr("fill","#dce9e5");pattern.append("line").attr("x2",0).attr("y2",7).attr("stroke","#1a756e").attr("stroke-width",3);
+ const pattern=svg.append("defs").append("pattern").attr("id","partial").attr("patternUnits","userSpaceOnUse").attr("width",7).attr("height",7).attr("patternTransform","rotate(45)");pattern.append("rect").attr("width",7).attr("height",7).attr("fill","#e3ebf0");pattern.append("line").attr("x2",0).attr("y2",7).attr("stroke","#435f75").attr("stroke-width",3);
  svg.append("g").attr("class","grid").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(5).tickSize(-W+m.l+m.r).tickFormat(""));
  svg.append("g").attr("class","axis").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(5).tickFormat(d3.format("~s")));
  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(H-m.b)+")").call(d3.axisBottom(x).tickFormat(v=>v+(months(v)<12?"†":"")));
- for(const d of data){const px=x(d.y),py=d.n===null?H-m.b:y(d.n);if(d.y===state.year)svg.append("rect").attr("x",px-5).attr("y",m.t).attr("height",H-m.b-m.t).attr("width",x.bandwidth()+10).attr("fill","#eae8da");if(d.n!==null)svg.append("rect").attr("x",px).attr("y",py).attr("width",x.bandwidth()).attr("height",Math.max(1,H-m.b-py)).attr("fill",d.partial?"url(#partial)":"#176d69");
+ for(const d of data){const px=x(d.y),py=d.n===null?H-m.b:y(d.n);if(d.y===state.year)svg.append("rect").attr("x",px-5).attr("y",m.t).attr("height",H-m.b-m.t).attr("width",x.bandwidth()+10).attr("fill","#e4ebef");if(d.n!==null)svg.append("rect").attr("x",px).attr("y",py).attr("width",x.bandwidth()).attr("height",Math.max(1,H-m.b-py)).attr("fill",d.partial?"url(#partial)":"#435f75");
  svg.append("text").attr("x",px+x.bandwidth()/2).attr("y",Math.max(18,py-5)).attr("text-anchor","middle").attr("font-size",11).text(d.n===null?"—":fmt(d.n));
  const t=svg.append("rect").attr("x",px).attr("y",m.t).attr("width",x.bandwidth()).attr("height",H-m.b-m.t).attr("fill","transparent");mark(t,period(d.y)+": "+show(d.n)+" counts; "+d.slots+" category-months","annualRead",()=>selectYear(d.y));}
  const a=data.find(d=>d.y===state.year);read(period(a.y)+": "+show(a.n)+" reported count · "+fmt(a.slots)+" groups present.","annualRead");
@@ -64,7 +64,7 @@ function renderCategories(){
  for(let j=0;j<ds.length;j++){const d=ds[j],py=m.t+j*line;const label=d.c.includes(" | ")?d.c.split(" | ").reverse().join(" · "):d.c;
  const display=label.length>43?label.slice(0,41)+"…":label;
  svg.append("text").attr("x",m.l-8).attr("y",py+13).attr("text-anchor","end").attr("font-size",11).text(display).append("title").text(label);
- const bar=svg.append("rect").attr("x",m.l).attr("y",py).attr("width",d.n==null?0:Math.max(1,x(d.n)-m.l)).attr("height",18).attr("rx",2).attr("fill",state.category===String(d.i)?"#b47741":"#176d69");
+ const bar=svg.append("rect").attr("x",m.l).attr("y",py).attr("width",d.n==null?0:Math.max(1,x(d.n)-m.l)).attr("height",18).attr("rx",2).attr("fill",state.category===String(d.i)?"#29485e":"#435f75");
  svg.append("text").attr("x",d.n==null?m.l+5:x(d.n)+5).attr("y",py+13).attr("font-size",11).text(show(d.n));
  const target=svg.append("rect").attr("x",0).attr("y",py).attr("width",W).attr("height",line).attr("fill","transparent");mark(target,label+": "+show(d.n)+" reported count","catRead",()=>selectCat(d.i));
  }
@@ -77,8 +77,8 @@ function renderNOI(){
  svg.append("g").attr("class","grid").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(5).tickSize(-W+m.r+m.l).tickFormat(""));
  svg.append("g").attr("class","axis").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(5));
  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(H-m.b)+")").call(d3.axisBottom(x).tickFormat(v=>v+(dataset.meta.nois.months[v]<12?"†":"")));
- svg.append("path").datum(ds).attr("d",d3.line().defined(d=>d.ratio!==null).x(d=>x(d.y)).y(d=>y(d.ratio))).attr("fill","none").attr("stroke","#176d69").attr("stroke-width",2);
- for(const d of ds){if(d.ratio==null)continue;const s=svg.append("circle").attr("cx",x(d.y)).attr("cy",y(d.ratio)).attr("r",d.y===state.year?7:5).attr("stroke","#176d69").attr("stroke-width",2).attr("fill",d.y===2025?"white":d.y===state.year?"#b47741":"#176d69");const label=period(d.y,dataset.meta.nois.months[d.y])+": "+fmt(d.pre)+" inspections / "+fmt(d.noi)+" NOI counts; "+d.ratio.toFixed(1)+" per 100; "+d.n+" matched county-months";mark(s,label,"noiRead",()=>selectYear(d.y));}
+ svg.append("path").datum(ds).attr("d",d3.line().defined(d=>d.ratio!==null).x(d=>x(d.y)).y(d=>y(d.ratio))).attr("fill","none").attr("stroke","#435f75").attr("stroke-width",2);
+ for(const d of ds){if(d.ratio==null)continue;const s=svg.append("circle").attr("cx",x(d.y)).attr("cy",y(d.ratio)).attr("r",d.y===state.year?7:5).attr("stroke","#435f75").attr("stroke-width",2).attr("fill",d.y===2025?"white":d.y===state.year?"#29485e":"#435f75");const label=period(d.y,dataset.meta.nois.months[d.y])+": "+fmt(d.pre)+" inspections / "+fmt(d.noi)+" NOI counts; "+d.ratio.toFixed(1)+" per 100; "+d.n+" matched county-months";mark(s,label,"noiRead",()=>selectYear(d.y));}
  read(a.ratio==null?"No matched positive NOI denominator for this scope.":a.ratio.toFixed(1)+" pre-application inspections per 100 reported NOIs, "+fmt(a.n)+" matched county-months († partial 2025 through September).","noiRead");
 }
 function renderState(){
@@ -87,7 +87,7 @@ function renderState(){
  svg.append("g").attr("class","grid").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(4).tickSize(-W+m.l+m.r).tickFormat(""));
  svg.append("g").attr("class","axis").attr("transform","translate("+m.l+",0)").call(d3.axisLeft(y).ticks(4));
  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(H-m.b)+")").call(d3.axisBottom(x).tickFormat(v=>v+(v===2025?"†":"")));
- for(const [yr,n] of ds){svg.append("rect").attr("x",x(yr)).attr("y",y(n)).attr("width",x.bandwidth()).attr("height",H-m.b-y(n)).attr("fill",yr===2025?"#b7d1c9":"#176d69").append("title").text(yr+": "+n);svg.append("text").attr("x",x(yr)+x.bandwidth()/2).attr("y",y(n)-4).attr("text-anchor","middle").attr("font-size",11).text(n);}
+ for(const [yr,n] of ds){svg.append("rect").attr("x",x(yr)).attr("y",y(n)).attr("width",x.bandwidth()).attr("height",H-m.b-y(n)).attr("fill",yr===2025?"#b8cbd8":"#435f75").append("title").text(yr+": "+n);svg.append("text").attr("x",x(yr)+x.bandwidth()/2).attr("y",y(n)-4).attr("text-anchor","middle").attr("font-size",11).text(n);}
  const sources=$("sources");for(const [key,s] of Object.entries(dataset.sources)){const li=document.createElement("li"),a=document.createElement("a");NagleSecurity.setSourceLink(a,s.url);a.textContent=(labels[key]||({oversight:"DPR oversight",penalties:"County civil penalties"})[key])+" (XLSX) ↗";li.append(a,document.createTextNode(" · Sheet: "+s.sheet+" · "+(s.firstMonth||s.firstDate)+" to "+(s.lastMonth||s.lastDate)+" · "+fmt(s.inputRows)+" published input rows."));sources.append(li);}
 }
 let exportRows=[];

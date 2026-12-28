@@ -1,7 +1,7 @@
 "use strict";
 (async function(){
 const el=id=>document.getElementById(id);
-const months="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "),years=[2024,2025,2026],colors={2024:"#77938a",2025:"#176d69",2026:"#a45b38"};
+const months="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "),years=[2024,2025,2026],colors={2024:"#bc9279",2025:"#8c4e35",2026:"#45697a"};
 const fmt=new Intl.NumberFormat("en-US",{maximumFractionDigits:2}),compact=x=>d3.format(".3~s")(x).replace("G","B");
 const defs={pounds_ai:{label:"Pounds active ingredient",unit:"lb AI"},adjusted_pounds:{label:"Adjusted total pounds",unit:"ATP"},records:{label:"Reported records",unit:"records"},treated_acres:{label:"Cumulative treated acres",unit:"acres"}};
 const ids=["year","period","month","region","county","crop","ffm","metric"];
@@ -43,14 +43,14 @@ function ranking(rows,key,dimension,svgId,readId){
  const m={left:dimension==="crop"?168:118,right:88,top:15,bottom:46},w=555-m.left-m.right,h=420-m.top-m.bottom,g=svg.append("g").attr("transform",`translate(${m.left},${m.top})`);
  const x=d3.scaleLinear().domain([0,d3.max(list,d=>d.value)||1]).nice().range([0,w]),y=d3.scaleBand().domain(list.map(d=>d.name)).range([0,h]).padding(.24);
  g.append("g").attr("class","axis chart-grid").attr("transform",`translate(0,${h})`).call(d3.axisBottom(x).ticks(4).tickSize(-h).tickFormat(compact));
- const bars=g.selectAll("rect").data(list).join("rect").attr("class","mark").attr("x",0).attr("y",d=>y(d.name)).attr("width",d=>Math.max(1,x(d.value))).attr("height",y.bandwidth()).attr("rx",3).attr("fill",dimension==="ffm"?"#a45b38":"#176d69");
+ const bars=g.selectAll("rect").data(list).join("rect").attr("class","mark").attr("x",0).attr("y",d=>y(d.name)).attr("width",d=>Math.max(1,x(d.value))).attr("height",y.bandwidth()).attr("rx",3).attr("fill",dimension==="ffm"?"#45697a":"#8c4e35");
  clickMarks(bars,d=>label(d.name)+": "+display(d.value,key),d=>choose(dimension,d.name));readout(bars,d=>el(readId).textContent=label(d.name)+": "+display(d.value,key));
  g.selectAll(".name").data(list).join("text").attr("class","bar-label").attr("text-anchor","end").attr("x",-8).attr("y",d=>y(d.name)+y.bandwidth()/2).attr("dy",".35em").text(d=>{const t=label(d.name);return t.length>24?t.slice(0,22)+"…":t}).append("title").text(d=>label(d.name));
  g.selectAll(".val").data(list).join("text").attr("class","bar-label").attr("x",d=>x(d.value)+5).attr("y",d=>y(d.name)+y.bandwidth()/2).attr("dy",".35em").text(d=>compact(d.value));
  chartUnit(svg,555,420,key);el(readId).textContent="Select a bar to filter "+dimension+"; "+defs[key].label+".";
 }
 function map(rows,key){
- const svg=d3.select("#map");svg.selectAll("*").remove();const vals=new Map(d3.rollups(rows,v=>total(v,key),d=>d.county)),max=d3.max(vals.values())||1,col=d3.scaleSqrt().domain([0,max]).range(["#d6e9df","#176d69"]);
+ const svg=d3.select("#map");svg.selectAll("*").remove();const vals=new Map(d3.rollups(rows,v=>total(v,key),d=>d.county)),max=d3.max(vals.values())||1,col=d3.scaleSqrt().domain([0,max]).range(["#f1e5dc","#8c4e35"]);
  el("mapMax").textContent=vals.size?display(d3.max(vals.values())??null,key):"No values";
  const d=geo.features.map(f=>({f,name:f.properties.county,value:vals.get(f.properties.county)??null}));
  const s=svg.selectAll("path").data(d).join("path").attr("d",p=>path(p.f)).attr("class","county").attr("fill",p=>p.value===null?"#d4d2c7":col(p.value)).classed("active",p=>state.county===p.name);
