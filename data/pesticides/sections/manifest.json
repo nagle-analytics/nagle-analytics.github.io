@@ -1,0 +1,5179 @@
+{
+ "geometry": {
+  "source": "https://calpip.cdpr.ca.gov/content/groundwater/shapefiles/Statewide_CA_PLSS_NAD83AlbersCA.zip",
+  "sha256": "debe7244ddfc0b962d990697ae76b7963e79f0fc33818fd572ac1be247962c9c",
+  "sections": 163807
+ },
+ "years": [
+  {
+   "year": 2014,
+   "archive_sha256": "fdc5b684ac989525ddc60ec1862d21900997ce503fb083adde04a3e6e1fde30e",
+   "counties": {
+    "01": {
+     "mappedRows": 7755,
+     "mappedPounds": 51674.514141,
+     "blankRows": 0,
+     "unmappedAgRows": 2761,
+     "unmappedAgPounds": 0.0025,
+     "agRows": 10516
+    },
+    "02": {
+     "mappedRows": 14,
+     "mappedPounds": 48.973468,
+     "blankRows": 0,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 0.0,
+     "agRows": 19
+    },
+    "03": {
+     "mappedRows": 2443,
+     "mappedPounds": 63097.965142,
+     "blankRows": 0,
+     "unmappedAgRows": 733,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3176
+    },
+    "04": {
+     "mappedRows": 31554,
+     "mappedPounds": 2503009.904465,
+     "blankRows": 1,
+     "unmappedAgRows": 12117,
+     "unmappedAgPounds": 284.032544,
+     "agRows": 43671
+    },
+    "05": {
+     "mappedRows": 843,
+     "mappedPounds": 15294.873204,
+     "blankRows": 0,
+     "unmappedAgRows": 150,
+     "unmappedAgPounds": 0.0,
+     "agRows": 993
+    },
+    "06": {
+     "mappedRows": 26304,
+     "mappedPounds": 2028227.964716,
+     "blankRows": 12,
+     "unmappedAgRows": 10594,
+     "unmappedAgPounds": 0.0,
+     "agRows": 36898
+    },
+    "07": {
+     "mappedRows": 6733,
+     "mappedPounds": 181451.205093,
+     "blankRows": 0,
+     "unmappedAgRows": 2026,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8759
+    },
+    "08": {
+     "mappedRows": 1143,
+     "mappedPounds": 24538.586654,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1143
+    },
+    "09": {
+     "mappedRows": 5054,
+     "mappedPounds": 87274.501068,
+     "blankRows": 0,
+     "unmappedAgRows": 977,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6031
+    },
+    "10": {
+     "mappedRows": 242089,
+     "mappedPounds": 28874969.641717,
+     "blankRows": 7,
+     "unmappedAgRows": 68318,
+     "unmappedAgPounds": 0.0,
+     "agRows": 310407
+    },
+    "11": {
+     "mappedRows": 22878,
+     "mappedPounds": 1698970.736466,
+     "blankRows": 0,
+     "unmappedAgRows": 9412,
+     "unmappedAgPounds": 1332.249617,
+     "agRows": 32290
+    },
+    "12": {
+     "mappedRows": 2296,
+     "mappedPounds": 8993.856321,
+     "blankRows": 0,
+     "unmappedAgRows": 155,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2451
+    },
+    "13": {
+     "mappedRows": 73937,
+     "mappedPounds": 3975872.127943,
+     "blankRows": 7,
+     "unmappedAgRows": 22945,
+     "unmappedAgPounds": 0.0,
+     "agRows": 96882
+    },
+    "14": {
+     "mappedRows": 37,
+     "mappedPounds": 1640.432716,
+     "blankRows": 0,
+     "unmappedAgRows": 10,
+     "unmappedAgPounds": 0.0,
+     "agRows": 47
+    },
+    "15": {
+     "mappedRows": 129059,
+     "mappedPounds": 22213452.481277,
+     "blankRows": 1,
+     "unmappedAgRows": 44268,
+     "unmappedAgPounds": 19.009853,
+     "agRows": 173327
+    },
+    "16": {
+     "mappedRows": 46349,
+     "mappedPounds": 6072135.595899,
+     "blankRows": 0,
+     "unmappedAgRows": 21879,
+     "unmappedAgPounds": 0.0,
+     "agRows": 68228
+    },
+    "17": {
+     "mappedRows": 8167,
+     "mappedPounds": 542928.927003,
+     "blankRows": 8,
+     "unmappedAgRows": 1345,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9512
+    },
+    "18": {
+     "mappedRows": 835,
+     "mappedPounds": 101103.445197,
+     "blankRows": 0,
+     "unmappedAgRows": 384,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1219
+    },
+    "19": {
+     "mappedRows": 12519,
+     "mappedPounds": 289859.633964,
+     "blankRows": 0,
+     "unmappedAgRows": 1091,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13610
+    },
+    "20": {
+     "mappedRows": 70652,
+     "mappedPounds": 8496672.026483,
+     "blankRows": 3,
+     "unmappedAgRows": 24987,
+     "unmappedAgPounds": 0.0,
+     "agRows": 95639
+    },
+    "21": {
+     "mappedRows": 622,
+     "mappedPounds": 10214.433371,
+     "blankRows": 0,
+     "unmappedAgRows": 4,
+     "unmappedAgPounds": 0.0,
+     "agRows": 626
+    },
+    "22": {
+     "mappedRows": 263,
+     "mappedPounds": 1072.045023,
+     "blankRows": 0,
+     "unmappedAgRows": 40,
+     "unmappedAgPounds": 0.0,
+     "agRows": 303
+    },
+    "23": {
+     "mappedRows": 9260,
+     "mappedPounds": 648269.757643,
+     "blankRows": 1,
+     "unmappedAgRows": 1336,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10596
+    },
+    "24": {
+     "mappedRows": 72926,
+     "mappedPounds": 7928742.566872,
+     "blankRows": 76,
+     "unmappedAgRows": 32345,
+     "unmappedAgPounds": 0.0,
+     "agRows": 105271
+    },
+    "25": {
+     "mappedRows": 1572,
+     "mappedPounds": 79339.802905,
+     "blankRows": 6,
+     "unmappedAgRows": 1084,
+     "unmappedAgPounds": 88.587075,
+     "agRows": 2656
+    },
+    "26": {
+     "mappedRows": 123,
+     "mappedPounds": 5275.366646,
+     "blankRows": 0,
+     "unmappedAgRows": 48,
+     "unmappedAgPounds": 0.0,
+     "agRows": 171
+    },
+    "27": {
+     "mappedRows": 429294,
+     "mappedPounds": 8286752.634544,
+     "blankRows": 2,
+     "unmappedAgRows": 90220,
+     "unmappedAgPounds": 349.553798,
+     "agRows": 519514
+    },
+    "28": {
+     "mappedRows": 44035,
+     "mappedPounds": 1253729.273785,
+     "blankRows": 0,
+     "unmappedAgRows": 14708,
+     "unmappedAgPounds": 0.0,
+     "agRows": 58743
+    },
+    "29": {
+     "mappedRows": 505,
+     "mappedPounds": 19842.648359,
+     "blankRows": 0,
+     "unmappedAgRows": 243,
+     "unmappedAgPounds": 0.0,
+     "agRows": 748
+    },
+    "30": {
+     "mappedRows": 12983,
+     "mappedPounds": 144100.736832,
+     "blankRows": 0,
+     "unmappedAgRows": 1137,
+     "unmappedAgPounds": 36.0,
+     "agRows": 14120
+    },
+    "31": {
+     "mappedRows": 4309,
+     "mappedPounds": 176123.225686,
+     "blankRows": 0,
+     "unmappedAgRows": 958,
+     "unmappedAgPounds": 0.0,
+     "agRows": 5267
+    },
+    "32": {
+     "mappedRows": 265,
+     "mappedPounds": 13885.793165,
+     "blankRows": 0,
+     "unmappedAgRows": 157,
+     "unmappedAgPounds": 0.0,
+     "agRows": 422
+    },
+    "33": {
+     "mappedRows": 53964,
+     "mappedPounds": 1520379.664726,
+     "blankRows": 0,
+     "unmappedAgRows": 18983,
+     "unmappedAgPounds": 0.0,
+     "agRows": 72947
+    },
+    "34": {
+     "mappedRows": 20623,
+     "mappedPounds": 3608715.60943,
+     "blankRows": 0,
+     "unmappedAgRows": 6766,
+     "unmappedAgPounds": 0.0,
+     "agRows": 27389
+    },
+    "35": {
+     "mappedRows": 39609,
+     "mappedPounds": 594560.480776,
+     "blankRows": 0,
+     "unmappedAgRows": 7105,
+     "unmappedAgPounds": 0.0,
+     "agRows": 46714
+    },
+    "36": {
+     "mappedRows": 9398,
+     "mappedPounds": 77439.8824,
+     "blankRows": 3,
+     "unmappedAgRows": 748,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10146
+    },
+    "37": {
+     "mappedRows": 78371,
+     "mappedPounds": 794840.892854,
+     "blankRows": 0,
+     "unmappedAgRows": 8468,
+     "unmappedAgPounds": 0.0,
+     "agRows": 86839
+    },
+    "38": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 0
+    },
+    "39": {
+     "mappedRows": 108062,
+     "mappedPounds": 10934643.614441,
+     "blankRows": 0,
+     "unmappedAgRows": 37115,
+     "unmappedAgPounds": 480.520116,
+     "agRows": 145177
+    },
+    "40": {
+     "mappedRows": 75010,
+     "mappedPounds": 2392368.569303,
+     "blankRows": 10,
+     "unmappedAgRows": 17813,
+     "unmappedAgPounds": 0.0,
+     "agRows": 92823
+    },
+    "41": {
+     "mappedRows": 6715,
+     "mappedPounds": 95726.227564,
+     "blankRows": 0,
+     "unmappedAgRows": 1057,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7772
+    },
+    "42": {
+     "mappedRows": 136292,
+     "mappedPounds": 4319121.256303,
+     "blankRows": 13,
+     "unmappedAgRows": 31267,
+     "unmappedAgPounds": 0.0,
+     "agRows": 167559
+    },
+    "43": {
+     "mappedRows": 33693,
+     "mappedPounds": 550617.467251,
+     "blankRows": 0,
+     "unmappedAgRows": 3941,
+     "unmappedAgPounds": 13026.183004,
+     "agRows": 37634
+    },
+    "44": {
+     "mappedRows": 27785,
+     "mappedPounds": 1784074.308782,
+     "blankRows": 12,
+     "unmappedAgRows": 5728,
+     "unmappedAgPounds": 0.0,
+     "agRows": 33513
+    },
+    "45": {
+     "mappedRows": 2217,
+     "mappedPounds": 152164.297918,
+     "blankRows": 6,
+     "unmappedAgRows": 934,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3151
+    },
+    "46": {
+     "mappedRows": 165,
+     "mappedPounds": 7366.52202,
+     "blankRows": 0,
+     "unmappedAgRows": 126,
+     "unmappedAgPounds": 48.081971,
+     "agRows": 291
+    },
+    "47": {
+     "mappedRows": 5897,
+     "mappedPounds": 1534810.370451,
+     "blankRows": 0,
+     "unmappedAgRows": 2068,
+     "unmappedAgPounds": 12859.803221,
+     "agRows": 7965
+    },
+    "48": {
+     "mappedRows": 17774,
+     "mappedPounds": 1033928.15874,
+     "blankRows": 0,
+     "unmappedAgRows": 7908,
+     "unmappedAgPounds": 0.0,
+     "agRows": 25682
+    },
+    "49": {
+     "mappedRows": 49513,
+     "mappedPounds": 2026827.449208,
+     "blankRows": 0,
+     "unmappedAgRows": 13684,
+     "unmappedAgPounds": 1811.026932,
+     "agRows": 63197
+    },
+    "50": {
+     "mappedRows": 116724,
+     "mappedPounds": 5898215.204914,
+     "blankRows": 1,
+     "unmappedAgRows": 33926,
+     "unmappedAgPounds": 0.0,
+     "agRows": 150650
+    },
+    "51": {
+     "mappedRows": 26030,
+     "mappedPounds": 2581675.113321,
+     "blankRows": 42,
+     "unmappedAgRows": 9306,
+     "unmappedAgPounds": 0.0,
+     "agRows": 35336
+    },
+    "52": {
+     "mappedRows": 13783,
+     "mappedPounds": 627117.739504,
+     "blankRows": 0,
+     "unmappedAgRows": 7867,
+     "unmappedAgPounds": 0.0,
+     "agRows": 21650
+    },
+    "53": {
+     "mappedRows": 472,
+     "mappedPounds": 7353.927495,
+     "blankRows": 0,
+     "unmappedAgRows": 203,
+     "unmappedAgPounds": 0.0,
+     "agRows": 675
+    },
+    "54": {
+     "mappedRows": 180763,
+     "mappedPounds": 11286569.608201,
+     "blankRows": 0,
+     "unmappedAgRows": 59523,
+     "unmappedAgPounds": 0.0,
+     "agRows": 240286
+    },
+    "55": {
+     "mappedRows": 795,
+     "mappedPounds": 17377.019572,
+     "blankRows": 0,
+     "unmappedAgRows": 243,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1038
+    },
+    "56": {
+     "mappedRows": 107940,
+     "mappedPounds": 5902631.392289,
+     "blankRows": 58,
+     "unmappedAgRows": 22191,
+     "unmappedAgPounds": 0.0,
+     "agRows": 130131
+    },
+    "57": {
+     "mappedRows": 26203,
+     "mappedPounds": 3050334.907367,
+     "blankRows": 0,
+     "unmappedAgRows": 10198,
+     "unmappedAgPounds": 424.751804,
+     "agRows": 36401
+    },
+    "58": {
+     "mappedRows": 9551,
+     "mappedPounds": 862078.263653,
+     "blankRows": 0,
+     "unmappedAgRows": 2877,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12428
+    }
+   }
+  },
+  {
+   "year": 2015,
+   "archive_sha256": "10ac32bd21e2e295f80dfe3af31942e6b1909e82922b06b33c26e1be721aac65",
+   "counties": {
+    "01": {
+     "mappedRows": 9079,
+     "mappedPounds": 82659.983742,
+     "blankRows": 1,
+     "unmappedAgRows": 3340,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12419
+    },
+    "02": {
+     "mappedRows": 11,
+     "mappedPounds": 51.863567,
+     "blankRows": 0,
+     "unmappedAgRows": 3,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14
+    },
+    "03": {
+     "mappedRows": 2604,
+     "mappedPounds": 80301.668313,
+     "blankRows": 0,
+     "unmappedAgRows": 823,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3427
+    },
+    "04": {
+     "mappedRows": 35057,
+     "mappedPounds": 2693911.88701,
+     "blankRows": 2,
+     "unmappedAgRows": 12942,
+     "unmappedAgPounds": 824.713812,
+     "agRows": 47999
+    },
+    "05": {
+     "mappedRows": 1123,
+     "mappedPounds": 26051.756067,
+     "blankRows": 0,
+     "unmappedAgRows": 353,
+     "unmappedAgPounds": 63.98984,
+     "agRows": 1476
+    },
+    "06": {
+     "mappedRows": 29912,
+     "mappedPounds": 2049967.111936,
+     "blankRows": 1,
+     "unmappedAgRows": 11716,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41628
+    },
+    "07": {
+     "mappedRows": 6845,
+     "mappedPounds": 234447.929502,
+     "blankRows": 1,
+     "unmappedAgRows": 2277,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9122
+    },
+    "08": {
+     "mappedRows": 2642,
+     "mappedPounds": 134173.282946,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2642
+    },
+    "09": {
+     "mappedRows": 5269,
+     "mappedPounds": 85329.108021,
+     "blankRows": 0,
+     "unmappedAgRows": 1139,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6408
+    },
+    "10": {
+     "mappedRows": 255448,
+     "mappedPounds": 34194750.521534,
+     "blankRows": 38,
+     "unmappedAgRows": 74098,
+     "unmappedAgPounds": 78.427415,
+     "agRows": 329546
+    },
+    "11": {
+     "mappedRows": 25456,
+     "mappedPounds": 1782316.030166,
+     "blankRows": 3,
+     "unmappedAgRows": 10088,
+     "unmappedAgPounds": 2035.683516,
+     "agRows": 35544
+    },
+    "12": {
+     "mappedRows": 2672,
+     "mappedPounds": 15622.545522,
+     "blankRows": 0,
+     "unmappedAgRows": 295,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2967
+    },
+    "13": {
+     "mappedRows": 75342,
+     "mappedPounds": 4003723.816173,
+     "blankRows": 3,
+     "unmappedAgRows": 21654,
+     "unmappedAgPounds": 0.0,
+     "agRows": 96996
+    },
+    "14": {
+     "mappedRows": 86,
+     "mappedPounds": 4331.529343,
+     "blankRows": 0,
+     "unmappedAgRows": 37,
+     "unmappedAgPounds": 0.0,
+     "agRows": 123
+    },
+    "15": {
+     "mappedRows": 139343,
+     "mappedPounds": 27331108.072554,
+     "blankRows": 6,
+     "unmappedAgRows": 47326,
+     "unmappedAgPounds": 999.78103,
+     "agRows": 186669
+    },
+    "16": {
+     "mappedRows": 49806,
+     "mappedPounds": 6004711.104404,
+     "blankRows": 21,
+     "unmappedAgRows": 23644,
+     "unmappedAgPounds": 0.0,
+     "agRows": 73450
+    },
+    "17": {
+     "mappedRows": 9752,
+     "mappedPounds": 690605.114187,
+     "blankRows": 7,
+     "unmappedAgRows": 2050,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11802
+    },
+    "18": {
+     "mappedRows": 757,
+     "mappedPounds": 36184.491877,
+     "blankRows": 0,
+     "unmappedAgRows": 487,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1244
+    },
+    "19": {
+     "mappedRows": 11563,
+     "mappedPounds": 643205.412067,
+     "blankRows": 0,
+     "unmappedAgRows": 1158,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12721
+    },
+    "20": {
+     "mappedRows": 72334,
+     "mappedPounds": 10043776.698953,
+     "blankRows": 17,
+     "unmappedAgRows": 25534,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97868
+    },
+    "21": {
+     "mappedRows": 605,
+     "mappedPounds": 9898.933578,
+     "blankRows": 0,
+     "unmappedAgRows": 9,
+     "unmappedAgPounds": 0.0,
+     "agRows": 614
+    },
+    "22": {
+     "mappedRows": 239,
+     "mappedPounds": 858.335539,
+     "blankRows": 0,
+     "unmappedAgRows": 27,
+     "unmappedAgPounds": 0.0,
+     "agRows": 266
+    },
+    "23": {
+     "mappedRows": 10351,
+     "mappedPounds": 835738.408359,
+     "blankRows": 1,
+     "unmappedAgRows": 1606,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11957
+    },
+    "24": {
+     "mappedRows": 75597,
+     "mappedPounds": 8979366.456361,
+     "blankRows": 3,
+     "unmappedAgRows": 31992,
+     "unmappedAgPounds": 0.0,
+     "agRows": 107589
+    },
+    "25": {
+     "mappedRows": 1881,
+     "mappedPounds": 151133.564751,
+     "blankRows": 0,
+     "unmappedAgRows": 1453,
+     "unmappedAgPounds": 68.285152,
+     "agRows": 3334
+    },
+    "26": {
+     "mappedRows": 93,
+     "mappedPounds": 3638.865536,
+     "blankRows": 0,
+     "unmappedAgRows": 85,
+     "unmappedAgPounds": 31.537838,
+     "agRows": 178
+    },
+    "27": {
+     "mappedRows": 434526,
+     "mappedPounds": 7740614.313888,
+     "blankRows": 33,
+     "unmappedAgRows": 88120,
+     "unmappedAgPounds": 257.176628,
+     "agRows": 522646
+    },
+    "28": {
+     "mappedRows": 44918,
+     "mappedPounds": 1440098.46323,
+     "blankRows": 0,
+     "unmappedAgRows": 17435,
+     "unmappedAgPounds": 0.0,
+     "agRows": 62353
+    },
+    "29": {
+     "mappedRows": 558,
+     "mappedPounds": 15400.903237,
+     "blankRows": 0,
+     "unmappedAgRows": 226,
+     "unmappedAgPounds": 0.0,
+     "agRows": 784
+    },
+    "30": {
+     "mappedRows": 12092,
+     "mappedPounds": 149919.338624,
+     "blankRows": 1,
+     "unmappedAgRows": 1565,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13657
+    },
+    "31": {
+     "mappedRows": 4327,
+     "mappedPounds": 219199.728409,
+     "blankRows": 0,
+     "unmappedAgRows": 1146,
+     "unmappedAgPounds": 0.006883,
+     "agRows": 5473
+    },
+    "32": {
+     "mappedRows": 214,
+     "mappedPounds": 9979.810826,
+     "blankRows": 0,
+     "unmappedAgRows": 123,
+     "unmappedAgPounds": 0.136633,
+     "agRows": 337
+    },
+    "33": {
+     "mappedRows": 52113,
+     "mappedPounds": 1853453.567217,
+     "blankRows": 40,
+     "unmappedAgRows": 17155,
+     "unmappedAgPounds": 0.0,
+     "agRows": 69268
+    },
+    "34": {
+     "mappedRows": 24482,
+     "mappedPounds": 4315722.308693,
+     "blankRows": 2,
+     "unmappedAgRows": 7686,
+     "unmappedAgPounds": 0.0,
+     "agRows": 32168
+    },
+    "35": {
+     "mappedRows": 39978,
+     "mappedPounds": 525851.686992,
+     "blankRows": 1,
+     "unmappedAgRows": 8302,
+     "unmappedAgPounds": 0.0,
+     "agRows": 48280
+    },
+    "36": {
+     "mappedRows": 10338,
+     "mappedPounds": 68230.216196,
+     "blankRows": 0,
+     "unmappedAgRows": 549,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10887
+    },
+    "37": {
+     "mappedRows": 82959,
+     "mappedPounds": 563320.216008,
+     "blankRows": 5,
+     "unmappedAgRows": 9932,
+     "unmappedAgPounds": 0.0,
+     "agRows": 92891
+    },
+    "38": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 0
+    },
+    "39": {
+     "mappedRows": 112898,
+     "mappedPounds": 11585913.478386,
+     "blankRows": 12,
+     "unmappedAgRows": 39271,
+     "unmappedAgPounds": 910.851356,
+     "agRows": 152169
+    },
+    "40": {
+     "mappedRows": 81346,
+     "mappedPounds": 2556779.359993,
+     "blankRows": 2,
+     "unmappedAgRows": 20542,
+     "unmappedAgPounds": 0.0,
+     "agRows": 101888
+    },
+    "41": {
+     "mappedRows": 7666,
+     "mappedPounds": 92560.798812,
+     "blankRows": 3,
+     "unmappedAgRows": 1015,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8681
+    },
+    "42": {
+     "mappedRows": 141688,
+     "mappedPounds": 4452216.258272,
+     "blankRows": 5,
+     "unmappedAgRows": 33422,
+     "unmappedAgPounds": 0.0,
+     "agRows": 175110
+    },
+    "43": {
+     "mappedRows": 33197,
+     "mappedPounds": 517274.084911,
+     "blankRows": 1,
+     "unmappedAgRows": 4768,
+     "unmappedAgPounds": 4897.68823,
+     "agRows": 37965
+    },
+    "44": {
+     "mappedRows": 38503,
+     "mappedPounds": 1684162.278943,
+     "blankRows": 5,
+     "unmappedAgRows": 8344,
+     "unmappedAgPounds": 0.0,
+     "agRows": 46847
+    },
+    "45": {
+     "mappedRows": 2518,
+     "mappedPounds": 207965.427776,
+     "blankRows": 0,
+     "unmappedAgRows": 964,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3482
+    },
+    "46": {
+     "mappedRows": 93,
+     "mappedPounds": 3884.647454,
+     "blankRows": 0,
+     "unmappedAgRows": 69,
+     "unmappedAgPounds": 0.0,
+     "agRows": 162
+    },
+    "47": {
+     "mappedRows": 5697,
+     "mappedPounds": 1369174.558148,
+     "blankRows": 0,
+     "unmappedAgRows": 2136,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7833
+    },
+    "48": {
+     "mappedRows": 19255,
+     "mappedPounds": 1150839.417754,
+     "blankRows": 2,
+     "unmappedAgRows": 8135,
+     "unmappedAgPounds": 0.0,
+     "agRows": 27390
+    },
+    "49": {
+     "mappedRows": 59710,
+     "mappedPounds": 2552056.277398,
+     "blankRows": 0,
+     "unmappedAgRows": 17976,
+     "unmappedAgPounds": 0.0,
+     "agRows": 77686
+    },
+    "50": {
+     "mappedRows": 134235,
+     "mappedPounds": 6692582.341277,
+     "blankRows": 0,
+     "unmappedAgRows": 40353,
+     "unmappedAgPounds": 0.0,
+     "agRows": 174588
+    },
+    "51": {
+     "mappedRows": 30162,
+     "mappedPounds": 2692735.117855,
+     "blankRows": 10,
+     "unmappedAgRows": 10349,
+     "unmappedAgPounds": 0.0,
+     "agRows": 40511
+    },
+    "52": {
+     "mappedRows": 15624,
+     "mappedPounds": 694018.572607,
+     "blankRows": 0,
+     "unmappedAgRows": 7716,
+     "unmappedAgPounds": 0.0,
+     "agRows": 23340
+    },
+    "53": {
+     "mappedRows": 175,
+     "mappedPounds": 2514.389439,
+     "blankRows": 1,
+     "unmappedAgRows": 41,
+     "unmappedAgPounds": 0.0,
+     "agRows": 216
+    },
+    "54": {
+     "mappedRows": 195581,
+     "mappedPounds": 13191334.815367,
+     "blankRows": 0,
+     "unmappedAgRows": 64660,
+     "unmappedAgPounds": 0.0,
+     "agRows": 260241
+    },
+    "55": {
+     "mappedRows": 692,
+     "mappedPounds": 20019.535128,
+     "blankRows": 0,
+     "unmappedAgRows": 225,
+     "unmappedAgPounds": 0.0,
+     "agRows": 917
+    },
+    "56": {
+     "mappedRows": 113747,
+     "mappedPounds": 6470562.477982,
+     "blankRows": 38,
+     "unmappedAgRows": 24435,
+     "unmappedAgPounds": 0.0,
+     "agRows": 138182
+    },
+    "57": {
+     "mappedRows": 32055,
+     "mappedPounds": 3708309.387353,
+     "blankRows": 0,
+     "unmappedAgRows": 11222,
+     "unmappedAgPounds": 189.808809,
+     "agRows": 43277
+    },
+    "58": {
+     "mappedRows": 11165,
+     "mappedPounds": 1410261.984822,
+     "blankRows": 0,
+     "unmappedAgRows": 3537,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14702
+    }
+   }
+  },
+  {
+   "year": 2016,
+   "archive_sha256": "51f76cecd77170adb5f9d6cfb74cac81576878ed25c7333f0f5f43e5ecf199d6",
+   "counties": {
+    "01": {
+     "mappedRows": 9498,
+     "mappedPounds": 97035.234931,
+     "blankRows": 0,
+     "unmappedAgRows": 3630,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13128
+    },
+    "02": {
+     "mappedRows": 10,
+     "mappedPounds": 24.299062,
+     "blankRows": 0,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 0.0,
+     "agRows": 15
+    },
+    "03": {
+     "mappedRows": 2607,
+     "mappedPounds": 66927.039159,
+     "blankRows": 0,
+     "unmappedAgRows": 747,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3354
+    },
+    "04": {
+     "mappedRows": 33942,
+     "mappedPounds": 2661414.073177,
+     "blankRows": 1,
+     "unmappedAgRows": 12752,
+     "unmappedAgPounds": 223.580138,
+     "agRows": 46694
+    },
+    "05": {
+     "mappedRows": 1122,
+     "mappedPounds": 23192.709422,
+     "blankRows": 0,
+     "unmappedAgRows": 279,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1401
+    },
+    "06": {
+     "mappedRows": 32730,
+     "mappedPounds": 2566940.896346,
+     "blankRows": 1,
+     "unmappedAgRows": 12632,
+     "unmappedAgPounds": 0.0,
+     "agRows": 45362
+    },
+    "07": {
+     "mappedRows": 8682,
+     "mappedPounds": 295731.86092,
+     "blankRows": 0,
+     "unmappedAgRows": 2904,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11586
+    },
+    "08": {
+     "mappedRows": 3395,
+     "mappedPounds": 193976.485291,
+     "blankRows": 0,
+     "unmappedAgRows": 23,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3418
+    },
+    "09": {
+     "mappedRows": 5290,
+     "mappedPounds": 113870.785239,
+     "blankRows": 33,
+     "unmappedAgRows": 1349,
+     "unmappedAgPounds": 66.735161,
+     "agRows": 6639
+    },
+    "10": {
+     "mappedRows": 268582,
+     "mappedPounds": 31624266.039724,
+     "blankRows": 20,
+     "unmappedAgRows": 80836,
+     "unmappedAgPounds": 0.0,
+     "agRows": 349418
+    },
+    "11": {
+     "mappedRows": 29186,
+     "mappedPounds": 1817779.306157,
+     "blankRows": 7,
+     "unmappedAgRows": 11427,
+     "unmappedAgPounds": 1872.894359,
+     "agRows": 40613
+    },
+    "12": {
+     "mappedRows": 2653,
+     "mappedPounds": 13371.186647,
+     "blankRows": 0,
+     "unmappedAgRows": 221,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2874
+    },
+    "13": {
+     "mappedRows": 82858,
+     "mappedPounds": 4083823.479121,
+     "blankRows": 1,
+     "unmappedAgRows": 23431,
+     "unmappedAgPounds": 0.0,
+     "agRows": 106289
+    },
+    "14": {
+     "mappedRows": 66,
+     "mappedPounds": 3238.229139,
+     "blankRows": 0,
+     "unmappedAgRows": 23,
+     "unmappedAgPounds": 0.0,
+     "agRows": 89
+    },
+    "15": {
+     "mappedRows": 141690,
+     "mappedPounds": 23972115.89003,
+     "blankRows": 8,
+     "unmappedAgRows": 49911,
+     "unmappedAgPounds": 54.002761,
+     "agRows": 191601
+    },
+    "16": {
+     "mappedRows": 53583,
+     "mappedPounds": 6207165.538688,
+     "blankRows": 0,
+     "unmappedAgRows": 26978,
+     "unmappedAgPounds": 0.0,
+     "agRows": 80561
+    },
+    "17": {
+     "mappedRows": 11013,
+     "mappedPounds": 663540.445999,
+     "blankRows": 14,
+     "unmappedAgRows": 2439,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13452
+    },
+    "18": {
+     "mappedRows": 863,
+     "mappedPounds": 80557.34986,
+     "blankRows": 0,
+     "unmappedAgRows": 464,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1327
+    },
+    "19": {
+     "mappedRows": 10591,
+     "mappedPounds": 666116.634461,
+     "blankRows": 0,
+     "unmappedAgRows": 845,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11436
+    },
+    "20": {
+     "mappedRows": 72295,
+     "mappedPounds": 10001962.159255,
+     "blankRows": 1,
+     "unmappedAgRows": 26661,
+     "unmappedAgPounds": 0.0,
+     "agRows": 98956
+    },
+    "21": {
+     "mappedRows": 640,
+     "mappedPounds": 12075.684257,
+     "blankRows": 0,
+     "unmappedAgRows": 15,
+     "unmappedAgPounds": 0.0,
+     "agRows": 655
+    },
+    "22": {
+     "mappedRows": 205,
+     "mappedPounds": 468.610668,
+     "blankRows": 0,
+     "unmappedAgRows": 25,
+     "unmappedAgPounds": 0.0,
+     "agRows": 230
+    },
+    "23": {
+     "mappedRows": 10602,
+     "mappedPounds": 757464.050845,
+     "blankRows": 0,
+     "unmappedAgRows": 1789,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12391
+    },
+    "24": {
+     "mappedRows": 81861,
+     "mappedPounds": 8881623.013601,
+     "blankRows": 22,
+     "unmappedAgRows": 35352,
+     "unmappedAgPounds": 0.0,
+     "agRows": 117213
+    },
+    "25": {
+     "mappedRows": 1772,
+     "mappedPounds": 82207.512712,
+     "blankRows": 3,
+     "unmappedAgRows": 1105,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2877
+    },
+    "26": {
+     "mappedRows": 121,
+     "mappedPounds": 3077.432731,
+     "blankRows": 0,
+     "unmappedAgRows": 71,
+     "unmappedAgPounds": 0.0,
+     "agRows": 192
+    },
+    "27": {
+     "mappedRows": 453376,
+     "mappedPounds": 8074414.858771,
+     "blankRows": 71,
+     "unmappedAgRows": 106495,
+     "unmappedAgPounds": 565.794407,
+     "agRows": 559871
+    },
+    "28": {
+     "mappedRows": 45725,
+     "mappedPounds": 1169672.980044,
+     "blankRows": 2,
+     "unmappedAgRows": 17121,
+     "unmappedAgPounds": 0.0,
+     "agRows": 62846
+    },
+    "29": {
+     "mappedRows": 457,
+     "mappedPounds": 9441.204476,
+     "blankRows": 0,
+     "unmappedAgRows": 147,
+     "unmappedAgPounds": 0.0,
+     "agRows": 604
+    },
+    "30": {
+     "mappedRows": 10675,
+     "mappedPounds": 189215.383006,
+     "blankRows": 0,
+     "unmappedAgRows": 1461,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12136
+    },
+    "31": {
+     "mappedRows": 3862,
+     "mappedPounds": 220681.222501,
+     "blankRows": 0,
+     "unmappedAgRows": 1214,
+     "unmappedAgPounds": 1.5875,
+     "agRows": 5076
+    },
+    "32": {
+     "mappedRows": 288,
+     "mappedPounds": 14877.123596,
+     "blankRows": 0,
+     "unmappedAgRows": 181,
+     "unmappedAgPounds": 0.0,
+     "agRows": 469
+    },
+    "33": {
+     "mappedRows": 49782,
+     "mappedPounds": 1787691.615032,
+     "blankRows": 0,
+     "unmappedAgRows": 15872,
+     "unmappedAgPounds": 0.0,
+     "agRows": 65654
+    },
+    "34": {
+     "mappedRows": 24495,
+     "mappedPounds": 3901964.141469,
+     "blankRows": 0,
+     "unmappedAgRows": 7396,
+     "unmappedAgPounds": 0.0,
+     "agRows": 31891
+    },
+    "35": {
+     "mappedRows": 40588,
+     "mappedPounds": 567712.089012,
+     "blankRows": 4,
+     "unmappedAgRows": 12494,
+     "unmappedAgPounds": 0.0,
+     "agRows": 53082
+    },
+    "36": {
+     "mappedRows": 10363,
+     "mappedPounds": 62458.535643,
+     "blankRows": 0,
+     "unmappedAgRows": 695,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11058
+    },
+    "37": {
+     "mappedRows": 82835,
+     "mappedPounds": 543300.042314,
+     "blankRows": 0,
+     "unmappedAgRows": 10826,
+     "unmappedAgPounds": 0.0,
+     "agRows": 93661
+    },
+    "38": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 0
+    },
+    "39": {
+     "mappedRows": 118745,
+     "mappedPounds": 11141919.75927,
+     "blankRows": 12,
+     "unmappedAgRows": 41852,
+     "unmappedAgPounds": 1201.355675,
+     "agRows": 160597
+    },
+    "40": {
+     "mappedRows": 72915,
+     "mappedPounds": 2642558.685589,
+     "blankRows": 16,
+     "unmappedAgRows": 18301,
+     "unmappedAgPounds": 0.0,
+     "agRows": 91216
+    },
+    "41": {
+     "mappedRows": 7336,
+     "mappedPounds": 92372.894332,
+     "blankRows": 0,
+     "unmappedAgRows": 808,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8144
+    },
+    "42": {
+     "mappedRows": 143102,
+     "mappedPounds": 4993690.002986,
+     "blankRows": 5,
+     "unmappedAgRows": 34189,
+     "unmappedAgPounds": 0.0,
+     "agRows": 177291
+    },
+    "43": {
+     "mappedRows": 32936,
+     "mappedPounds": 524003.180033,
+     "blankRows": 1,
+     "unmappedAgRows": 6632,
+     "unmappedAgPounds": 2731.631114,
+     "agRows": 39568
+    },
+    "44": {
+     "mappedRows": 33585,
+     "mappedPounds": 1409767.054329,
+     "blankRows": 0,
+     "unmappedAgRows": 7204,
+     "unmappedAgPounds": 0.0,
+     "agRows": 40789
+    },
+    "45": {
+     "mappedRows": 2917,
+     "mappedPounds": 230407.235657,
+     "blankRows": 0,
+     "unmappedAgRows": 1179,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4096
+    },
+    "46": {
+     "mappedRows": 127,
+     "mappedPounds": 2052.212528,
+     "blankRows": 0,
+     "unmappedAgRows": 74,
+     "unmappedAgPounds": 0.0,
+     "agRows": 201
+    },
+    "47": {
+     "mappedRows": 5559,
+     "mappedPounds": 1403413.685839,
+     "blankRows": 0,
+     "unmappedAgRows": 2083,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7642
+    },
+    "48": {
+     "mappedRows": 20663,
+     "mappedPounds": 1002552.875725,
+     "blankRows": 0,
+     "unmappedAgRows": 9947,
+     "unmappedAgPounds": 0.0,
+     "agRows": 30610
+    },
+    "49": {
+     "mappedRows": 58890,
+     "mappedPounds": 2266494.075122,
+     "blankRows": 2,
+     "unmappedAgRows": 17936,
+     "unmappedAgPounds": 0.0,
+     "agRows": 76826
+    },
+    "50": {
+     "mappedRows": 129484,
+     "mappedPounds": 6457718.594625,
+     "blankRows": 48,
+     "unmappedAgRows": 44793,
+     "unmappedAgPounds": 0.0,
+     "agRows": 174277
+    },
+    "51": {
+     "mappedRows": 31658,
+     "mappedPounds": 2885203.8322,
+     "blankRows": 2,
+     "unmappedAgRows": 10441,
+     "unmappedAgPounds": 0.0,
+     "agRows": 42099
+    },
+    "52": {
+     "mappedRows": 17424,
+     "mappedPounds": 789774.365662,
+     "blankRows": 1,
+     "unmappedAgRows": 9055,
+     "unmappedAgPounds": 0.0,
+     "agRows": 26479
+    },
+    "53": {
+     "mappedRows": 519,
+     "mappedPounds": 11118.554059,
+     "blankRows": 0,
+     "unmappedAgRows": 148,
+     "unmappedAgPounds": 0.0,
+     "agRows": 667
+    },
+    "54": {
+     "mappedRows": 214751,
+     "mappedPounds": 13866468.427962,
+     "blankRows": 16,
+     "unmappedAgRows": 68156,
+     "unmappedAgPounds": 0.0,
+     "agRows": 282907
+    },
+    "55": {
+     "mappedRows": 712,
+     "mappedPounds": 22263.342627,
+     "blankRows": 0,
+     "unmappedAgRows": 373,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1085
+    },
+    "56": {
+     "mappedRows": 114562,
+     "mappedPounds": 5812200.170576,
+     "blankRows": 7,
+     "unmappedAgRows": 24419,
+     "unmappedAgPounds": 0.0,
+     "agRows": 138981
+    },
+    "57": {
+     "mappedRows": 32384,
+     "mappedPounds": 4017855.325262,
+     "blankRows": 0,
+     "unmappedAgRows": 12263,
+     "unmappedAgPounds": 0.0,
+     "agRows": 44647
+    },
+    "58": {
+     "mappedRows": 10605,
+     "mappedPounds": 1086392.985398,
+     "blankRows": 0,
+     "unmappedAgRows": 3084,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13689
+    }
+   }
+  },
+  {
+   "year": 2017,
+   "archive_sha256": "53db65d359da8b826cd5b460333b547c160d2e7f9175f410c3d76c1390addd7b",
+   "counties": {
+    "01": {
+     "mappedRows": 9640,
+     "mappedPounds": 118025.314268,
+     "blankRows": 0,
+     "unmappedAgRows": 1429,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11069
+    },
+    "02": {
+     "mappedRows": 8,
+     "mappedPounds": 18.60052,
+     "blankRows": 0,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13
+    },
+    "03": {
+     "mappedRows": 2468,
+     "mappedPounds": 83081.445809,
+     "blankRows": 0,
+     "unmappedAgRows": 768,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3236
+    },
+    "04": {
+     "mappedRows": 37008,
+     "mappedPounds": 2625781.973695,
+     "blankRows": 4,
+     "unmappedAgRows": 13934,
+     "unmappedAgPounds": 1042.637276,
+     "agRows": 50942
+    },
+    "05": {
+     "mappedRows": 1176,
+     "mappedPounds": 22647.864235,
+     "blankRows": 0,
+     "unmappedAgRows": 235,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1411
+    },
+    "06": {
+     "mappedRows": 31548,
+     "mappedPounds": 2197452.544649,
+     "blankRows": 1,
+     "unmappedAgRows": 9766,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41314
+    },
+    "07": {
+     "mappedRows": 7993,
+     "mappedPounds": 205879.127874,
+     "blankRows": 0,
+     "unmappedAgRows": 2457,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10450
+    },
+    "08": {
+     "mappedRows": 3109,
+     "mappedPounds": 229157.040749,
+     "blankRows": 0,
+     "unmappedAgRows": 38,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3147
+    },
+    "09": {
+     "mappedRows": 4585,
+     "mappedPounds": 89012.582264,
+     "blankRows": 24,
+     "unmappedAgRows": 1189,
+     "unmappedAgPounds": 0.0,
+     "agRows": 5774
+    },
+    "10": {
+     "mappedRows": 268679,
+     "mappedPounds": 28339161.745043,
+     "blankRows": 32,
+     "unmappedAgRows": 85169,
+     "unmappedAgPounds": 0.0,
+     "agRows": 353848
+    },
+    "11": {
+     "mappedRows": 31454,
+     "mappedPounds": 1997874.56903,
+     "blankRows": 2,
+     "unmappedAgRows": 12206,
+     "unmappedAgPounds": 2127.442752,
+     "agRows": 43660
+    },
+    "12": {
+     "mappedRows": 2484,
+     "mappedPounds": 13711.582816,
+     "blankRows": 0,
+     "unmappedAgRows": 342,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2826
+    },
+    "13": {
+     "mappedRows": 88901,
+     "mappedPounds": 4243361.959176,
+     "blankRows": 10,
+     "unmappedAgRows": 25498,
+     "unmappedAgPounds": 0.0,
+     "agRows": 114399
+    },
+    "14": {
+     "mappedRows": 93,
+     "mappedPounds": 6220.785611,
+     "blankRows": 0,
+     "unmappedAgRows": 34,
+     "unmappedAgPounds": 0.0,
+     "agRows": 127
+    },
+    "15": {
+     "mappedRows": 154778,
+     "mappedPounds": 23289324.795098,
+     "blankRows": 83,
+     "unmappedAgRows": 56216,
+     "unmappedAgPounds": 54.002557,
+     "agRows": 210994
+    },
+    "16": {
+     "mappedRows": 63640,
+     "mappedPounds": 6556396.055902,
+     "blankRows": 0,
+     "unmappedAgRows": 31752,
+     "unmappedAgPounds": 0.0,
+     "agRows": 95392
+    },
+    "17": {
+     "mappedRows": 12040,
+     "mappedPounds": 725417.81805,
+     "blankRows": 0,
+     "unmappedAgRows": 1959,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13999
+    },
+    "18": {
+     "mappedRows": 825,
+     "mappedPounds": 53196.028495,
+     "blankRows": 0,
+     "unmappedAgRows": 410,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1235
+    },
+    "19": {
+     "mappedRows": 9275,
+     "mappedPounds": 869334.886095,
+     "blankRows": 0,
+     "unmappedAgRows": 457,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9732
+    },
+    "20": {
+     "mappedRows": 71987,
+     "mappedPounds": 8572146.95544,
+     "blankRows": 0,
+     "unmappedAgRows": 25550,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97537
+    },
+    "21": {
+     "mappedRows": 559,
+     "mappedPounds": 8706.279295,
+     "blankRows": 0,
+     "unmappedAgRows": 28,
+     "unmappedAgPounds": 0.0,
+     "agRows": 587
+    },
+    "22": {
+     "mappedRows": 207,
+     "mappedPounds": 509.342888,
+     "blankRows": 0,
+     "unmappedAgRows": 28,
+     "unmappedAgPounds": 0.0,
+     "agRows": 235
+    },
+    "23": {
+     "mappedRows": 11157,
+     "mappedPounds": 787095.190877,
+     "blankRows": 0,
+     "unmappedAgRows": 2462,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13619
+    },
+    "24": {
+     "mappedRows": 84575,
+     "mappedPounds": 8370985.225946,
+     "blankRows": 0,
+     "unmappedAgRows": 35847,
+     "unmappedAgPounds": 0.0,
+     "agRows": 120422
+    },
+    "25": {
+     "mappedRows": 2218,
+     "mappedPounds": 66889.570095,
+     "blankRows": 0,
+     "unmappedAgRows": 1393,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3611
+    },
+    "26": {
+     "mappedRows": 172,
+     "mappedPounds": 29236.825371,
+     "blankRows": 0,
+     "unmappedAgRows": 90,
+     "unmappedAgPounds": 0.0,
+     "agRows": 262
+    },
+    "27": {
+     "mappedRows": 433347,
+     "mappedPounds": 7730753.369194,
+     "blankRows": 37,
+     "unmappedAgRows": 104639,
+     "unmappedAgPounds": 0.0,
+     "agRows": 537986
+    },
+    "28": {
+     "mappedRows": 53205,
+     "mappedPounds": 1256035.878521,
+     "blankRows": 432,
+     "unmappedAgRows": 19996,
+     "unmappedAgPounds": 0.0,
+     "agRows": 73201
+    },
+    "29": {
+     "mappedRows": 541,
+     "mappedPounds": 17858.740924,
+     "blankRows": 0,
+     "unmappedAgRows": 118,
+     "unmappedAgPounds": 0.0,
+     "agRows": 659
+    },
+    "30": {
+     "mappedRows": 9771,
+     "mappedPounds": 209311.489876,
+     "blankRows": 0,
+     "unmappedAgRows": 768,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10539
+    },
+    "31": {
+     "mappedRows": 3443,
+     "mappedPounds": 175804.766088,
+     "blankRows": 0,
+     "unmappedAgRows": 893,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4336
+    },
+    "32": {
+     "mappedRows": 370,
+     "mappedPounds": 9926.323907,
+     "blankRows": 0,
+     "unmappedAgRows": 83,
+     "unmappedAgPounds": 0.23445,
+     "agRows": 453
+    },
+    "33": {
+     "mappedRows": 55835,
+     "mappedPounds": 1916105.507401,
+     "blankRows": 20,
+     "unmappedAgRows": 17840,
+     "unmappedAgPounds": 928.248026,
+     "agRows": 73675
+    },
+    "34": {
+     "mappedRows": 23670,
+     "mappedPounds": 3967369.664205,
+     "blankRows": 0,
+     "unmappedAgRows": 6804,
+     "unmappedAgPounds": 0.0,
+     "agRows": 30474
+    },
+    "35": {
+     "mappedRows": 41037,
+     "mappedPounds": 542587.67006,
+     "blankRows": 13,
+     "unmappedAgRows": 12459,
+     "unmappedAgPounds": 0.0,
+     "agRows": 53496
+    },
+    "36": {
+     "mappedRows": 11116,
+     "mappedPounds": 60891.60915,
+     "blankRows": 0,
+     "unmappedAgRows": 882,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11998
+    },
+    "37": {
+     "mappedRows": 84698,
+     "mappedPounds": 604547.641573,
+     "blankRows": 0,
+     "unmappedAgRows": 10695,
+     "unmappedAgPounds": 0.0,
+     "agRows": 95393
+    },
+    "38": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 0
+    },
+    "39": {
+     "mappedRows": 123081,
+     "mappedPounds": 11518560.812188,
+     "blankRows": 7,
+     "unmappedAgRows": 42055,
+     "unmappedAgPounds": 154.935324,
+     "agRows": 165136
+    },
+    "40": {
+     "mappedRows": 70561,
+     "mappedPounds": 2451056.540632,
+     "blankRows": 51,
+     "unmappedAgRows": 18838,
+     "unmappedAgPounds": 0.0,
+     "agRows": 89399
+    },
+    "41": {
+     "mappedRows": 6501,
+     "mappedPounds": 77884.827541,
+     "blankRows": 0,
+     "unmappedAgRows": 915,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7416
+    },
+    "42": {
+     "mappedRows": 144363,
+     "mappedPounds": 4906512.078765,
+     "blankRows": 20,
+     "unmappedAgRows": 34286,
+     "unmappedAgPounds": 0.0,
+     "agRows": 178649
+    },
+    "43": {
+     "mappedRows": 29649,
+     "mappedPounds": 365895.167347,
+     "blankRows": 0,
+     "unmappedAgRows": 5680,
+     "unmappedAgPounds": 6797.456802,
+     "agRows": 35329
+    },
+    "44": {
+     "mappedRows": 30944,
+     "mappedPounds": 1410491.169674,
+     "blankRows": 0,
+     "unmappedAgRows": 5711,
+     "unmappedAgPounds": 0.0,
+     "agRows": 36655
+    },
+    "45": {
+     "mappedRows": 3063,
+     "mappedPounds": 199268.686259,
+     "blankRows": 0,
+     "unmappedAgRows": 1371,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4434
+    },
+    "46": {
+     "mappedRows": 20,
+     "mappedPounds": 517.274546,
+     "blankRows": 0,
+     "unmappedAgRows": 9,
+     "unmappedAgPounds": 0.0,
+     "agRows": 29
+    },
+    "47": {
+     "mappedRows": 4807,
+     "mappedPounds": 1159061.621694,
+     "blankRows": 0,
+     "unmappedAgRows": 1847,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6654
+    },
+    "48": {
+     "mappedRows": 20151,
+     "mappedPounds": 1042837.085683,
+     "blankRows": 5,
+     "unmappedAgRows": 8417,
+     "unmappedAgPounds": 0.0,
+     "agRows": 28568
+    },
+    "49": {
+     "mappedRows": 62104,
+     "mappedPounds": 2319415.512683,
+     "blankRows": 146,
+     "unmappedAgRows": 19736,
+     "unmappedAgPounds": 0.0,
+     "agRows": 81840
+    },
+    "50": {
+     "mappedRows": 130529,
+     "mappedPounds": 6714295.733511,
+     "blankRows": 2,
+     "unmappedAgRows": 46017,
+     "unmappedAgPounds": 0.0,
+     "agRows": 176546
+    },
+    "51": {
+     "mappedRows": 31780,
+     "mappedPounds": 2656152.286077,
+     "blankRows": 1,
+     "unmappedAgRows": 10472,
+     "unmappedAgPounds": 0.0,
+     "agRows": 42252
+    },
+    "52": {
+     "mappedRows": 18434,
+     "mappedPounds": 1041100.131602,
+     "blankRows": 0,
+     "unmappedAgRows": 9290,
+     "unmappedAgPounds": 0.0,
+     "agRows": 27724
+    },
+    "53": {
+     "mappedRows": 537,
+     "mappedPounds": 11810.210348,
+     "blankRows": 1,
+     "unmappedAgRows": 172,
+     "unmappedAgPounds": 0.0,
+     "agRows": 709
+    },
+    "54": {
+     "mappedRows": 233031,
+     "mappedPounds": 14151552.968735,
+     "blankRows": 12,
+     "unmappedAgRows": 74364,
+     "unmappedAgPounds": 0.0,
+     "agRows": 307395
+    },
+    "55": {
+     "mappedRows": 652,
+     "mappedPounds": 31194.536052,
+     "blankRows": 0,
+     "unmappedAgRows": 496,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1148
+    },
+    "56": {
+     "mappedRows": 113848,
+     "mappedPounds": 5710456.65763,
+     "blankRows": 0,
+     "unmappedAgRows": 22567,
+     "unmappedAgPounds": 0.0,
+     "agRows": 136415
+    },
+    "57": {
+     "mappedRows": 33413,
+     "mappedPounds": 3634601.472801,
+     "blankRows": 23,
+     "unmappedAgRows": 11254,
+     "unmappedAgPounds": 16543.777936,
+     "agRows": 44667
+    },
+    "58": {
+     "mappedRows": 10944,
+     "mappedPounds": 1094837.417191,
+     "blankRows": 0,
+     "unmappedAgRows": 3132,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14076
+    }
+   }
+  },
+  {
+   "year": 2018,
+   "archive_sha256": "e2a370e71c1ed99935267deb8a113b2860482222450a19dc24fe01e170e8d1a2",
+   "counties": {
+    "01": {
+     "mappedRows": 7036,
+     "mappedPounds": 44812.52659,
+     "blankRows": 0,
+     "unmappedAgRows": 1101,
+     "unmappedAgPounds": 42.63623,
+     "agRows": 8137
+    },
+    "02": {
+     "mappedRows": 19,
+     "mappedPounds": 116.827369,
+     "blankRows": 0,
+     "unmappedAgRows": 9,
+     "unmappedAgPounds": 0.0,
+     "agRows": 28
+    },
+    "03": {
+     "mappedRows": 2610,
+     "mappedPounds": 82309.303293,
+     "blankRows": 0,
+     "unmappedAgRows": 905,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3515
+    },
+    "04": {
+     "mappedRows": 36114,
+     "mappedPounds": 2167959.667754,
+     "blankRows": 2,
+     "unmappedAgRows": 13396,
+     "unmappedAgPounds": 108737.461103,
+     "agRows": 49510
+    },
+    "05": {
+     "mappedRows": 1300,
+     "mappedPounds": 23438.948412,
+     "blankRows": 0,
+     "unmappedAgRows": 358,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1658
+    },
+    "06": {
+     "mappedRows": 33414,
+     "mappedPounds": 2287764.709173,
+     "blankRows": 1,
+     "unmappedAgRows": 12074,
+     "unmappedAgPounds": 0.0,
+     "agRows": 45488
+    },
+    "07": {
+     "mappedRows": 8342,
+     "mappedPounds": 301961.542356,
+     "blankRows": 0,
+     "unmappedAgRows": 3012,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11354
+    },
+    "08": {
+     "mappedRows": 3696,
+     "mappedPounds": 203577.300029,
+     "blankRows": 0,
+     "unmappedAgRows": 91,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3787
+    },
+    "09": {
+     "mappedRows": 4442,
+     "mappedPounds": 98632.501705,
+     "blankRows": 0,
+     "unmappedAgRows": 1094,
+     "unmappedAgPounds": 0.0,
+     "agRows": 5536
+    },
+    "10": {
+     "mappedRows": 287122,
+     "mappedPounds": 30913456.756203,
+     "blankRows": 10,
+     "unmappedAgRows": 93747,
+     "unmappedAgPounds": 0.0,
+     "agRows": 380869
+    },
+    "11": {
+     "mappedRows": 32426,
+     "mappedPounds": 1980204.023762,
+     "blankRows": 0,
+     "unmappedAgRows": 12158,
+     "unmappedAgPounds": 301.141477,
+     "agRows": 44584
+    },
+    "12": {
+     "mappedRows": 2894,
+     "mappedPounds": 16128.477502,
+     "blankRows": 0,
+     "unmappedAgRows": 318,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3212
+    },
+    "13": {
+     "mappedRows": 80209,
+     "mappedPounds": 3942847.897567,
+     "blankRows": 0,
+     "unmappedAgRows": 23533,
+     "unmappedAgPounds": 0.0,
+     "agRows": 103742
+    },
+    "14": {
+     "mappedRows": 59,
+     "mappedPounds": 2001.748554,
+     "blankRows": 0,
+     "unmappedAgRows": 20,
+     "unmappedAgPounds": 0.0,
+     "agRows": 79
+    },
+    "15": {
+     "mappedRows": 153856,
+     "mappedPounds": 23844521.558635,
+     "blankRows": 2,
+     "unmappedAgRows": 57340,
+     "unmappedAgPounds": 9.367753,
+     "agRows": 211196
+    },
+    "16": {
+     "mappedRows": 59426,
+     "mappedPounds": 6671081.243378,
+     "blankRows": 0,
+     "unmappedAgRows": 29104,
+     "unmappedAgPounds": 0.0,
+     "agRows": 88530
+    },
+    "17": {
+     "mappedRows": 10767,
+     "mappedPounds": 692454.662328,
+     "blankRows": 9,
+     "unmappedAgRows": 2171,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12938
+    },
+    "18": {
+     "mappedRows": 689,
+     "mappedPounds": 78022.380155,
+     "blankRows": 0,
+     "unmappedAgRows": 268,
+     "unmappedAgPounds": 0.0,
+     "agRows": 957
+    },
+    "19": {
+     "mappedRows": 9101,
+     "mappedPounds": 573075.498123,
+     "blankRows": 0,
+     "unmappedAgRows": 657,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9758
+    },
+    "20": {
+     "mappedRows": 71672,
+     "mappedPounds": 8606853.436674,
+     "blankRows": 0,
+     "unmappedAgRows": 25540,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97212
+    },
+    "21": {
+     "mappedRows": 578,
+     "mappedPounds": 10165.644432,
+     "blankRows": 0,
+     "unmappedAgRows": 22,
+     "unmappedAgPounds": 0.0,
+     "agRows": 600
+    },
+    "22": {
+     "mappedRows": 178,
+     "mappedPounds": 1162.848522,
+     "blankRows": 0,
+     "unmappedAgRows": 17,
+     "unmappedAgPounds": 0.0,
+     "agRows": 195
+    },
+    "23": {
+     "mappedRows": 12149,
+     "mappedPounds": 720838.161476,
+     "blankRows": 0,
+     "unmappedAgRows": 2558,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14707
+    },
+    "24": {
+     "mappedRows": 85577,
+     "mappedPounds": 7902486.443312,
+     "blankRows": 1,
+     "unmappedAgRows": 36407,
+     "unmappedAgPounds": 0.0,
+     "agRows": 121984
+    },
+    "25": {
+     "mappedRows": 2298,
+     "mappedPounds": 115278.516073,
+     "blankRows": 0,
+     "unmappedAgRows": 1739,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4037
+    },
+    "26": {
+     "mappedRows": 175,
+     "mappedPounds": 7828.754457,
+     "blankRows": 0,
+     "unmappedAgRows": 92,
+     "unmappedAgPounds": 0.0,
+     "agRows": 267
+    },
+    "27": {
+     "mappedRows": 456908,
+     "mappedPounds": 6781894.674421,
+     "blankRows": 0,
+     "unmappedAgRows": 109892,
+     "unmappedAgPounds": 0.0,
+     "agRows": 566800
+    },
+    "28": {
+     "mappedRows": 73777,
+     "mappedPounds": 1354376.807392,
+     "blankRows": 0,
+     "unmappedAgRows": 27454,
+     "unmappedAgPounds": 0.0,
+     "agRows": 101231
+    },
+    "29": {
+     "mappedRows": 547,
+     "mappedPounds": 21603.134772,
+     "blankRows": 0,
+     "unmappedAgRows": 128,
+     "unmappedAgPounds": 0.0,
+     "agRows": 675
+    },
+    "30": {
+     "mappedRows": 6736,
+     "mappedPounds": 116433.441121,
+     "blankRows": 0,
+     "unmappedAgRows": 593,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7329
+    },
+    "31": {
+     "mappedRows": 3387,
+     "mappedPounds": 249023.314887,
+     "blankRows": 0,
+     "unmappedAgRows": 952,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4339
+    },
+    "32": {
+     "mappedRows": 273,
+     "mappedPounds": 13224.247845,
+     "blankRows": 0,
+     "unmappedAgRows": 114,
+     "unmappedAgPounds": 0.0,
+     "agRows": 387
+    },
+    "33": {
+     "mappedRows": 58497,
+     "mappedPounds": 1991041.022683,
+     "blankRows": 0,
+     "unmappedAgRows": 20246,
+     "unmappedAgPounds": 960.169363,
+     "agRows": 78743
+    },
+    "34": {
+     "mappedRows": 25653,
+     "mappedPounds": 4694653.241759,
+     "blankRows": 0,
+     "unmappedAgRows": 7387,
+     "unmappedAgPounds": 0.0,
+     "agRows": 33040
+    },
+    "35": {
+     "mappedRows": 46906,
+     "mappedPounds": 554394.732748,
+     "blankRows": 1,
+     "unmappedAgRows": 16804,
+     "unmappedAgPounds": 0.0,
+     "agRows": 63710
+    },
+    "36": {
+     "mappedRows": 12950,
+     "mappedPounds": 71177.00345,
+     "blankRows": 0,
+     "unmappedAgRows": 520,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13470
+    },
+    "37": {
+     "mappedRows": 85219,
+     "mappedPounds": 580088.004365,
+     "blankRows": 1,
+     "unmappedAgRows": 9961,
+     "unmappedAgPounds": 0.0,
+     "agRows": 95180
+    },
+    "38": {
+     "mappedRows": 805,
+     "mappedPounds": 118.144624,
+     "blankRows": 0,
+     "unmappedAgRows": 102,
+     "unmappedAgPounds": 0.0,
+     "agRows": 907
+    },
+    "39": {
+     "mappedRows": 131467,
+     "mappedPounds": 11970770.962628,
+     "blankRows": 10,
+     "unmappedAgRows": 45152,
+     "unmappedAgPounds": 251.827061,
+     "agRows": 176619
+    },
+    "40": {
+     "mappedRows": 71141,
+     "mappedPounds": 2420088.517359,
+     "blankRows": 18,
+     "unmappedAgRows": 18353,
+     "unmappedAgPounds": 0.0,
+     "agRows": 89494
+    },
+    "41": {
+     "mappedRows": 7130,
+     "mappedPounds": 74262.562841,
+     "blankRows": 0,
+     "unmappedAgRows": 1048,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8178
+    },
+    "42": {
+     "mappedRows": 148436,
+     "mappedPounds": 4420987.080519,
+     "blankRows": 7,
+     "unmappedAgRows": 35631,
+     "unmappedAgPounds": 0.0,
+     "agRows": 184067
+    },
+    "43": {
+     "mappedRows": 30716,
+     "mappedPounds": 444529.565308,
+     "blankRows": 0,
+     "unmappedAgRows": 6167,
+     "unmappedAgPounds": 0.0,
+     "agRows": 36883
+    },
+    "44": {
+     "mappedRows": 34258,
+     "mappedPounds": 1136155.565735,
+     "blankRows": 13,
+     "unmappedAgRows": 6595,
+     "unmappedAgPounds": 0.0,
+     "agRows": 40853
+    },
+    "45": {
+     "mappedRows": 2771,
+     "mappedPounds": 184368.902913,
+     "blankRows": 0,
+     "unmappedAgRows": 1107,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3878
+    },
+    "46": {
+     "mappedRows": 65,
+     "mappedPounds": 1620.261131,
+     "blankRows": 0,
+     "unmappedAgRows": 14,
+     "unmappedAgPounds": 0.0,
+     "agRows": 79
+    },
+    "47": {
+     "mappedRows": 5490,
+     "mappedPounds": 1324637.162486,
+     "blankRows": 0,
+     "unmappedAgRows": 1923,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7413
+    },
+    "48": {
+     "mappedRows": 20656,
+     "mappedPounds": 1188003.779089,
+     "blankRows": 0,
+     "unmappedAgRows": 9954,
+     "unmappedAgPounds": 0.0,
+     "agRows": 30610
+    },
+    "49": {
+     "mappedRows": 78056,
+     "mappedPounds": 2343423.866085,
+     "blankRows": 0,
+     "unmappedAgRows": 26050,
+     "unmappedAgPounds": 0.0,
+     "agRows": 104106
+    },
+    "50": {
+     "mappedRows": 131233,
+     "mappedPounds": 7286067.269959,
+     "blankRows": 8,
+     "unmappedAgRows": 46971,
+     "unmappedAgPounds": 0.0,
+     "agRows": 178204
+    },
+    "51": {
+     "mappedRows": 31859,
+     "mappedPounds": 2603029.683258,
+     "blankRows": 0,
+     "unmappedAgRows": 10696,
+     "unmappedAgPounds": 0.0,
+     "agRows": 42555
+    },
+    "52": {
+     "mappedRows": 17025,
+     "mappedPounds": 998094.990262,
+     "blankRows": 0,
+     "unmappedAgRows": 8754,
+     "unmappedAgPounds": 0.0,
+     "agRows": 25779
+    },
+    "53": {
+     "mappedRows": 570,
+     "mappedPounds": 13044.159435,
+     "blankRows": 0,
+     "unmappedAgRows": 137,
+     "unmappedAgPounds": 0.0,
+     "agRows": 707
+    },
+    "54": {
+     "mappedRows": 243189,
+     "mappedPounds": 14578044.460901,
+     "blankRows": 4,
+     "unmappedAgRows": 77071,
+     "unmappedAgPounds": 0.0,
+     "agRows": 320260
+    },
+    "55": {
+     "mappedRows": 641,
+     "mappedPounds": 15257.415333,
+     "blankRows": 0,
+     "unmappedAgRows": 268,
+     "unmappedAgPounds": 0.0,
+     "agRows": 909
+    },
+    "56": {
+     "mappedRows": 111387,
+     "mappedPounds": 5540252.314191,
+     "blankRows": 0,
+     "unmappedAgRows": 23217,
+     "unmappedAgPounds": 0.0,
+     "agRows": 134604
+    },
+    "57": {
+     "mappedRows": 33689,
+     "mappedPounds": 3906887.768568,
+     "blankRows": 0,
+     "unmappedAgRows": 12652,
+     "unmappedAgPounds": 5713.053261,
+     "agRows": 46341
+    },
+    "58": {
+     "mappedRows": 11208,
+     "mappedPounds": 949108.207146,
+     "blankRows": 0,
+     "unmappedAgRows": 3555,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14763
+    }
+   }
+  },
+  {
+   "year": 2019,
+   "archive_sha256": "2846f3b612a57cc4a40ab4134994ce86a5086ee76388c3a4d9584fd1a09c61bc",
+   "counties": {
+    "01": {
+     "mappedRows": 8740,
+     "mappedPounds": 58871.327364,
+     "blankRows": 0,
+     "unmappedAgRows": 777,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9517
+    },
+    "02": {
+     "mappedRows": 10,
+     "mappedPounds": 65.730802,
+     "blankRows": 0,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 0.0,
+     "agRows": 15
+    },
+    "03": {
+     "mappedRows": 4478,
+     "mappedPounds": 110854.814436,
+     "blankRows": 0,
+     "unmappedAgRows": 1665,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6143
+    },
+    "04": {
+     "mappedRows": 34727,
+     "mappedPounds": 2361331.93428,
+     "blankRows": 0,
+     "unmappedAgRows": 12584,
+     "unmappedAgPounds": 1525.033133,
+     "agRows": 47311
+    },
+    "05": {
+     "mappedRows": 1301,
+     "mappedPounds": 26242.234036,
+     "blankRows": 0,
+     "unmappedAgRows": 403,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1704
+    },
+    "06": {
+     "mappedRows": 33285,
+     "mappedPounds": 2037077.354967,
+     "blankRows": 5,
+     "unmappedAgRows": 12199,
+     "unmappedAgPounds": 0.0,
+     "agRows": 45484
+    },
+    "07": {
+     "mappedRows": 8589,
+     "mappedPounds": 277110.340348,
+     "blankRows": 0,
+     "unmappedAgRows": 3442,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12031
+    },
+    "08": {
+     "mappedRows": 3478,
+     "mappedPounds": 227295.906926,
+     "blankRows": 0,
+     "unmappedAgRows": 36,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3514
+    },
+    "09": {
+     "mappedRows": 5642,
+     "mappedPounds": 106158.763106,
+     "blankRows": 2,
+     "unmappedAgRows": 1446,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7088
+    },
+    "10": {
+     "mappedRows": 295692,
+     "mappedPounds": 30501627.98338,
+     "blankRows": 7,
+     "unmappedAgRows": 95695,
+     "unmappedAgPounds": 0.0,
+     "agRows": 391387
+    },
+    "11": {
+     "mappedRows": 32898,
+     "mappedPounds": 1859766.407459,
+     "blankRows": 0,
+     "unmappedAgRows": 13220,
+     "unmappedAgPounds": 126.454298,
+     "agRows": 46118
+    },
+    "12": {
+     "mappedRows": 3837,
+     "mappedPounds": 12735.399569,
+     "blankRows": 9,
+     "unmappedAgRows": 311,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4148
+    },
+    "13": {
+     "mappedRows": 80959,
+     "mappedPounds": 4276632.304544,
+     "blankRows": 2,
+     "unmappedAgRows": 21463,
+     "unmappedAgPounds": 0.0,
+     "agRows": 102422
+    },
+    "14": {
+     "mappedRows": 78,
+     "mappedPounds": 2160.051699,
+     "blankRows": 0,
+     "unmappedAgRows": 21,
+     "unmappedAgPounds": 0.0,
+     "agRows": 99
+    },
+    "15": {
+     "mappedRows": 167640,
+     "mappedPounds": 23990254.103122,
+     "blankRows": 1,
+     "unmappedAgRows": 60001,
+     "unmappedAgPounds": 13.645277,
+     "agRows": 227641
+    },
+    "16": {
+     "mappedRows": 61188,
+     "mappedPounds": 6361701.474481,
+     "blankRows": 16,
+     "unmappedAgRows": 31771,
+     "unmappedAgPounds": 0.0,
+     "agRows": 92959
+    },
+    "17": {
+     "mappedRows": 10749,
+     "mappedPounds": 776157.422864,
+     "blankRows": 2,
+     "unmappedAgRows": 2290,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13039
+    },
+    "18": {
+     "mappedRows": 868,
+     "mappedPounds": 137766.545557,
+     "blankRows": 0,
+     "unmappedAgRows": 366,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1234
+    },
+    "19": {
+     "mappedRows": 8505,
+     "mappedPounds": 329790.087997,
+     "blankRows": 0,
+     "unmappedAgRows": 599,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9104
+    },
+    "20": {
+     "mappedRows": 78119,
+     "mappedPounds": 7994887.375172,
+     "blankRows": 0,
+     "unmappedAgRows": 28517,
+     "unmappedAgPounds": 0.0,
+     "agRows": 106636
+    },
+    "21": {
+     "mappedRows": 514,
+     "mappedPounds": 8825.110264,
+     "blankRows": 0,
+     "unmappedAgRows": 49,
+     "unmappedAgPounds": 0.0,
+     "agRows": 563
+    },
+    "22": {
+     "mappedRows": 230,
+     "mappedPounds": 1288.373257,
+     "blankRows": 0,
+     "unmappedAgRows": 47,
+     "unmappedAgPounds": 0.0,
+     "agRows": 277
+    },
+    "23": {
+     "mappedRows": 12083,
+     "mappedPounds": 820904.082404,
+     "blankRows": 0,
+     "unmappedAgRows": 2668,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14751
+    },
+    "24": {
+     "mappedRows": 88066,
+     "mappedPounds": 7578527.880446,
+     "blankRows": 0,
+     "unmappedAgRows": 36862,
+     "unmappedAgPounds": 0.0,
+     "agRows": 124928
+    },
+    "25": {
+     "mappedRows": 1896,
+     "mappedPounds": 121084.193888,
+     "blankRows": 0,
+     "unmappedAgRows": 1256,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3152
+    },
+    "26": {
+     "mappedRows": 155,
+     "mappedPounds": 7302.327756,
+     "blankRows": 0,
+     "unmappedAgRows": 69,
+     "unmappedAgPounds": 0.0,
+     "agRows": 224
+    },
+    "27": {
+     "mappedRows": 488139,
+     "mappedPounds": 7567091.836259,
+     "blankRows": 2,
+     "unmappedAgRows": 112300,
+     "unmappedAgPounds": 0.0,
+     "agRows": 600439
+    },
+    "28": {
+     "mappedRows": 89900,
+     "mappedPounds": 1418379.507936,
+     "blankRows": 1,
+     "unmappedAgRows": 33135,
+     "unmappedAgPounds": 0.0,
+     "agRows": 123035
+    },
+    "29": {
+     "mappedRows": 524,
+     "mappedPounds": 21297.660967,
+     "blankRows": 0,
+     "unmappedAgRows": 110,
+     "unmappedAgPounds": 145.896862,
+     "agRows": 634
+    },
+    "30": {
+     "mappedRows": 5122,
+     "mappedPounds": 108997.820518,
+     "blankRows": 0,
+     "unmappedAgRows": 409,
+     "unmappedAgPounds": 0.0,
+     "agRows": 5531
+    },
+    "31": {
+     "mappedRows": 3258,
+     "mappedPounds": 230934.496459,
+     "blankRows": 0,
+     "unmappedAgRows": 950,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4208
+    },
+    "32": {
+     "mappedRows": 279,
+     "mappedPounds": 8390.937762,
+     "blankRows": 0,
+     "unmappedAgRows": 112,
+     "unmappedAgPounds": 0.0,
+     "agRows": 391
+    },
+    "33": {
+     "mappedRows": 70462,
+     "mappedPounds": 2321412.85272,
+     "blankRows": 0,
+     "unmappedAgRows": 20339,
+     "unmappedAgPounds": 491.747249,
+     "agRows": 90801
+    },
+    "34": {
+     "mappedRows": 24712,
+     "mappedPounds": 4132104.46168,
+     "blankRows": 0,
+     "unmappedAgRows": 7906,
+     "unmappedAgPounds": 0.0,
+     "agRows": 32618
+    },
+    "35": {
+     "mappedRows": 51204,
+     "mappedPounds": 526701.109407,
+     "blankRows": 0,
+     "unmappedAgRows": 17342,
+     "unmappedAgPounds": 0.0,
+     "agRows": 68546
+    },
+    "36": {
+     "mappedRows": 10090,
+     "mappedPounds": 60870.409592,
+     "blankRows": 0,
+     "unmappedAgRows": 538,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10628
+    },
+    "37": {
+     "mappedRows": 87695,
+     "mappedPounds": 547228.309092,
+     "blankRows": 0,
+     "unmappedAgRows": 10515,
+     "unmappedAgPounds": 0.0,
+     "agRows": 98210
+    },
+    "38": {
+     "mappedRows": 1221,
+     "mappedPounds": 156.636182,
+     "blankRows": 0,
+     "unmappedAgRows": 106,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1327
+    },
+    "39": {
+     "mappedRows": 132894,
+     "mappedPounds": 12240697.158553,
+     "blankRows": 1,
+     "unmappedAgRows": 46704,
+     "unmappedAgPounds": 577.5136,
+     "agRows": 179598
+    },
+    "40": {
+     "mappedRows": 72399,
+     "mappedPounds": 2353774.646808,
+     "blankRows": 0,
+     "unmappedAgRows": 19199,
+     "unmappedAgPounds": 0.0,
+     "agRows": 91598
+    },
+    "41": {
+     "mappedRows": 5553,
+     "mappedPounds": 18813.449978,
+     "blankRows": 0,
+     "unmappedAgRows": 539,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6092
+    },
+    "42": {
+     "mappedRows": 160092,
+     "mappedPounds": 4684145.173629,
+     "blankRows": 11,
+     "unmappedAgRows": 37336,
+     "unmappedAgPounds": 0.0,
+     "agRows": 197428
+    },
+    "43": {
+     "mappedRows": 29458,
+     "mappedPounds": 299697.543288,
+     "blankRows": 0,
+     "unmappedAgRows": 5419,
+     "unmappedAgPounds": 0.0,
+     "agRows": 34877
+    },
+    "44": {
+     "mappedRows": 35944,
+     "mappedPounds": 1232715.807448,
+     "blankRows": 10,
+     "unmappedAgRows": 5985,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41929
+    },
+    "45": {
+     "mappedRows": 2889,
+     "mappedPounds": 166518.462894,
+     "blankRows": 0,
+     "unmappedAgRows": 1103,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3992
+    },
+    "46": {
+     "mappedRows": 65,
+     "mappedPounds": 2258.884638,
+     "blankRows": 0,
+     "unmappedAgRows": 10,
+     "unmappedAgPounds": 6.202243,
+     "agRows": 75
+    },
+    "47": {
+     "mappedRows": 5536,
+     "mappedPounds": 1229891.267043,
+     "blankRows": 0,
+     "unmappedAgRows": 1985,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7521
+    },
+    "48": {
+     "mappedRows": 19624,
+     "mappedPounds": 1137917.297084,
+     "blankRows": 0,
+     "unmappedAgRows": 8347,
+     "unmappedAgPounds": 0.0,
+     "agRows": 27971
+    },
+    "49": {
+     "mappedRows": 88728,
+     "mappedPounds": 2344428.764662,
+     "blankRows": 0,
+     "unmappedAgRows": 29448,
+     "unmappedAgPounds": 0.0,
+     "agRows": 118176
+    },
+    "50": {
+     "mappedRows": 133551,
+     "mappedPounds": 7067102.90629,
+     "blankRows": 105,
+     "unmappedAgRows": 45469,
+     "unmappedAgPounds": 0.0,
+     "agRows": 179020
+    },
+    "51": {
+     "mappedRows": 32539,
+     "mappedPounds": 2775395.546065,
+     "blankRows": 1,
+     "unmappedAgRows": 11510,
+     "unmappedAgPounds": 0.0,
+     "agRows": 44049
+    },
+    "52": {
+     "mappedRows": 17559,
+     "mappedPounds": 1144492.19866,
+     "blankRows": 0,
+     "unmappedAgRows": 8601,
+     "unmappedAgPounds": 0.0,
+     "agRows": 26160
+    },
+    "53": {
+     "mappedRows": 457,
+     "mappedPounds": 14687.430483,
+     "blankRows": 0,
+     "unmappedAgRows": 182,
+     "unmappedAgPounds": 0.0,
+     "agRows": 639
+    },
+    "54": {
+     "mappedRows": 248136,
+     "mappedPounds": 15235101.765895,
+     "blankRows": 2,
+     "unmappedAgRows": 78703,
+     "unmappedAgPounds": 0.0,
+     "agRows": 326839
+    },
+    "55": {
+     "mappedRows": 358,
+     "mappedPounds": 9357.214662,
+     "blankRows": 0,
+     "unmappedAgRows": 225,
+     "unmappedAgPounds": 0.0,
+     "agRows": 583
+    },
+    "56": {
+     "mappedRows": 106579,
+     "mappedPounds": 4918363.886733,
+     "blankRows": 0,
+     "unmappedAgRows": 22958,
+     "unmappedAgPounds": 0.0,
+     "agRows": 129537
+    },
+    "57": {
+     "mappedRows": 33623,
+     "mappedPounds": 3668426.769132,
+     "blankRows": 0,
+     "unmappedAgRows": 12672,
+     "unmappedAgPounds": 5612.152197,
+     "agRows": 46295
+    },
+    "58": {
+     "mappedRows": 12405,
+     "mappedPounds": 1065435.3671,
+     "blankRows": 0,
+     "unmappedAgRows": 4351,
+     "unmappedAgPounds": 0.0,
+     "agRows": 16756
+    }
+   }
+  },
+  {
+   "year": 2020,
+   "archive_sha256": "23e01f65792ba2b1269b820879912956c3955df5548ccd49881e76bdffafaede",
+   "counties": {
+    "01": {
+     "mappedRows": 6998,
+     "mappedPounds": 52124.616132,
+     "blankRows": 0,
+     "unmappedAgRows": 909,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7907
+    },
+    "02": {
+     "mappedRows": 3,
+     "mappedPounds": 26.662486,
+     "blankRows": 0,
+     "unmappedAgRows": 4,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7
+    },
+    "03": {
+     "mappedRows": 3437,
+     "mappedPounds": 91951.066467,
+     "blankRows": 0,
+     "unmappedAgRows": 1147,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4584
+    },
+    "04": {
+     "mappedRows": 39052,
+     "mappedPounds": 2727037.081444,
+     "blankRows": 0,
+     "unmappedAgRows": 15255,
+     "unmappedAgPounds": 827.121143,
+     "agRows": 54307
+    },
+    "05": {
+     "mappedRows": 1424,
+     "mappedPounds": 31492.901351,
+     "blankRows": 1,
+     "unmappedAgRows": 569,
+     "unmappedAgPounds": 51.191902,
+     "agRows": 1993
+    },
+    "06": {
+     "mappedRows": 35787,
+     "mappedPounds": 2458443.769689,
+     "blankRows": 3,
+     "unmappedAgRows": 13606,
+     "unmappedAgPounds": 0.0,
+     "agRows": 49393
+    },
+    "07": {
+     "mappedRows": 8119,
+     "mappedPounds": 220164.346304,
+     "blankRows": 0,
+     "unmappedAgRows": 3899,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12018
+    },
+    "08": {
+     "mappedRows": 3359,
+     "mappedPounds": 288606.333857,
+     "blankRows": 0,
+     "unmappedAgRows": 34,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3393
+    },
+    "09": {
+     "mappedRows": 5344,
+     "mappedPounds": 123192.354462,
+     "blankRows": 0,
+     "unmappedAgRows": 1751,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7095
+    },
+    "10": {
+     "mappedRows": 294278,
+     "mappedPounds": 31458677.90124,
+     "blankRows": 1,
+     "unmappedAgRows": 94246,
+     "unmappedAgPounds": 0.0,
+     "agRows": 388524
+    },
+    "11": {
+     "mappedRows": 33907,
+     "mappedPounds": 1981655.431704,
+     "blankRows": 0,
+     "unmappedAgRows": 14283,
+     "unmappedAgPounds": 24.293289,
+     "agRows": 48190
+    },
+    "12": {
+     "mappedRows": 4111,
+     "mappedPounds": 10993.854032,
+     "blankRows": 1,
+     "unmappedAgRows": 252,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4363
+    },
+    "13": {
+     "mappedRows": 79826,
+     "mappedPounds": 4070306.802906,
+     "blankRows": 0,
+     "unmappedAgRows": 22042,
+     "unmappedAgPounds": 0.546909,
+     "agRows": 101868
+    },
+    "14": {
+     "mappedRows": 74,
+     "mappedPounds": 2952.149348,
+     "blankRows": 0,
+     "unmappedAgRows": 25,
+     "unmappedAgPounds": 0.0,
+     "agRows": 99
+    },
+    "15": {
+     "mappedRows": 161576,
+     "mappedPounds": 24206873.174285,
+     "blankRows": 6,
+     "unmappedAgRows": 57031,
+     "unmappedAgPounds": 0.0,
+     "agRows": 218607
+    },
+    "16": {
+     "mappedRows": 60694,
+     "mappedPounds": 6403604.006116,
+     "blankRows": 0,
+     "unmappedAgRows": 30236,
+     "unmappedAgPounds": 0.0,
+     "agRows": 90930
+    },
+    "17": {
+     "mappedRows": 7737,
+     "mappedPounds": 732785.253418,
+     "blankRows": 2,
+     "unmappedAgRows": 1637,
+     "unmappedAgPounds": 0.546909,
+     "agRows": 9374
+    },
+    "18": {
+     "mappedRows": 1002,
+     "mappedPounds": 189352.33504,
+     "blankRows": 0,
+     "unmappedAgRows": 419,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1421
+    },
+    "19": {
+     "mappedRows": 9957,
+     "mappedPounds": 819084.509835,
+     "blankRows": 0,
+     "unmappedAgRows": 1194,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11151
+    },
+    "20": {
+     "mappedRows": 79101,
+     "mappedPounds": 9357127.810938,
+     "blankRows": 1,
+     "unmappedAgRows": 27535,
+     "unmappedAgPounds": 0.0,
+     "agRows": 106636
+    },
+    "21": {
+     "mappedRows": 472,
+     "mappedPounds": 8983.657065,
+     "blankRows": 0,
+     "unmappedAgRows": 37,
+     "unmappedAgPounds": 0.005469,
+     "agRows": 509
+    },
+    "22": {
+     "mappedRows": 342,
+     "mappedPounds": 3383.563687,
+     "blankRows": 0,
+     "unmappedAgRows": 165,
+     "unmappedAgPounds": 0.0,
+     "agRows": 507
+    },
+    "23": {
+     "mappedRows": 9892,
+     "mappedPounds": 722400.494176,
+     "blankRows": 0,
+     "unmappedAgRows": 1966,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11858
+    },
+    "24": {
+     "mappedRows": 91003,
+     "mappedPounds": 8558029.090853,
+     "blankRows": 0,
+     "unmappedAgRows": 36590,
+     "unmappedAgPounds": 0.0,
+     "agRows": 127593
+    },
+    "25": {
+     "mappedRows": 2505,
+     "mappedPounds": 95366.271043,
+     "blankRows": 0,
+     "unmappedAgRows": 2033,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4538
+    },
+    "26": {
+     "mappedRows": 125,
+     "mappedPounds": 7445.197806,
+     "blankRows": 0,
+     "unmappedAgRows": 72,
+     "unmappedAgPounds": 0.0,
+     "agRows": 197
+    },
+    "27": {
+     "mappedRows": 495371,
+     "mappedPounds": 7888014.487406,
+     "blankRows": 0,
+     "unmappedAgRows": 116115,
+     "unmappedAgPounds": 27.001305,
+     "agRows": 611486
+    },
+    "28": {
+     "mappedRows": 55466,
+     "mappedPounds": 1322268.523625,
+     "blankRows": 0,
+     "unmappedAgRows": 23731,
+     "unmappedAgPounds": 0.0,
+     "agRows": 79197
+    },
+    "29": {
+     "mappedRows": 584,
+     "mappedPounds": 22358.516653,
+     "blankRows": 0,
+     "unmappedAgRows": 97,
+     "unmappedAgPounds": 0.0,
+     "agRows": 681
+    },
+    "30": {
+     "mappedRows": 4010,
+     "mappedPounds": 129640.203388,
+     "blankRows": 0,
+     "unmappedAgRows": 387,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4397
+    },
+    "31": {
+     "mappedRows": 3671,
+     "mappedPounds": 222894.553933,
+     "blankRows": 2,
+     "unmappedAgRows": 1152,
+     "unmappedAgPounds": 34.208834,
+     "agRows": 4823
+    },
+    "32": {
+     "mappedRows": 236,
+     "mappedPounds": 9898.258227,
+     "blankRows": 0,
+     "unmappedAgRows": 102,
+     "unmappedAgPounds": 40.0,
+     "agRows": 338
+    },
+    "33": {
+     "mappedRows": 78302,
+     "mappedPounds": 2717675.068362,
+     "blankRows": 1,
+     "unmappedAgRows": 21199,
+     "unmappedAgPounds": 230.900133,
+     "agRows": 99501
+    },
+    "34": {
+     "mappedRows": 28680,
+     "mappedPounds": 3819571.716497,
+     "blankRows": 0,
+     "unmappedAgRows": 9667,
+     "unmappedAgPounds": 0.0,
+     "agRows": 38347
+    },
+    "35": {
+     "mappedRows": 44354,
+     "mappedPounds": 607424.208401,
+     "blankRows": 0,
+     "unmappedAgRows": 16308,
+     "unmappedAgPounds": 0.0,
+     "agRows": 60662
+    },
+    "36": {
+     "mappedRows": 7552,
+     "mappedPounds": 71625.431463,
+     "blankRows": 0,
+     "unmappedAgRows": 623,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8175
+    },
+    "37": {
+     "mappedRows": 87065,
+     "mappedPounds": 525619.419244,
+     "blankRows": 1,
+     "unmappedAgRows": 10316,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97381
+    },
+    "38": {
+     "mappedRows": 1232,
+     "mappedPounds": 100.777507,
+     "blankRows": 0,
+     "unmappedAgRows": 21,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1253
+    },
+    "39": {
+     "mappedRows": 138067,
+     "mappedPounds": 12432371.307206,
+     "blankRows": 2,
+     "unmappedAgRows": 50773,
+     "unmappedAgPounds": 0.0,
+     "agRows": 188840
+    },
+    "40": {
+     "mappedRows": 69622,
+     "mappedPounds": 2628616.756621,
+     "blankRows": 1,
+     "unmappedAgRows": 18444,
+     "unmappedAgPounds": 0.0,
+     "agRows": 88066
+    },
+    "41": {
+     "mappedRows": 5729,
+     "mappedPounds": 57175.938498,
+     "blankRows": 0,
+     "unmappedAgRows": 527,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6256
+    },
+    "42": {
+     "mappedRows": 146358,
+     "mappedPounds": 5130190.830075,
+     "blankRows": 1,
+     "unmappedAgRows": 35840,
+     "unmappedAgPounds": 0.0,
+     "agRows": 182198
+    },
+    "43": {
+     "mappedRows": 24809,
+     "mappedPounds": 353573.693788,
+     "blankRows": 0,
+     "unmappedAgRows": 4874,
+     "unmappedAgPounds": 0.0,
+     "agRows": 29683
+    },
+    "44": {
+     "mappedRows": 38547,
+     "mappedPounds": 1216812.068663,
+     "blankRows": 2,
+     "unmappedAgRows": 6140,
+     "unmappedAgPounds": 0.0,
+     "agRows": 44687
+    },
+    "45": {
+     "mappedRows": 3324,
+     "mappedPounds": 199397.641558,
+     "blankRows": 0,
+     "unmappedAgRows": 1213,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4537
+    },
+    "46": {
+     "mappedRows": 105,
+     "mappedPounds": 2719.701369,
+     "blankRows": 0,
+     "unmappedAgRows": 60,
+     "unmappedAgPounds": 90.027752,
+     "agRows": 165
+    },
+    "47": {
+     "mappedRows": 4908,
+     "mappedPounds": 1261371.594967,
+     "blankRows": 0,
+     "unmappedAgRows": 2250,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7158
+    },
+    "48": {
+     "mappedRows": 20046,
+     "mappedPounds": 1095101.141279,
+     "blankRows": 0,
+     "unmappedAgRows": 8904,
+     "unmappedAgPounds": 0.0,
+     "agRows": 28950
+    },
+    "49": {
+     "mappedRows": 71739,
+     "mappedPounds": 2451017.906274,
+     "blankRows": 0,
+     "unmappedAgRows": 23482,
+     "unmappedAgPounds": 0.0,
+     "agRows": 95221
+    },
+    "50": {
+     "mappedRows": 126704,
+     "mappedPounds": 7071304.304945,
+     "blankRows": 51,
+     "unmappedAgRows": 43807,
+     "unmappedAgPounds": 0.0,
+     "agRows": 170511
+    },
+    "51": {
+     "mappedRows": 34608,
+     "mappedPounds": 2735284.459114,
+     "blankRows": 0,
+     "unmappedAgRows": 12357,
+     "unmappedAgPounds": 0.0,
+     "agRows": 46965
+    },
+    "52": {
+     "mappedRows": 20651,
+     "mappedPounds": 1120324.734928,
+     "blankRows": 0,
+     "unmappedAgRows": 11124,
+     "unmappedAgPounds": 0.0,
+     "agRows": 31775
+    },
+    "53": {
+     "mappedRows": 450,
+     "mappedPounds": 20501.649864,
+     "blankRows": 0,
+     "unmappedAgRows": 184,
+     "unmappedAgPounds": 0.0,
+     "agRows": 634
+    },
+    "54": {
+     "mappedRows": 249297,
+     "mappedPounds": 14938999.763129,
+     "blankRows": 6,
+     "unmappedAgRows": 79139,
+     "unmappedAgPounds": 0.0,
+     "agRows": 328436
+    },
+    "55": {
+     "mappedRows": 641,
+     "mappedPounds": 26405.187732,
+     "blankRows": 0,
+     "unmappedAgRows": 443,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1084
+    },
+    "56": {
+     "mappedRows": 108701,
+     "mappedPounds": 5385615.955981,
+     "blankRows": 0,
+     "unmappedAgRows": 25527,
+     "unmappedAgPounds": 0.084085,
+     "agRows": 134228
+    },
+    "57": {
+     "mappedRows": 36532,
+     "mappedPounds": 3361071.330779,
+     "blankRows": 0,
+     "unmappedAgRows": 13612,
+     "unmappedAgPounds": 1812.070674,
+     "agRows": 50144
+    },
+    "58": {
+     "mappedRows": 13868,
+     "mappedPounds": 1054489.086518,
+     "blankRows": 0,
+     "unmappedAgRows": 5222,
+     "unmappedAgPounds": 0.0,
+     "agRows": 19090
+    }
+   }
+  },
+  {
+   "year": 2021,
+   "archive_sha256": "f801268b1297fe1b3628f2a752ec6cc6d28ab8c22ddd701f97f64f8e9288462b",
+   "counties": {
+    "01": {
+     "mappedRows": 13601,
+     "mappedPounds": 45943.86436,
+     "blankRows": 0,
+     "unmappedAgRows": 1369,
+     "unmappedAgPounds": 0.0,
+     "agRows": 14970
+    },
+    "02": {
+     "mappedRows": 8,
+     "mappedPounds": 122.671483,
+     "blankRows": 0,
+     "unmappedAgRows": 2,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10
+    },
+    "03": {
+     "mappedRows": 3284,
+     "mappedPounds": 85722.716216,
+     "blankRows": 0,
+     "unmappedAgRows": 1010,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4294
+    },
+    "04": {
+     "mappedRows": 33066,
+     "mappedPounds": 2083852.560506,
+     "blankRows": 1,
+     "unmappedAgRows": 13424,
+     "unmappedAgPounds": 895.011224,
+     "agRows": 46490
+    },
+    "05": {
+     "mappedRows": 1163,
+     "mappedPounds": 23589.818031,
+     "blankRows": 0,
+     "unmappedAgRows": 508,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1671
+    },
+    "06": {
+     "mappedRows": 29099,
+     "mappedPounds": 1734647.37574,
+     "blankRows": 5,
+     "unmappedAgRows": 11886,
+     "unmappedAgPounds": 0.0,
+     "agRows": 40985
+    },
+    "07": {
+     "mappedRows": 7746,
+     "mappedPounds": 183966.777012,
+     "blankRows": 1,
+     "unmappedAgRows": 3446,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11192
+    },
+    "08": {
+     "mappedRows": 2492,
+     "mappedPounds": 222446.609518,
+     "blankRows": 0,
+     "unmappedAgRows": 47,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2539
+    },
+    "09": {
+     "mappedRows": 5450,
+     "mappedPounds": 113016.607314,
+     "blankRows": 0,
+     "unmappedAgRows": 1689,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7139
+    },
+    "10": {
+     "mappedRows": 257666,
+     "mappedPounds": 25238334.70251,
+     "blankRows": 32,
+     "unmappedAgRows": 84273,
+     "unmappedAgPounds": 0.0,
+     "agRows": 341939
+    },
+    "11": {
+     "mappedRows": 29888,
+     "mappedPounds": 1496669.965886,
+     "blankRows": 13,
+     "unmappedAgRows": 13522,
+     "unmappedAgPounds": 0.0,
+     "agRows": 43410
+    },
+    "12": {
+     "mappedRows": 4903,
+     "mappedPounds": 15422.626191,
+     "blankRows": 0,
+     "unmappedAgRows": 407,
+     "unmappedAgPounds": 0.0,
+     "agRows": 5310
+    },
+    "13": {
+     "mappedRows": 72737,
+     "mappedPounds": 3740753.99693,
+     "blankRows": 0,
+     "unmappedAgRows": 21749,
+     "unmappedAgPounds": 0.0,
+     "agRows": 94486
+    },
+    "14": {
+     "mappedRows": 42,
+     "mappedPounds": 1299.790908,
+     "blankRows": 0,
+     "unmappedAgRows": 13,
+     "unmappedAgPounds": 0.0,
+     "agRows": 55
+    },
+    "15": {
+     "mappedRows": 147779,
+     "mappedPounds": 20876120.592275,
+     "blankRows": 2,
+     "unmappedAgRows": 50919,
+     "unmappedAgPounds": 2392.408852,
+     "agRows": 198698
+    },
+    "16": {
+     "mappedRows": 53195,
+     "mappedPounds": 5595338.397586,
+     "blankRows": 0,
+     "unmappedAgRows": 25009,
+     "unmappedAgPounds": 0.0,
+     "agRows": 78204
+    },
+    "17": {
+     "mappedRows": 6738,
+     "mappedPounds": 510989.59679,
+     "blankRows": 6,
+     "unmappedAgRows": 1427,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8165
+    },
+    "18": {
+     "mappedRows": 945,
+     "mappedPounds": 140604.996812,
+     "blankRows": 0,
+     "unmappedAgRows": 511,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1456
+    },
+    "19": {
+     "mappedRows": 10183,
+     "mappedPounds": 477704.261198,
+     "blankRows": 0,
+     "unmappedAgRows": 1474,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11657
+    },
+    "20": {
+     "mappedRows": 71816,
+     "mappedPounds": 7961052.330775,
+     "blankRows": 0,
+     "unmappedAgRows": 25599,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97415
+    },
+    "21": {
+     "mappedRows": 331,
+     "mappedPounds": 5947.80283,
+     "blankRows": 0,
+     "unmappedAgRows": 61,
+     "unmappedAgPounds": 0.0,
+     "agRows": 392
+    },
+    "22": {
+     "mappedRows": 146,
+     "mappedPounds": 1566.019684,
+     "blankRows": 0,
+     "unmappedAgRows": 34,
+     "unmappedAgPounds": 0.0,
+     "agRows": 180
+    },
+    "23": {
+     "mappedRows": 7991,
+     "mappedPounds": 576760.607859,
+     "blankRows": 0,
+     "unmappedAgRows": 1760,
+     "unmappedAgPounds": 49.584514,
+     "agRows": 9751
+    },
+    "24": {
+     "mappedRows": 82009,
+     "mappedPounds": 7381921.424181,
+     "blankRows": 0,
+     "unmappedAgRows": 32724,
+     "unmappedAgPounds": 0.0,
+     "agRows": 114733
+    },
+    "25": {
+     "mappedRows": 1833,
+     "mappedPounds": 72232.691467,
+     "blankRows": 0,
+     "unmappedAgRows": 1348,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3181
+    },
+    "26": {
+     "mappedRows": 89,
+     "mappedPounds": 4555.00092,
+     "blankRows": 0,
+     "unmappedAgRows": 45,
+     "unmappedAgPounds": 0.0,
+     "agRows": 134
+    },
+    "27": {
+     "mappedRows": 493840,
+     "mappedPounds": 7697319.056241,
+     "blankRows": 0,
+     "unmappedAgRows": 119394,
+     "unmappedAgPounds": 0.040524,
+     "agRows": 613234
+    },
+    "28": {
+     "mappedRows": 37407,
+     "mappedPounds": 984166.301689,
+     "blankRows": 0,
+     "unmappedAgRows": 15834,
+     "unmappedAgPounds": 0.0,
+     "agRows": 53241
+    },
+    "29": {
+     "mappedRows": 531,
+     "mappedPounds": 21510.090136,
+     "blankRows": 0,
+     "unmappedAgRows": 94,
+     "unmappedAgPounds": 0.0,
+     "agRows": 625
+    },
+    "30": {
+     "mappedRows": 3651,
+     "mappedPounds": 82306.957678,
+     "blankRows": 0,
+     "unmappedAgRows": 242,
+     "unmappedAgPounds": 5.17194,
+     "agRows": 3893
+    },
+    "31": {
+     "mappedRows": 3894,
+     "mappedPounds": 189362.577815,
+     "blankRows": 5,
+     "unmappedAgRows": 1168,
+     "unmappedAgPounds": 61.575883,
+     "agRows": 5062
+    },
+    "32": {
+     "mappedRows": 398,
+     "mappedPounds": 19508.930114,
+     "blankRows": 0,
+     "unmappedAgRows": 148,
+     "unmappedAgPounds": 78.4,
+     "agRows": 546
+    },
+    "33": {
+     "mappedRows": 82825,
+     "mappedPounds": 2115775.129161,
+     "blankRows": 0,
+     "unmappedAgRows": 20632,
+     "unmappedAgPounds": 1016.046148,
+     "agRows": 103457
+    },
+    "34": {
+     "mappedRows": 32442,
+     "mappedPounds": 3773132.930618,
+     "blankRows": 0,
+     "unmappedAgRows": 9211,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41653
+    },
+    "35": {
+     "mappedRows": 46262,
+     "mappedPounds": 621589.630028,
+     "blankRows": 1,
+     "unmappedAgRows": 16329,
+     "unmappedAgPounds": 0.0,
+     "agRows": 62591
+    },
+    "36": {
+     "mappedRows": 6462,
+     "mappedPounds": 48807.320359,
+     "blankRows": 0,
+     "unmappedAgRows": 380,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6842
+    },
+    "37": {
+     "mappedRows": 86502,
+     "mappedPounds": 595985.961057,
+     "blankRows": 0,
+     "unmappedAgRows": 11494,
+     "unmappedAgPounds": 0.0,
+     "agRows": 97996
+    },
+    "38": {
+     "mappedRows": 1846,
+     "mappedPounds": 481.471978,
+     "blankRows": 0,
+     "unmappedAgRows": 61,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1907
+    },
+    "39": {
+     "mappedRows": 137767,
+     "mappedPounds": 11005542.061974,
+     "blankRows": 19,
+     "unmappedAgRows": 51511,
+     "unmappedAgPounds": 0.0,
+     "agRows": 189278
+    },
+    "40": {
+     "mappedRows": 69146,
+     "mappedPounds": 2663871.69938,
+     "blankRows": 1,
+     "unmappedAgRows": 18512,
+     "unmappedAgPounds": 0.0,
+     "agRows": 87658
+    },
+    "41": {
+     "mappedRows": 6849,
+     "mappedPounds": 52288.951051,
+     "blankRows": 0,
+     "unmappedAgRows": 222,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7071
+    },
+    "42": {
+     "mappedRows": 137942,
+     "mappedPounds": 5479575.426432,
+     "blankRows": 0,
+     "unmappedAgRows": 36282,
+     "unmappedAgPounds": 0.0,
+     "agRows": 174224
+    },
+    "43": {
+     "mappedRows": 24784,
+     "mappedPounds": 344343.178424,
+     "blankRows": 17,
+     "unmappedAgRows": 5165,
+     "unmappedAgPounds": 0.0,
+     "agRows": 29949
+    },
+    "44": {
+     "mappedRows": 35389,
+     "mappedPounds": 1263148.207091,
+     "blankRows": 2,
+     "unmappedAgRows": 5875,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41264
+    },
+    "45": {
+     "mappedRows": 2788,
+     "mappedPounds": 150143.669555,
+     "blankRows": 0,
+     "unmappedAgRows": 1039,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3827
+    },
+    "46": {
+     "mappedRows": 28,
+     "mappedPounds": 1066.497858,
+     "blankRows": 0,
+     "unmappedAgRows": 10,
+     "unmappedAgPounds": 0.0,
+     "agRows": 38
+    },
+    "47": {
+     "mappedRows": 4435,
+     "mappedPounds": 1230401.462091,
+     "blankRows": 0,
+     "unmappedAgRows": 1861,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6296
+    },
+    "48": {
+     "mappedRows": 19041,
+     "mappedPounds": 1036755.305657,
+     "blankRows": 0,
+     "unmappedAgRows": 8664,
+     "unmappedAgPounds": 2.066605,
+     "agRows": 27705
+    },
+    "49": {
+     "mappedRows": 52641,
+     "mappedPounds": 2087511.142917,
+     "blankRows": 0,
+     "unmappedAgRows": 15868,
+     "unmappedAgPounds": 0.0,
+     "agRows": 68509
+    },
+    "50": {
+     "mappedRows": 104980,
+     "mappedPounds": 6245684.410826,
+     "blankRows": 20,
+     "unmappedAgRows": 36605,
+     "unmappedAgPounds": 0.0,
+     "agRows": 141585
+    },
+    "51": {
+     "mappedRows": 29675,
+     "mappedPounds": 2040755.072593,
+     "blankRows": 0,
+     "unmappedAgRows": 10884,
+     "unmappedAgPounds": 0.0,
+     "agRows": 40559
+    },
+    "52": {
+     "mappedRows": 18833,
+     "mappedPounds": 806191.575703,
+     "blankRows": 0,
+     "unmappedAgRows": 10488,
+     "unmappedAgPounds": 0.0,
+     "agRows": 29321
+    },
+    "53": {
+     "mappedRows": 295,
+     "mappedPounds": 13465.788424,
+     "blankRows": 0,
+     "unmappedAgRows": 88,
+     "unmappedAgPounds": 0.0,
+     "agRows": 383
+    },
+    "54": {
+     "mappedRows": 242341,
+     "mappedPounds": 13477310.584995,
+     "blankRows": 0,
+     "unmappedAgRows": 78179,
+     "unmappedAgPounds": 0.0,
+     "agRows": 320520
+    },
+    "55": {
+     "mappedRows": 532,
+     "mappedPounds": 12364.561702,
+     "blankRows": 0,
+     "unmappedAgRows": 194,
+     "unmappedAgPounds": 0.0,
+     "agRows": 726
+    },
+    "56": {
+     "mappedRows": 98479,
+     "mappedPounds": 5528670.905419,
+     "blankRows": 4,
+     "unmappedAgRows": 23418,
+     "unmappedAgPounds": 0.0,
+     "agRows": 121897
+    },
+    "57": {
+     "mappedRows": 34720,
+     "mappedPounds": 3058711.355629,
+     "blankRows": 0,
+     "unmappedAgRows": 12255,
+     "unmappedAgPounds": 1745.431254,
+     "agRows": 46975
+    },
+    "58": {
+     "mappedRows": 12667,
+     "mappedPounds": 956664.289074,
+     "blankRows": 0,
+     "unmappedAgRows": 4338,
+     "unmappedAgPounds": 0.0,
+     "agRows": 17005
+    }
+   }
+  },
+  {
+   "year": 2022,
+   "archive_sha256": "b4a439ceba8cea9e76b5de83fdf8d3872f87629bccbf338507d134a6b8dce0d9",
+   "counties": {
+    "01": {
+     "mappedRows": 9108,
+     "mappedPounds": 46025.38629,
+     "blankRows": 0,
+     "unmappedAgRows": 1114,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10222
+    },
+    "02": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 30,
+     "unmappedAgPounds": 138.394247,
+     "agRows": 30
+    },
+    "03": {
+     "mappedRows": 3665,
+     "mappedPounds": 99817.988033,
+     "blankRows": 0,
+     "unmappedAgRows": 1224,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4889
+    },
+    "04": {
+     "mappedRows": 30739,
+     "mappedPounds": 2199132.954204,
+     "blankRows": 1,
+     "unmappedAgRows": 13201,
+     "unmappedAgPounds": 25.838988,
+     "agRows": 43940
+    },
+    "05": {
+     "mappedRows": 1219,
+     "mappedPounds": 34162.739562,
+     "blankRows": 0,
+     "unmappedAgRows": 593,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1812
+    },
+    "06": {
+     "mappedRows": 20680,
+     "mappedPounds": 992251.044349,
+     "blankRows": 0,
+     "unmappedAgRows": 8840,
+     "unmappedAgPounds": 0.0,
+     "agRows": 29520
+    },
+    "07": {
+     "mappedRows": 8806,
+     "mappedPounds": 254041.935827,
+     "blankRows": 1,
+     "unmappedAgRows": 3807,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12613
+    },
+    "08": {
+     "mappedRows": 2545,
+     "mappedPounds": 126269.394341,
+     "blankRows": 0,
+     "unmappedAgRows": 92,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2637
+    },
+    "09": {
+     "mappedRows": 4281,
+     "mappedPounds": 124318.842147,
+     "blankRows": 0,
+     "unmappedAgRows": 1822,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6103
+    },
+    "10": {
+     "mappedRows": 236310,
+     "mappedPounds": 22514002.165874,
+     "blankRows": 76,
+     "unmappedAgRows": 78823,
+     "unmappedAgPounds": 0.0,
+     "agRows": 315133
+    },
+    "11": {
+     "mappedRows": 21377,
+     "mappedPounds": 1112327.583837,
+     "blankRows": 0,
+     "unmappedAgRows": 10166,
+     "unmappedAgPounds": 42.694427,
+     "agRows": 31543
+    },
+    "12": {
+     "mappedRows": 2911,
+     "mappedPounds": 19699.725637,
+     "blankRows": 0,
+     "unmappedAgRows": 450,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3361
+    },
+    "13": {
+     "mappedRows": 66089,
+     "mappedPounds": 3435103.461875,
+     "blankRows": 0,
+     "unmappedAgRows": 19933,
+     "unmappedAgPounds": 0.0,
+     "agRows": 86022
+    },
+    "14": {
+     "mappedRows": 15,
+     "mappedPounds": 536.06443,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 15
+    },
+    "15": {
+     "mappedRows": 155579,
+     "mappedPounds": 21001805.022591,
+     "blankRows": 7,
+     "unmappedAgRows": 55992,
+     "unmappedAgPounds": 473.812554,
+     "agRows": 211571
+    },
+    "16": {
+     "mappedRows": 51905,
+     "mappedPounds": 5230180.869052,
+     "blankRows": 0,
+     "unmappedAgRows": 24842,
+     "unmappedAgPounds": 0.0,
+     "agRows": 76747
+    },
+    "17": {
+     "mappedRows": 6669,
+     "mappedPounds": 535232.357758,
+     "blankRows": 8,
+     "unmappedAgRows": 1533,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8202
+    },
+    "18": {
+     "mappedRows": 902,
+     "mappedPounds": 151789.89773,
+     "blankRows": 0,
+     "unmappedAgRows": 538,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1440
+    },
+    "19": {
+     "mappedRows": 9964,
+     "mappedPounds": 614270.272064,
+     "blankRows": 0,
+     "unmappedAgRows": 1807,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11771
+    },
+    "20": {
+     "mappedRows": 69764,
+     "mappedPounds": 7014959.320378,
+     "blankRows": 0,
+     "unmappedAgRows": 24854,
+     "unmappedAgPounds": 0.0,
+     "agRows": 94618
+    },
+    "21": {
+     "mappedRows": 403,
+     "mappedPounds": 21946.048358,
+     "blankRows": 1,
+     "unmappedAgRows": 88,
+     "unmappedAgPounds": 0.0,
+     "agRows": 491
+    },
+    "22": {
+     "mappedRows": 163,
+     "mappedPounds": 377.352148,
+     "blankRows": 0,
+     "unmappedAgRows": 28,
+     "unmappedAgPounds": 0.0,
+     "agRows": 191
+    },
+    "23": {
+     "mappedRows": 8308,
+     "mappedPounds": 681848.836427,
+     "blankRows": 0,
+     "unmappedAgRows": 1837,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10145
+    },
+    "24": {
+     "mappedRows": 78341,
+     "mappedPounds": 6657737.239086,
+     "blankRows": 0,
+     "unmappedAgRows": 31104,
+     "unmappedAgPounds": 0.0,
+     "agRows": 109445
+    },
+    "25": {
+     "mappedRows": 2139,
+     "mappedPounds": 102354.136111,
+     "blankRows": 0,
+     "unmappedAgRows": 1688,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3827
+    },
+    "26": {
+     "mappedRows": 56,
+     "mappedPounds": 2052.415845,
+     "blankRows": 0,
+     "unmappedAgRows": 29,
+     "unmappedAgPounds": 0.0,
+     "agRows": 85
+    },
+    "27": {
+     "mappedRows": 499114,
+     "mappedPounds": 7837199.658212,
+     "blankRows": 0,
+     "unmappedAgRows": 124555,
+     "unmappedAgPounds": 0.0,
+     "agRows": 623669
+    },
+    "28": {
+     "mappedRows": 35781,
+     "mappedPounds": 1054167.26401,
+     "blankRows": 1,
+     "unmappedAgRows": 13688,
+     "unmappedAgPounds": 0.0,
+     "agRows": 49469
+    },
+    "29": {
+     "mappedRows": 781,
+     "mappedPounds": 29012.727321,
+     "blankRows": 1,
+     "unmappedAgRows": 93,
+     "unmappedAgPounds": 0.0,
+     "agRows": 874
+    },
+    "30": {
+     "mappedRows": 3180,
+     "mappedPounds": 94326.767292,
+     "blankRows": 0,
+     "unmappedAgRows": 233,
+     "unmappedAgPounds": 12.78346,
+     "agRows": 3413
+    },
+    "31": {
+     "mappedRows": 4118,
+     "mappedPounds": 254031.292015,
+     "blankRows": 1,
+     "unmappedAgRows": 1471,
+     "unmappedAgPounds": 81.286336,
+     "agRows": 5589
+    },
+    "32": {
+     "mappedRows": 483,
+     "mappedPounds": 44264.152683,
+     "blankRows": 0,
+     "unmappedAgRows": 147,
+     "unmappedAgPounds": 0.0,
+     "agRows": 630
+    },
+    "33": {
+     "mappedRows": 80464,
+     "mappedPounds": 1876625.201411,
+     "blankRows": 0,
+     "unmappedAgRows": 22239,
+     "unmappedAgPounds": 789.163724,
+     "agRows": 102703
+    },
+    "34": {
+     "mappedRows": 32079,
+     "mappedPounds": 4081041.06591,
+     "blankRows": 0,
+     "unmappedAgRows": 9232,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41311
+    },
+    "35": {
+     "mappedRows": 44759,
+     "mappedPounds": 676138.91669,
+     "blankRows": 0,
+     "unmappedAgRows": 15370,
+     "unmappedAgPounds": 0.0,
+     "agRows": 60129
+    },
+    "36": {
+     "mappedRows": 6549,
+     "mappedPounds": 65718.469516,
+     "blankRows": 0,
+     "unmappedAgRows": 417,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6966
+    },
+    "37": {
+     "mappedRows": 85303,
+     "mappedPounds": 583633.64565,
+     "blankRows": 0,
+     "unmappedAgRows": 13099,
+     "unmappedAgPounds": 0.0,
+     "agRows": 98402
+    },
+    "38": {
+     "mappedRows": 1346,
+     "mappedPounds": 93.978736,
+     "blankRows": 0,
+     "unmappedAgRows": 36,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1382
+    },
+    "39": {
+     "mappedRows": 128297,
+     "mappedPounds": 10509278.979048,
+     "blankRows": 3,
+     "unmappedAgRows": 46789,
+     "unmappedAgPounds": 0.0,
+     "agRows": 175086
+    },
+    "40": {
+     "mappedRows": 64065,
+     "mappedPounds": 2329926.51063,
+     "blankRows": 11,
+     "unmappedAgRows": 19063,
+     "unmappedAgPounds": 0.0,
+     "agRows": 83128
+    },
+    "41": {
+     "mappedRows": 4708,
+     "mappedPounds": 49943.223839,
+     "blankRows": 0,
+     "unmappedAgRows": 193,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4901
+    },
+    "42": {
+     "mappedRows": 131678,
+     "mappedPounds": 5415313.5174,
+     "blankRows": 0,
+     "unmappedAgRows": 36806,
+     "unmappedAgPounds": 0.0,
+     "agRows": 168484
+    },
+    "43": {
+     "mappedRows": 26574,
+     "mappedPounds": 278043.774717,
+     "blankRows": 28,
+     "unmappedAgRows": 5267,
+     "unmappedAgPounds": 0.0,
+     "agRows": 31841
+    },
+    "44": {
+     "mappedRows": 36649,
+     "mappedPounds": 1216342.314522,
+     "blankRows": 0,
+     "unmappedAgRows": 5534,
+     "unmappedAgPounds": 0.0,
+     "agRows": 42183
+    },
+    "45": {
+     "mappedRows": 2930,
+     "mappedPounds": 132312.902021,
+     "blankRows": 0,
+     "unmappedAgRows": 1070,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4000
+    },
+    "46": {
+     "mappedRows": 64,
+     "mappedPounds": 694.693064,
+     "blankRows": 0,
+     "unmappedAgRows": 21,
+     "unmappedAgPounds": 0.0,
+     "agRows": 85
+    },
+    "47": {
+     "mappedRows": 4702,
+     "mappedPounds": 1415432.730405,
+     "blankRows": 0,
+     "unmappedAgRows": 2034,
+     "unmappedAgPounds": 255.959459,
+     "agRows": 6736
+    },
+    "48": {
+     "mappedRows": 16681,
+     "mappedPounds": 901393.723193,
+     "blankRows": 0,
+     "unmappedAgRows": 7564,
+     "unmappedAgPounds": 0.0,
+     "agRows": 24245
+    },
+    "49": {
+     "mappedRows": 52819,
+     "mappedPounds": 2060267.486868,
+     "blankRows": 1,
+     "unmappedAgRows": 16935,
+     "unmappedAgPounds": 0.0,
+     "agRows": 69754
+    },
+    "50": {
+     "mappedRows": 89395,
+     "mappedPounds": 5110526.97458,
+     "blankRows": 7,
+     "unmappedAgRows": 31076,
+     "unmappedAgPounds": 0.0,
+     "agRows": 120471
+    },
+    "51": {
+     "mappedRows": 27494,
+     "mappedPounds": 1984279.532312,
+     "blankRows": 0,
+     "unmappedAgRows": 10363,
+     "unmappedAgPounds": 0.0,
+     "agRows": 37857
+    },
+    "52": {
+     "mappedRows": 16889,
+     "mappedPounds": 783282.774004,
+     "blankRows": 0,
+     "unmappedAgRows": 9390,
+     "unmappedAgPounds": 0.0,
+     "agRows": 26279
+    },
+    "53": {
+     "mappedRows": 301,
+     "mappedPounds": 12199.822048,
+     "blankRows": 0,
+     "unmappedAgRows": 160,
+     "unmappedAgPounds": 0.0,
+     "agRows": 461
+    },
+    "54": {
+     "mappedRows": 238360,
+     "mappedPounds": 13114682.927667,
+     "blankRows": 0,
+     "unmappedAgRows": 75440,
+     "unmappedAgPounds": 0.0,
+     "agRows": 313800
+    },
+    "55": {
+     "mappedRows": 396,
+     "mappedPounds": 11105.611961,
+     "blankRows": 0,
+     "unmappedAgRows": 239,
+     "unmappedAgPounds": 0.0,
+     "agRows": 635
+    },
+    "56": {
+     "mappedRows": 96619,
+     "mappedPounds": 5679240.813616,
+     "blankRows": 1,
+     "unmappedAgRows": 24584,
+     "unmappedAgPounds": 0.0,
+     "agRows": 121203
+    },
+    "57": {
+     "mappedRows": 31327,
+     "mappedPounds": 3153120.074788,
+     "blankRows": 0,
+     "unmappedAgRows": 12350,
+     "unmappedAgPounds": 798.788184,
+     "agRows": 43677
+    },
+    "58": {
+     "mappedRows": 12616,
+     "mappedPounds": 843877.518194,
+     "blankRows": 0,
+     "unmappedAgRows": 4712,
+     "unmappedAgPounds": 0.0,
+     "agRows": 17328
+    }
+   }
+  },
+  {
+   "year": 2023,
+   "archive_sha256": "b5ee4c17eca4c8a3615ea7e293d1a718005d06eb1047261df3d2350838cdb8b1",
+   "counties": {
+    "01": {
+     "mappedRows": 8933,
+     "mappedPounds": 57283.656639,
+     "blankRows": 1187,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8933
+    },
+    "02": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 0
+    },
+    "03": {
+     "mappedRows": 4821,
+     "mappedPounds": 90345.272909,
+     "blankRows": 1156,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4821
+    },
+    "04": {
+     "mappedRows": 41445,
+     "mappedPounds": 2211489.491158,
+     "blankRows": 12368,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 175.803959,
+     "agRows": 41450
+    },
+    "05": {
+     "mappedRows": 1902,
+     "mappedPounds": 23688.429841,
+     "blankRows": 674,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1902
+    },
+    "06": {
+     "mappedRows": 45332,
+     "mappedPounds": 1904584.354142,
+     "blankRows": 12955,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 45332
+    },
+    "07": {
+     "mappedRows": 12149,
+     "mappedPounds": 318919.455502,
+     "blankRows": 3411,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 12149
+    },
+    "08": {
+     "mappedRows": 1964,
+     "mappedPounds": 138245.463372,
+     "blankRows": 78,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1964
+    },
+    "09": {
+     "mappedRows": 7288,
+     "mappedPounds": 149537.888141,
+     "blankRows": 1732,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7288
+    },
+    "10": {
+     "mappedRows": 349477,
+     "mappedPounds": 21988986.555075,
+     "blankRows": 87181,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 349477
+    },
+    "11": {
+     "mappedRows": 44610,
+     "mappedPounds": 1592082.563144,
+     "blankRows": 13909,
+     "unmappedAgRows": 8,
+     "unmappedAgPounds": 98.482906,
+     "agRows": 44618
+    },
+    "12": {
+     "mappedRows": 3768,
+     "mappedPounds": 17593.507398,
+     "blankRows": 343,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3768
+    },
+    "13": {
+     "mappedRows": 93353,
+     "mappedPounds": 3315946.665828,
+     "blankRows": 21694,
+     "unmappedAgRows": 10,
+     "unmappedAgPounds": 112.939749,
+     "agRows": 93363
+    },
+    "14": {
+     "mappedRows": 64,
+     "mappedPounds": 1498.926346,
+     "blankRows": 22,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 64
+    },
+    "15": {
+     "mappedRows": 218518,
+     "mappedPounds": 19138414.206072,
+     "blankRows": 58968,
+     "unmappedAgRows": 204,
+     "unmappedAgPounds": 16200.790736,
+     "agRows": 218722
+    },
+    "16": {
+     "mappedRows": 79686,
+     "mappedPounds": 4877894.525402,
+     "blankRows": 26389,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 79686
+    },
+    "17": {
+     "mappedRows": 8211,
+     "mappedPounds": 513555.949814,
+     "blankRows": 1554,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8211
+    },
+    "18": {
+     "mappedRows": 1726,
+     "mappedPounds": 192283.328872,
+     "blankRows": 691,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1726
+    },
+    "19": {
+     "mappedRows": 10929,
+     "mappedPounds": 535019.912035,
+     "blankRows": 1819,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 10929
+    },
+    "20": {
+     "mappedRows": 93998,
+     "mappedPounds": 5460149.781083,
+     "blankRows": 25114,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 93998
+    },
+    "21": {
+     "mappedRows": 534,
+     "mappedPounds": 7718.171387,
+     "blankRows": 96,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 534
+    },
+    "22": {
+     "mappedRows": 110,
+     "mappedPounds": 138.65485,
+     "blankRows": 23,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 110
+    },
+    "23": {
+     "mappedRows": 9805,
+     "mappedPounds": 714050.56314,
+     "blankRows": 1861,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9805
+    },
+    "24": {
+     "mappedRows": 108966,
+     "mappedPounds": 5734504.866086,
+     "blankRows": 30788,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 108966
+    },
+    "25": {
+     "mappedRows": 4190,
+     "mappedPounds": 149493.102135,
+     "blankRows": 1752,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4190
+    },
+    "26": {
+     "mappedRows": 87,
+     "mappedPounds": 1750.220136,
+     "blankRows": 29,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 87
+    },
+    "27": {
+     "mappedRows": 579115,
+     "mappedPounds": 8015513.72604,
+     "blankRows": 113500,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 579115
+    },
+    "28": {
+     "mappedRows": 52101,
+     "mappedPounds": 1226300.083226,
+     "blankRows": 14041,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 52101
+    },
+    "29": {
+     "mappedRows": 540,
+     "mappedPounds": 18885.119149,
+     "blankRows": 50,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 540
+    },
+    "30": {
+     "mappedRows": 4242,
+     "mappedPounds": 101167.839981,
+     "blankRows": 374,
+     "unmappedAgRows": 14,
+     "unmappedAgPounds": 12.425685,
+     "agRows": 4256
+    },
+    "31": {
+     "mappedRows": 5219,
+     "mappedPounds": 173885.841551,
+     "blankRows": 1397,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 531.154872,
+     "agRows": 5224
+    },
+    "32": {
+     "mappedRows": 901,
+     "mappedPounds": 72779.545867,
+     "blankRows": 221,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 901
+    },
+    "33": {
+     "mappedRows": 95215,
+     "mappedPounds": 2122382.522568,
+     "blankRows": 21650,
+     "unmappedAgRows": 41,
+     "unmappedAgPounds": 214.649387,
+     "agRows": 95256
+    },
+    "34": {
+     "mappedRows": 42520,
+     "mappedPounds": 4420269.876181,
+     "blankRows": 9221,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 42520
+    },
+    "35": {
+     "mappedRows": 54843,
+     "mappedPounds": 540168.227789,
+     "blankRows": 13963,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 54843
+    },
+    "36": {
+     "mappedRows": 6019,
+     "mappedPounds": 40907.80513,
+     "blankRows": 612,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6019
+    },
+    "37": {
+     "mappedRows": 92449,
+     "mappedPounds": 535290.624845,
+     "blankRows": 11744,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 92449
+    },
+    "38": {
+     "mappedRows": 481,
+     "mappedPounds": 31.626556,
+     "blankRows": 16,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 481
+    },
+    "39": {
+     "mappedRows": 171122,
+     "mappedPounds": 9585008.367389,
+     "blankRows": 44341,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 171122
+    },
+    "40": {
+     "mappedRows": 87205,
+     "mappedPounds": 2334878.059376,
+     "blankRows": 19833,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 87205
+    },
+    "41": {
+     "mappedRows": 4096,
+     "mappedPounds": 46099.213295,
+     "blankRows": 175,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4096
+    },
+    "42": {
+     "mappedRows": 159972,
+     "mappedPounds": 5277632.802813,
+     "blankRows": 34894,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 159972
+    },
+    "43": {
+     "mappedRows": 36071,
+     "mappedPounds": 359784.545692,
+     "blankRows": 5348,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 36071
+    },
+    "44": {
+     "mappedRows": 38791,
+     "mappedPounds": 1228358.202922,
+     "blankRows": 5463,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 38791
+    },
+    "45": {
+     "mappedRows": 3983,
+     "mappedPounds": 163810.436747,
+     "blankRows": 1061,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3983
+    },
+    "46": {
+     "mappedRows": 11,
+     "mappedPounds": 363.419413,
+     "blankRows": 0,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11
+    },
+    "47": {
+     "mappedRows": 7593,
+     "mappedPounds": 1390004.532993,
+     "blankRows": 2108,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7593
+    },
+    "48": {
+     "mappedRows": 26407,
+     "mappedPounds": 1165011.264329,
+     "blankRows": 7790,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 26407
+    },
+    "49": {
+     "mappedRows": 75472,
+     "mappedPounds": 2198872.520881,
+     "blankRows": 19046,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 75472
+    },
+    "50": {
+     "mappedRows": 125934,
+     "mappedPounds": 4204396.391939,
+     "blankRows": 32691,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 125934
+    },
+    "51": {
+     "mappedRows": 41633,
+     "mappedPounds": 2039252.859805,
+     "blankRows": 11778,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41633
+    },
+    "52": {
+     "mappedRows": 25880,
+     "mappedPounds": 746349.803246,
+     "blankRows": 8554,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 25880
+    },
+    "53": {
+     "mappedRows": 404,
+     "mappedPounds": 12528.974795,
+     "blankRows": 146,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 404
+    },
+    "54": {
+     "mappedRows": 331377,
+     "mappedPounds": 12249095.904296,
+     "blankRows": 80295,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 331377
+    },
+    "55": {
+     "mappedRows": 528,
+     "mappedPounds": 15688.952579,
+     "blankRows": 211,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 528
+    },
+    "56": {
+     "mappedRows": 115307,
+     "mappedPounds": 5520570.435615,
+     "blankRows": 23122,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 115307
+    },
+    "57": {
+     "mappedRows": 47408,
+     "mappedPounds": 3146693.91661,
+     "blankRows": 12841,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 1454.97435,
+     "agRows": 47413
+    },
+    "58": {
+     "mappedRows": 15346,
+     "mappedPounds": 718547.828671,
+     "blankRows": 3996,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 15346
+    }
+   }
+  },
+  {
+   "year": 2024,
+   "archive_sha256": "469c4ca19b09510f25bee99fbbb31ab5256a2e8bdd9696cdcfab38bf069b2abe",
+   "counties": {
+    "01": {
+     "mappedRows": 7298,
+     "mappedPounds": 49885.66641,
+     "blankRows": 927,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 7298
+    },
+    "02": {
+     "mappedRows": 0,
+     "mappedPounds": 0.0,
+     "blankRows": 0,
+     "unmappedAgRows": 1,
+     "unmappedAgPounds": 224.237159,
+     "agRows": 1
+    },
+    "03": {
+     "mappedRows": 2996,
+     "mappedPounds": 55284.655201,
+     "blankRows": 719,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2996
+    },
+    "04": {
+     "mappedRows": 40496,
+     "mappedPounds": 1717089.712014,
+     "blankRows": 12313,
+     "unmappedAgRows": 8,
+     "unmappedAgPounds": 186.788915,
+     "agRows": 40504
+    },
+    "05": {
+     "mappedRows": 1699,
+     "mappedPounds": 25296.89403,
+     "blankRows": 544,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1699
+    },
+    "06": {
+     "mappedRows": 49934,
+     "mappedPounds": 1774889.504915,
+     "blankRows": 14480,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 49934
+    },
+    "07": {
+     "mappedRows": 13546,
+     "mappedPounds": 265623.872331,
+     "blankRows": 4288,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 13546
+    },
+    "08": {
+     "mappedRows": 2394,
+     "mappedPounds": 131143.549464,
+     "blankRows": 151,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2394
+    },
+    "09": {
+     "mappedRows": 5670,
+     "mappedPounds": 109753.485472,
+     "blankRows": 1517,
+     "unmappedAgRows": 4,
+     "unmappedAgPounds": 53.377986,
+     "agRows": 5674
+    },
+    "10": {
+     "mappedRows": 354493,
+     "mappedPounds": 21839914.133284,
+     "blankRows": 86882,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 354493
+    },
+    "11": {
+     "mappedRows": 47588,
+     "mappedPounds": 1726688.812354,
+     "blankRows": 15168,
+     "unmappedAgRows": 5,
+     "unmappedAgPounds": 122.749396,
+     "agRows": 47593
+    },
+    "12": {
+     "mappedRows": 4157,
+     "mappedPounds": 18668.534914,
+     "blankRows": 437,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4157
+    },
+    "13": {
+     "mappedRows": 89043,
+     "mappedPounds": 3175242.650279,
+     "blankRows": 20742,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 89043
+    },
+    "14": {
+     "mappedRows": 31,
+     "mappedPounds": 953.235254,
+     "blankRows": 10,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 31
+    },
+    "15": {
+     "mappedRows": 214744,
+     "mappedPounds": 20340132.575298,
+     "blankRows": 57008,
+     "unmappedAgRows": 239,
+     "unmappedAgPounds": 14638.015166,
+     "agRows": 214983
+    },
+    "16": {
+     "mappedRows": 86068,
+     "mappedPounds": 5531630.467213,
+     "blankRows": 28565,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 86068
+    },
+    "17": {
+     "mappedRows": 8159,
+     "mappedPounds": 529789.361398,
+     "blankRows": 1466,
+     "unmappedAgRows": 1,
+     "unmappedAgPounds": 0.546909,
+     "agRows": 8160
+    },
+    "18": {
+     "mappedRows": 2066,
+     "mappedPounds": 159375.462679,
+     "blankRows": 815,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 2066
+    },
+    "19": {
+     "mappedRows": 9208,
+     "mappedPounds": 451814.819107,
+     "blankRows": 1280,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 9208
+    },
+    "20": {
+     "mappedRows": 99371,
+     "mappedPounds": 6104408.258435,
+     "blankRows": 26363,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 99371
+    },
+    "21": {
+     "mappedRows": 886,
+     "mappedPounds": 7889.5859,
+     "blankRows": 227,
+     "unmappedAgRows": 3,
+     "unmappedAgPounds": 0.581341,
+     "agRows": 889
+    },
+    "22": {
+     "mappedRows": 101,
+     "mappedPounds": 433.995553,
+     "blankRows": 29,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 101
+    },
+    "23": {
+     "mappedRows": 11274,
+     "mappedPounds": 656729.250642,
+     "blankRows": 2265,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 11274
+    },
+    "24": {
+     "mappedRows": 116208,
+     "mappedPounds": 6041876.724307,
+     "blankRows": 33211,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 116208
+    },
+    "25": {
+     "mappedRows": 3988,
+     "mappedPounds": 87657.118175,
+     "blankRows": 1544,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3988
+    },
+    "26": {
+     "mappedRows": 138,
+     "mappedPounds": 5793.245278,
+     "blankRows": 47,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 138
+    },
+    "27": {
+     "mappedRows": 621383,
+     "mappedPounds": 8067986.790849,
+     "blankRows": 124061,
+     "unmappedAgRows": 3,
+     "unmappedAgPounds": 126.767212,
+     "agRows": 621386
+    },
+    "28": {
+     "mappedRows": 53519,
+     "mappedPounds": 1152093.604391,
+     "blankRows": 14588,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 53519
+    },
+    "29": {
+     "mappedRows": 626,
+     "mappedPounds": 6530.268492,
+     "blankRows": 98,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 626
+    },
+    "30": {
+     "mappedRows": 4730,
+     "mappedPounds": 72293.048456,
+     "blankRows": 426,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4730
+    },
+    "31": {
+     "mappedRows": 4580,
+     "mappedPounds": 151893.753178,
+     "blankRows": 1259,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4580
+    },
+    "32": {
+     "mappedRows": 1209,
+     "mappedPounds": 104603.07274,
+     "blankRows": 526,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1209
+    },
+    "33": {
+     "mappedRows": 97632,
+     "mappedPounds": 2255475.89244,
+     "blankRows": 21378,
+     "unmappedAgRows": 22,
+     "unmappedAgPounds": 430.036487,
+     "agRows": 97654
+    },
+    "34": {
+     "mappedRows": 39015,
+     "mappedPounds": 3999531.328121,
+     "blankRows": 8713,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 39015
+    },
+    "35": {
+     "mappedRows": 51936,
+     "mappedPounds": 503297.641366,
+     "blankRows": 12399,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 51936
+    },
+    "36": {
+     "mappedRows": 6542,
+     "mappedPounds": 73505.417211,
+     "blankRows": 448,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 6542
+    },
+    "37": {
+     "mappedRows": 96479,
+     "mappedPounds": 440904.397333,
+     "blankRows": 13828,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 96479
+    },
+    "38": {
+     "mappedRows": 623,
+     "mappedPounds": 46.267358,
+     "blankRows": 12,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 623
+    },
+    "39": {
+     "mappedRows": 176429,
+     "mappedPounds": 9639432.369528,
+     "blankRows": 45711,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 176429
+    },
+    "40": {
+     "mappedRows": 88580,
+     "mappedPounds": 2655727.883822,
+     "blankRows": 20339,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 88580
+    },
+    "41": {
+     "mappedRows": 3748,
+     "mappedPounds": 48272.775085,
+     "blankRows": 300,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 3748
+    },
+    "42": {
+     "mappedRows": 168941,
+     "mappedPounds": 5284843.701827,
+     "blankRows": 38407,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 168941
+    },
+    "43": {
+     "mappedRows": 36289,
+     "mappedPounds": 407708.667702,
+     "blankRows": 6386,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 36289
+    },
+    "44": {
+     "mappedRows": 41253,
+     "mappedPounds": 1405829.559552,
+     "blankRows": 6185,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 41253
+    },
+    "45": {
+     "mappedRows": 4769,
+     "mappedPounds": 151893.012423,
+     "blankRows": 1494,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 4769
+    },
+    "46": {
+     "mappedRows": 283,
+     "mappedPounds": 5060.908925,
+     "blankRows": 128,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 283
+    },
+    "47": {
+     "mappedRows": 8235,
+     "mappedPounds": 1435933.581952,
+     "blankRows": 2192,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 8235
+    },
+    "48": {
+     "mappedRows": 26324,
+     "mappedPounds": 930461.333385,
+     "blankRows": 7968,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 26324
+    },
+    "49": {
+     "mappedRows": 87629,
+     "mappedPounds": 2126541.852455,
+     "blankRows": 24391,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 87629
+    },
+    "50": {
+     "mappedRows": 134343,
+     "mappedPounds": 4568434.860012,
+     "blankRows": 35318,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 134343
+    },
+    "51": {
+     "mappedRows": 39919,
+     "mappedPounds": 1908984.106916,
+     "blankRows": 11846,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 39919
+    },
+    "52": {
+     "mappedRows": 32206,
+     "mappedPounds": 892348.479735,
+     "blankRows": 10100,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 32206
+    },
+    "53": {
+     "mappedRows": 1042,
+     "mappedPounds": 18307.46722,
+     "blankRows": 347,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1042
+    },
+    "54": {
+     "mappedRows": 318847,
+     "mappedPounds": 13109328.848128,
+     "blankRows": 75578,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 318847
+    },
+    "55": {
+     "mappedRows": 1073,
+     "mappedPounds": 27939.819993,
+     "blankRows": 493,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 1073
+    },
+    "56": {
+     "mappedRows": 114127,
+     "mappedPounds": 5878929.140199,
+     "blankRows": 23856,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 114127
+    },
+    "57": {
+     "mappedRows": 46449,
+     "mappedPounds": 2854651.050881,
+     "blankRows": 13162,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 46449
+    },
+    "58": {
+     "mappedRows": 15917,
+     "mappedPounds": 705408.98725,
+     "blankRows": 4368,
+     "unmappedAgRows": 0,
+     "unmappedAgPounds": 0.0,
+     "agRows": 15917
+    }
+   }
+  }
+ ]
+}

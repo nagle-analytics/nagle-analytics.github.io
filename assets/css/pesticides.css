@@ -20,3 +20,16 @@
 @media(max-width:800px){.basis-control{grid-template-columns:auto minmax(0,1fr)}.basis-control .fine{grid-column:1/-1}.basis-control a{grid-column:1/-1}.edition #yearSelect{max-width:150px;font-size:36px}}@media(max-width:540px){.intro .edition{display:flex;gap:12px;align-items:center;border-left:0;border-top:1px solid var(--line);margin-top:15px;padding:9px 0 0;justify-content:space-between;flex-wrap:wrap;min-width:0}.intro .edition #yearSelect{font:600 29px Georgia,serif;width:auto;padding:6px 12px}.intro .edition span:last-child{font-size:11px}.basis-control{gap:6px}.basis-control label{font-size:10px}.basis-control select{font-size:13px}.downloads{justify-content:start;flex-direction:column}.basis-control a{white-space:normal}}
 
 .statewide-trend{margin:22px 0}.trend-control{font-size:12px;font-weight:700;color:var(--muted);display:grid;gap:5px;min-width:210px}.trend-scroll{overflow-x:auto;padding:0 14px}.trend-scroll svg{display:block;width:100%;min-width:650px}.trend-dot{cursor:pointer}.trend-dot:focus-visible{outline:none;stroke:#842f63;stroke-width:4px}.trend-readout{margin:0 24px 10px;padding:10px 12px;border-left:3px solid var(--teal);background:#e9eee6;color:#33504f;font-size:13px;font-weight:650}.trend-download{padding:0 24px 16px;font-size:12px;color:var(--teal);font-weight:700}.chart-card .trend-source{padding-bottom:8px}.trend-source a{color:var(--teal)}@media(max-width:620px){.statewide-trend .cardhead{flex-wrap:wrap}.trend-control{width:100%}.trend-scroll svg{min-width:720px}.trend-scroll:before{content:"Swipe sideways to explore all years →";display:block;color:var(--muted);font-size:11px;margin-bottom:4px}.trend-readout{margin:0 15px 8px}.trend-download{padding:0 15px 15px}}
+
+/* County drill-down uses the existing editorial map and bivariate palette. */
+#countyLegend[hidden],#sectionControls[hidden],#sectionToolbar[hidden],#sectionReadout[hidden],.map-area svg[hidden]{display:none}
+#countyLegend,#sectionControls{margin-bottom:12px}
+#sectionControls .section-note{margin:8px 0 14px}
+#sectionControls select{max-width:100%;min-width:0;text-overflow:ellipsis}
+.section-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;background:#f0f1eb;border-bottom:1px solid #dce0d7;text-align:left;font-size:12px;font-weight:650}
+.section-toolbar .quiet{background:#fcfaf5;white-space:nowrap}
+.section-readout{padding:10px 12px;background:#fcfaf5;border-top:1px solid #dce0d7;text-align:left;font-size:12px;color:#33504f;font-weight:600;min-height:42px;overflow-wrap:anywhere}
+.pur-section{stroke:#f8f4e8;stroke-width:.35;vector-effect:non-scaling-stroke;cursor:crosshair}
+.pur-section:hover{stroke:#172a31;stroke-width:1.6}
+.pur-section.dim{opacity:.14}
+.pur-section.section-active{stroke:#172a31;stroke-width:2;opacity:1}

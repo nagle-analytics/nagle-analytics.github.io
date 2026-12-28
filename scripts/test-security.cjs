@@ -44,3 +44,9 @@ function inspectCsv(dir) {
 }
 inspectCsv(path.join(repo,"data"));
 console.log("Published static CSV formula scan passed.");
+
+// Validate the static section data joins and source pin when present, without
+// installing dependencies or granting the CI workflow additional permissions.
+if(fs.existsSync(path.join(repo,"data/pesticides/sections/index.json"))) {
+  require("node:child_process").execFileSync("python3",[path.join(repo,"scripts/test-pur-sections.py")],{stdio:"inherit"});
+}
