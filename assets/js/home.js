@@ -1,126 +1,85 @@
+"use strict";
 document.getElementById("year").textContent = new Date().getFullYear();
 
-  const canvas = document.getElementById("dynamic-bg");
-  const ctx = canvas.getContext("2d");
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+// The animation is decorative; the solid editorial content hides the canvas.
+// Particles are constrained to the two uncovered margins, never under text.
+const canvas = document.getElementById("dynamic-bg");
+const ctx = canvas.getContext("2d");
+const main = document.getElementById("main-content");
+const toggle = document.getElementById("motionToggle");
+const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+const colors = ["23,109,105", "36,94,132", "98,86,136", "130,96,43", "139,78,88"];
+let width = 0, height = 0, gutters = [], particles = [], frame = 0;
+let paused = reduced.matches;
 
-  let width;
-  let height;
-  let particles = [];
-
-  const maxDistance = 150;
-
-  function resizeCanvas() {
-    width = canvas.width = window.innerWidth;
-    height = canvas.height = window.innerHeight;
+function reset() {
+  if (!ctx) return;
+  if (frame) cancelAnimationFrame(frame);
+  frame = 0;
+  width = window.innerWidth;
+  height = window.innerHeight;
+  const ratio = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  const rect = main.getBoundingClientRect();
+  gutters = [[0, Math.max(0, rect.left)], [Math.min(width, rect.right), width]]
+    .filter(([a,b]) => b - a >= 24);
+  particles = [];
+  for (const [start,end] of gutters) {
+    const count = Math.min(36, Math.max(8, Math.round((end-start)*height/4500)));
+    for (let i=0;i<count;i++) particles.push({
+      x:start + Math.random()*(end-start), y:Math.random()*height,
+      vx:(Math.random()-.5)*.34, vy:(Math.random()-.5)*.34,
+      r: .9 + Math.random()*1.7, start, end,
+      color:colors[i%colors.length]
+    });
   }
+  toggle.hidden = gutters.length === 0 || reduced.matches;
+  toggle.textContent = paused ? "Resume background animation" : "Pause background animation";
+  draw();
+}
 
-  function createParticles() {
-    const particleCount = window.innerWidth < 700 ? 34 : 72;
-    particles = [];
-
-    for (let i = 0; i < particleCount; i++) {
-      particles.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.35,
-        vy: (Math.random() - 0.5) * 0.35,
-        radius: Math.random() * 1.8 + 0.8
-      });
+function draw() {
+  ctx.clearRect(0, 0, width, height);
+  for (const p of particles) {
+    if (!paused && !document.hidden) {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x <= p.start || p.x >= p.end) { p.vx *= -1; p.x = Math.max(p.start,Math.min(p.end,p.x)); }
+      if (p.y <= 0 || p.y >= height) { p.vy *= -1; p.y = Math.max(0,Math.min(height,p.y)); }
     }
   }
-
-  function drawBackgroundGlow() {
-    const gradientOne = ctx.createRadialGradient(
-      width * 0.18,
-      height * 0.18,
-      0,
-      width * 0.18,
-      height * 0.18,
-      width * 0.55
-    );
-
-    gradientOne.addColorStop(0, "rgba(82, 242, 194, 0.18)");
-    gradientOne.addColorStop(1, "rgba(82, 242, 194, 0)");
-
-    const gradientTwo = ctx.createRadialGradient(
-      width * 0.82,
-      height * 0.12,
-      0,
-      width * 0.82,
-      height * 0.12,
-      width * 0.5
-    );
-
-    gradientTwo.addColorStop(0, "rgba(124, 92, 255, 0.22)");
-    gradientTwo.addColorStop(1, "rgba(124, 92, 255, 0)");
-
-    ctx.fillStyle = "#071018";
-    ctx.fillRect(0, 0, width, height);
-
-    ctx.fillStyle = gradientOne;
-    ctx.fillRect(0, 0, width, height);
-
-    ctx.fillStyle = gradientTwo;
-    ctx.fillRect(0, 0, width, height);
-  }
-
-  function drawParticles() {
-    for (let i = 0; i < particles.length; i++) {
-      const p = particles[i];
-
-      if (!reduceMotion) {
-        p.x += p.vx;
-        p.y += p.vy;
-      }
-
-      if (p.x < 0 || p.x > width) p.vx *= -1;
-      if (p.y < 0 || p.y > height) p.vy *= -1;
-
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(248, 250, 252, 0.55)";
-      ctx.fill();
-    }
-  }
-
-  function drawConnections() {
-    for (let i = 0; i < particles.length; i++) {
-      for (let j = i + 1; j < particles.length; j++) {
-        const dx = particles[i].x - particles[j].x;
-        const dy = particles[i].y - particles[j].y;
-        const distance = Math.sqrt(dx * dx + dy * dy);
-
-        if (distance < maxDistance) {
-          const opacity = 1 - distance / maxDistance;
-
-          ctx.beginPath();
-          ctx.moveTo(particles[i].x, particles[i].y);
-          ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = `rgba(82, 242, 194, ${opacity * 0.14})`;
-          ctx.lineWidth = 1;
-          ctx.stroke();
-        }
+  for (let i=0;i<particles.length;i++) {
+    const p=particles[i];
+    for (let j=i+1;j<particles.length;j++) {
+      const q=particles[j];
+      if (p.start !== q.start) continue;
+      const dist=Math.hypot(p.x-q.x,p.y-q.y);
+      if (dist<118) {
+        ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y);
+        ctx.strokeStyle=`rgba(${p.color},${.12*(1-dist/118)})`;
+        ctx.lineWidth=1; ctx.stroke();
       }
     }
+    ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fillStyle=`rgba(${p.color},0.44)`; ctx.fill();
   }
+  frame = (!paused && !document.hidden && particles.length) ? requestAnimationFrame(draw) : 0;
+}
 
-  function animate() {
-    drawBackgroundGlow();
-    drawConnections();
-    drawParticles();
-
-    if (!reduceMotion) {
-      requestAnimationFrame(animate);
-    }
-  }
-
-  window.addEventListener("resize", () => {
-    resizeCanvas();
-    createParticles();
-    drawBackgroundGlow();
+if (ctx) {
+  toggle.addEventListener("click", () => {
+    paused = !paused;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    toggle.textContent = paused ? "Resume background animation" : "Pause background animation";
+    draw();
   });
-
-  resizeCanvas();
-  createParticles();
-  animate();
+  reduced.addEventListener("change", () => { paused = reduced.matches; reset(); });
+  document.addEventListener("visibilitychange", () => {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0; draw();
+  });
+  window.addEventListener("resize", reset);
+  reset();
+}

@@ -1,0 +1,33 @@
+"use strict";
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const root=path.resolve(__dirname,"..");
+const theme=fs.readFileSync(path.join(root,"assets/css/theme.css"),"utf8");
+const home=fs.readFileSync(path.join(root,"assets/css/home.css"),"utf8");
+const expected={
+ "index.html":"home","about.html":"reference","articles.html":"reference",
+ "maps.html":"reference","viz-gallery.html":"reference","california-pesticides.html":"pur",
+ "1-3-d-fumigation.html":"fumigation","california-pesticide-sales.html":"sales",
+ "air-monitoring.html":"air","surface-water.html":"water","groundwater.html":"groundwater",
+ "produce-residues.html":"residues","pesticide-enforcement.html":"enforcement","pesticide-illness.html":"illness"
+};
+function lum(h){const rgb=h.match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722}
+function contrast(a,b){return (Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05)}
+for(const match of theme.matchAll(/--page-accent: #([a-f0-9]{6});[\s\S]*?--page-tint: #([a-f0-9]{6});/g)){
+ assert(contrast(match[1],"f4f1e9")>=4.5,match[1]+" on paper");
+ assert(contrast(match[1],match[2])>=4.5,match[1]+" on tint");
+}
+for(const [file,accent] of Object.entries(expected)){
+ const html=fs.readFileSync(path.join(root,file),"utf8");
+ assert(html.includes('data-theme="'+accent+'"'),file);
+ const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
+ assert(styles.includes("assets/css/theme.css?v=20261228-editorial"),file);
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-editorial":"assets/css/theme.css?v=20261228-editorial"),file+" stylesheet order");
+ for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
+ assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
+ assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
+}
+assert(fs.readFileSync(path.join(root,"pesticide-enforcement.html"),"utf8").includes("How California <em>oversees</em> pesticide use."));
+assert(home.includes("background: var(--page-paper)"));
+assert(home.includes("pointer-events: none"));
+assert(theme.includes("prefers-reduced-motion"));
+console.log("Editorial styles: 14 pages, versioned stylesheets, heading emphasis and accent contrast passed.");

@@ -1,0 +1,104 @@
+/* Shared visual language. Accents identify topics; chart/legend colors retain
+   their original scientific meaning. Loaded after page-specific styles. */
+body[data-theme] {
+  --page-accent: #176d69;
+  --page-tint: #e4eeea;
+  --page-ink: #242c31;
+  --page-paper: #f4f1e9;
+  --page-panel: #fcfaf5;
+  --page-line: #d9d7cc;
+  --page-muted: #546166;
+  margin: 0;
+  background: var(--page-paper);
+  color: var(--page-ink);
+  font: 15px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+body[data-theme="fumigation"] { --page-accent: #8c4e35; --page-tint: #f1e5dc; }
+body[data-theme="sales"] { --page-accent: #82602b; --page-tint: #f1ead9; }
+body[data-theme="air"] { --page-accent: #625688; --page-tint: #ebe7f2; }
+body[data-theme="water"] { --page-accent: #245e84; --page-tint: #e2edf4; }
+body[data-theme="groundwater"] { --page-accent: #665a42; --page-tint: #ebe6db; }
+body[data-theme="residues"] { --page-accent: #476c46; --page-tint: #e7eee2; }
+body[data-theme="enforcement"] { --page-accent: #435f75; --page-tint: #e4ebef; }
+body[data-theme="illness"] { --page-accent: #8b4e58; --page-tint: #f2e6e8; }
+body[data-theme="home"] { --page-accent: #176d69; --page-tint: #e4eeea; }
+
+body[data-theme]:not([data-theme="home"]) main#main-content {
+  width: 100%; max-width: 1280px; margin: 0 auto;
+  padding: 32px 28px 54px; box-sizing: border-box;
+  --ink: var(--page-ink); --muted: var(--page-muted);
+}
+body[data-theme] main#main-content :is(.intro,.hero) h1 {
+  font: 700 clamp(43px, 5.3vw, 72px)/1.01 Georgia, "Times New Roman", serif;
+  letter-spacing: -.047em;
+  margin: 0 0 18px;
+  color: var(--page-ink);
+  text-wrap: balance;
+  max-width: 970px;
+}
+body[data-theme] main#main-content :is(.intro,.hero) h1 em {
+  color: var(--page-accent); font-style: italic; font-weight: 500;
+}
+body[data-theme] main#main-content :is(.intro,.hero) :is(.deck,.lead,.hero-copy) {
+  color: var(--page-muted); font-size: clamp(16px,1.75vw,19px);
+  line-height: 1.55; margin: 0; max-width: 790px;
+}
+body[data-theme] main#main-content :is(.intro,.hero) {
+  border-bottom: 1px solid var(--page-line);
+  gap: 28px;
+}
+body[data-theme] main#main-content :is(.intro,.hero) .eyebrow {
+  color: var(--page-accent); font: 750 11px/1.45 system-ui,sans-serif;
+  letter-spacing: .13em; text-transform: uppercase; margin: 10px 0 8px;
+}
+body[data-theme] main#main-content :is(.cardhead,.sectionhead,.section-head,.section-heading,.notes) h2 {
+  font: 700 clamp(25px,3vw,34px)/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+}
+body[data-theme] main#main-content :is(.back,.cardhead .eyebrow,.sectionhead .eyebrow,.section-head .eyebrow) {
+  color: var(--page-accent);
+}
+body[data-theme] main#main-content :is(.intro,.hero) .edition {
+  background: var(--page-tint); border: 1px solid var(--page-line);
+  border-radius: 10px; padding: 14px 18px;
+}
+body[data-theme] main#main-content .edition > span:first-child {
+  color: var(--page-accent); font-weight: 750;
+}
+body[data-theme] main#main-content .edition strong {
+  font-family: Georgia, "Times New Roman", serif;
+}
+body[data-theme] main#main-content :is(a,button,select,input,[tabindex]):focus-visible {
+  outline-color: var(--page-accent);
+}
+/* Enforcement historically used a sans-serif display heading and large margins.
+   The same heading and card rhythm now apply without changing chart encodings. */
+body[data-theme="enforcement"] main#main-content .intro {
+  padding: 0 0 25px; margin-bottom: 24px;
+}
+body[data-theme="enforcement"] main#main-content .card {
+  background: var(--page-panel); border-color: var(--page-line);
+  border-radius: 12px; box-shadow: 0 5px 20px #39372509;
+}
+body[data-theme="enforcement"] main#main-content .metrics > div {
+  background: var(--page-tint); border-color: var(--page-line);
+}
+body[data-theme="enforcement"] main#main-content a.back { text-decoration: none; font-size: 13px; }
+@media (max-width: 720px) {
+  body[data-theme]:not([data-theme="home"]) main#main-content { padding: 22px 14px 36px; }
+  body[data-theme] main#main-content :is(.intro,.hero) h1 { font-size: clamp(37px,8.9vw,49px); }
+  body[data-theme] main#main-content :is(.intro,.hero) { gap: 14px; }
+  body[data-theme] main#main-content .intro { display: flex; flex-direction: column; align-items: stretch; }
+  body[data-theme] main#main-content :is(.intro,.hero) .edition {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start;
+    min-width: 0; max-width: none; white-space: normal; gap: 8px 14px;
+    margin-top: 0; padding: 10px 12px; align-self: stretch;
+  }
+  body[data-theme] main#main-content .edition strong { font-size: 29px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  body[data-theme] *, body[data-theme] *::before, body[data-theme] *::after {
+    animation-duration: .01ms !important; transition-duration: .01ms !important;
+  }
+}
