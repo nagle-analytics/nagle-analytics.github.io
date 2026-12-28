@@ -53,3 +53,6 @@ if(fs.existsSync(path.join(repo,"data/pesticides/sections/index.json"))) {
 if(fs.existsSync(path.join(repo,"scripts/test-pur-basemap.cjs"))) {
   require("node:child_process").execFileSync(process.execPath,[path.join(repo,"scripts/test-pur-basemap.cjs")],{stdio:"inherit"});
 }
+
+// Keep shared editorial styles linked and accessible across every public page.
+require("./test-editorial.cjs");
