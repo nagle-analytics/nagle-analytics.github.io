@@ -47,3 +47,6 @@
 .pur-section.section-active{stroke:#111;stroke-width:2.5}
 .section-attribution{font-size:10px;line-height:1.5;padding:5px 10px;color:#4b6058;background:#f0f1eb;text-align:left;border-top:1px solid #dce0d7}.section-attribution a{color:var(--teal);font-weight:700}
 @media(max-width:540px){.section-map-tools{gap:8px;padding:8px}.map-tool-label{min-width:120px}.section-zoom{flex:1 1 100%;justify-content:center}.section-zoom button{min-height:40px;min-width:44px}}
+
+/* Minimal terrain background keeps the default heatmap visually quiet. */
+.pur-basemap-tile.relief-tile{opacity:.78}

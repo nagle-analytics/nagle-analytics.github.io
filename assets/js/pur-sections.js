@@ -38,7 +38,7 @@ window.PurSections=(()=>{
   function visible(isOpen){
     for(const name of ["sectionControls","sectionToolbar","sectionMap","sectionReadout","sectionMapTools","sectionAttribution"])el(name).toggleAttribute("hidden",!isOpen);
     el("countyLegend").hidden=isOpen;el("countyMap").toggleAttribute("hidden",isOpen);
-    el("mapHelp").textContent=isOpen?"Hover or tap a section for details. Drag to pan; pinch or Ctrl+scroll to zoom, or use the buttons. Fit county restores the original view.":"Hover for county details. Click, tap or select a county to explore its COMTRS sections.";
+    el("mapHelp").textContent=isOpen?"Hover or tap a section for details. Drag to pan; pinch or scroll to zoom, or use the buttons. Fit county restores the original view.":"Hover for county details. Click, tap or select a county to explore its COMTRS sections.";
   }
   function disposeMap(reset){
     if(mapView){viewTransform=mapView.transform();mapView.destroy();mapView=null;}
@@ -147,7 +147,7 @@ window.PurSections=(()=>{
     const title=selectedAI===""?"All active ingredients":current.chemicals.find(x=>String(x[0])===selectedAI)?.[1]??"Selected ingredient";
     const values=records.filter(d=>d.pounds!==null);
     const subtotal=d3.sum(values,d=>d.pounds);
-    el("sectionMap").setAttribute("aria-label",active.county+" County COMTRS map, "+active.year+", "+title+". Drag to pan, Control plus scroll or zoom buttons to zoom. Arrow keys pan and plus or minus zoom.");
+    el("sectionMap").setAttribute("aria-label",active.county+" County COMTRS map, "+active.year+", "+title+". Drag to pan, mouse wheel or zoom buttons to zoom. Arrow keys pan and plus or minus zoom.");
     el("sectionReadout").textContent=title+" · "+fmt.format(subtotal)+" disclosed lb across "+values.length.toLocaleString()+" sections. Select a section to read its values.";
     const sectionSelect=el("sectionSelect");sectionSelect.replaceChildren(new Option("Choose a COMTRS section",""),...values.map(d=>new Option(d.feature.id,d.feature.id)));
     sectionSelect.disabled=values.length===0;

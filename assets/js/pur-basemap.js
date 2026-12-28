@@ -10,7 +10,7 @@ globalThis.PurBasemap=(()=>{
   const p1=34*rad,p2=40.5*rad,n=(m(p1)**2-m(p2)**2)/(q(p2)-q(p1)),C=m(p1)**2+n*q(p1),rho0=R*Math.sqrt(C)/n;
   const origin=Math.PI*R,world=2*origin,W=740,H=730,maxTileZoom=16;
   const baseURL="https://basemap.nationalmap.gov/arcgis/rest/services/";
-  const services={topo:"USGSTopo",imagery:"USGSImageryOnly"};
+  const services={relief:"USGSShadedReliefOnly",topo:"USGSTopo",imagery:"USGSImageryOnly"};
   const transformed=new WeakMap();
   function toMercator([x,y]){
     if(!Number.isFinite(x)||!Number.isFinite(y))throw Error("Invalid section coordinates");
@@ -50,7 +50,7 @@ globalThis.PurBasemap=(()=>{
     const tiles=[];
     for(let y=ys;y<=ye;y++)for(let x=xs;x<=xe;x++){
       const p=projection([-origin+x*span,origin-y*span]);
-      tiles.push({key:mode+":"+z+":"+x+":"+y,href:tileURL(mode,z,y,x),x:t.applyX(p[0]),y:t.applyY(p[1]),size:span*projection.scale()*t.k});
+      tiles.push({mode,key:mode+":"+z+":"+x+":"+y,href:tileURL(mode,z,y,x),x:t.applyX(p[0]),y:t.applyY(p[1]),size:span*projection.scale()*t.k});
     }
     return tiles;
   }
@@ -72,7 +72,7 @@ globalThis.PurBasemap=(()=>{
       layer.attr("transform",transform.toString());
       const tiles=tileGrid(projection,transform,basemap);
       const images=tileLayer.selectAll("image").data(tiles,d=>d.key).join(
-        enter=>enter.append("image").attr("class","pur-basemap-tile").attr("href",d=>d.href).attr("preserveAspectRatio","none")
+        enter=>enter.append("image").attr("class",d=>"pur-basemap-tile"+(d.mode==="relief"?" relief-tile":"")).attr("href",d=>d.href).attr("preserveAspectRatio","none")
           .on("error",function(){d3.select(this).classed("tile-error",true);tileState();})
           .on("load",function(){d3.select(this).classed("tile-error",false);tileState();}),
         update=>update,
@@ -84,7 +84,7 @@ globalThis.PurBasemap=(()=>{
     }
     const zoom=d3.zoom().extent([[0,0],[W,H]])
       .scaleExtent([.75,maxK]).translateExtent([[-W*.6,-H*.6],[W*1.6,H*1.6]])
-      .filter(event=>!event.button&&(event.type!=="wheel"||event.ctrlKey||event.metaKey))
+      .filter(event=>!event.button&&(!event.ctrlKey||event.type==="wheel"))
       .clickDistance(5)
       .on("zoom",event=>{transform=event.transform;refresh();});
     svg.call(zoom);
