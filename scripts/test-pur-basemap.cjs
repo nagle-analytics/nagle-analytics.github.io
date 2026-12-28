@@ -17,10 +17,10 @@ for(const county of fs.readdirSync(data).filter(n=>/^\d\d$/.test(n))){
   const projection=d3.geoIdentity().reflectY(true).fitExtent([[26,30],[714,700]],geo);
   for(const scale of [.75,1,2,16,128]){
     const t=d3.zoomIdentity.translate(370,365).scale(scale).translate(-370,-365);
-    for(const mode of ["topo","imagery"]){
+    for(const mode of ["relief","topo","imagery"]){
       const tiles=B.tileGrid(projection,t,mode);
       assert(tiles.length>0&&tiles.length<=64,"Unexpected visible tile count");
-      assert(tiles.every(x=>x.href.startsWith("https://basemap.nationalmap.gov/arcgis/rest/services/"+(mode==="topo"?"USGSTopo":"USGSImageryOnly")+"/MapServer/tile/")&&Number.isFinite(x.x)&&Number.isFinite(x.y)&&x.size>0));
+      assert(tiles.every(x=>x.href.startsWith("https://basemap.nationalmap.gov/arcgis/rest/services/"+({relief:"USGSShadedReliefOnly",topo:"USGSTopo",imagery:"USGSImageryOnly"}[mode])+"/MapServer/tile/")&&Number.isFinite(x.x)&&Number.isFinite(x.y)&&x.size>0));
       assert(tiles.some(x=>x.x<=0&&x.x+x.size>=0&&x.y<=0&&x.y+x.size>=0),"Tiles do not cover viewport origin");
       assert(tiles.some(x=>x.x<=740&&x.x+x.size>=740&&x.y<=730&&x.y+x.size>=730),"Tiles do not cover viewport far corner");
       checked++;
@@ -28,5 +28,5 @@ for(const county of fs.readdirSync(data).filter(n=>/^\d\d$/.test(n))){
     assert.deepEqual(B.tileGrid(projection,t,"none"),[]);
   }
 }
-assert.equal(checked,580);
-console.log("USGS basemap: independent projection, 58 county geometries, 580 bounded tile views, URL allowlist and no-basemap checks passed.");
+assert.equal(checked,870);
+console.log("USGS basemap: independent projection, 58 county geometries, 870 bounded tile views, URL allowlist and no-basemap checks passed.");
