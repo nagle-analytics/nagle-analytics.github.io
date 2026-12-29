@@ -20,9 +20,9 @@ for(const [file,accent] of Object.entries(expected)){
  const html=fs.readFileSync(path.join(root,file),"utf8");
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
- assert(styles.includes("assets/css/theme.css?v=20261228-nav"),file);
+ assert(styles.includes("assets/css/theme.css?v=20261228-unified-motion"),file);
  assert(styles.includes("assets/css/navigation.css?v=20261228-dividers"),file);
- assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-warm-ivory":"assets/css/theme.css?v=20261228-nav"),file+" stylesheet order");
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-unified-motion":"assets/css/theme.css?v=20261228-unified-motion"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
  assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
@@ -63,29 +63,31 @@ assert.equal((theme.match(/--page-paper:/g)||[]).length,1);
 assert(!home.includes('--page-paper:'));
 for(const file of Object.keys(expected)) {
  const html=fs.readFileSync(path.join(root,file),"utf8");
- const animated=["index.html","viz-gallery.html","maps.html"].includes(file);
+ const animated=true;
  assert.equal(html.includes("data-background-motion"),animated,file+" animation opt-in");
  assert.equal(html.includes('id="dynamic-bg"'),animated,file+" canvas");
  assert.equal(html.includes('id="motionToggle"'),animated,file+" pause control");
- assert.equal(html.includes('assets/js/home.js?v=20261228-warm-ivory'),animated,file+" animation script");
+ assert.equal(html.includes('assets/js/home.js?v=20261228-unified-motion'),animated,file+" animation script");
 }
 assert(theme.includes("body[data-background-motion]"));
 assert(theme.includes("body[data-theme] footer"));
 
-console.log("Gallery wording, all nine matching line icons and shared ivory and three animated pages verified.");
+console.log("Gallery wording, all nine matching line icons and shared ivory and all fourteen animated pages verified.");
 
 const vm=require("node:vm");
 const motionScript=fs.readFileSync(path.join(root,"assets/js/home.js"),"utf8");
-for(const [hasYear,isNarrow,isReduced] of [[true,false,false],[false,false,false],[false,true,false],[false,false,true]]) {
+for(const [yearTag,isNarrow,isReduced] of [["SPAN",false,false],["SELECT",false,false],[null,false,false],[null,true,false],[null,false,true]]) {
  let scheduled=0; let listener; let arcs=0;
- const year={};
+ const year={tagName:yearTag,textContent:"2024"};
  const toggle={hidden:true,addEventListener(type,fn){if(type==="click")listener=fn;}};
  const ctx={setTransform(){},clearRect(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},fill(){},arc(){arcs++;}};
  const canvas={getContext(){return ctx;}};
  const main={getBoundingClientRect(){return {left:100,right:1300};}};
- const document={hidden:false,getElementById(id){return {year:hasYear?year:null,"dynamic-bg":canvas,"main-content":main,motionToggle:toggle}[id];},addEventListener(){}};
+ const document={hidden:false,getElementById(id){return {year:yearTag?year:null,"dynamic-bg":canvas,"main-content":main,motionToggle:toggle}[id];},addEventListener(){}};
  const window={innerWidth:1400,innerHeight:900,devicePixelRatio:1,matchMedia(q){return {matches:q.includes("max-width")?isNarrow:isReduced,addEventListener(){}};},addEventListener(){}};
  vm.runInNewContext(motionScript,{document,window,requestAnimationFrame(){scheduled++;return scheduled;},cancelAnimationFrame(){scheduled--;}});
+ if(yearTag==="SELECT")assert.equal(year.textContent,"2024");
+ if(yearTag==="SPAN")assert.equal(year.textContent,new Date().getFullYear());
  if(isNarrow||isReduced){assert.equal(scheduled,0);assert(toggle.hidden);assert.equal(arcs,0);}
  else{assert.equal(scheduled,1);assert(!toggle.hidden);assert(arcs>0);listener();assert.equal(scheduled,0);assert.equal(toggle.textContent,"Resume background animation");listener();assert.equal(scheduled,1);}
 }
@@ -114,3 +116,11 @@ assert(nav.includes("font: 650 13px/17px"));
 for(const group of ["california-pesticides.html","air-monitoring.html","produce-residues.html","articles.html"]) assert(nav.includes('[href="'+group+'"]'));
 assert(nav.includes('background: #c8bfb1; pointer-events: none;'));
 console.log("Larger labels and original four group dividers verified.");
+
+const feature=homeHtml.match(/<section id="featured"[^>]*>[^]*?<\/section>/)[0];
+assert(feature.includes('class="feature-copy is-featured"'));
+assert(feature.includes('class="feature-preview"'));
+assert(!feature.includes('class="pesticide-feature"'));
+assert(feature.includes("Explore the atlas"));
+assert(home.includes(".home .is-featured"));
+console.log("Compact featured atlas and untouched dashboard year controls verified.");
