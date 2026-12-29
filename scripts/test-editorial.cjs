@@ -20,8 +20,9 @@ for(const [file,accent] of Object.entries(expected)){
  const html=fs.readFileSync(path.join(root,file),"utf8");
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
- assert(styles.includes("assets/css/theme.css?v=20261228-warm-ivory"),file);
- assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-warm-ivory":"assets/css/theme.css?v=20261228-warm-ivory"),file+" stylesheet order");
+ assert(styles.includes("assets/css/theme.css?v=20261228-nav"),file);
+ assert(styles.includes("assets/css/navigation.css?v=20261228-nav"),file);
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-warm-ivory":"assets/css/theme.css?v=20261228-nav"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
  assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
@@ -89,3 +90,22 @@ for(const [hasYear,isNarrow,isReduced] of [[true,false,false],[false,false,false
  else{assert.equal(scheduled,1);assert(!toggle.hidden);assert(arcs>0);listener();assert.equal(scheduled,0);assert.equal(toggle.textContent,"Resume background animation");listener();assert.equal(scheduled,1);}
 }
 console.log("Decorative motion works with and without home copyright; pause, narrow screens and reduced motion passed.");
+
+const nav=fs.readFileSync(path.join(root,"assets/css/navigation.css"),"utf8");
+assert(nav.includes("background: #fcf8f2"));
+assert(nav.includes("box-sizing: border-box"));
+assert(nav.includes("min-height: 0; height: auto"));
+assert(nav.includes("min-height: 28px"));
+assert(nav.includes('a[aria-current="page"]'));
+assert(contrast("435057","fcf8f2")>=4.5);
+assert(contrast("293f45","fcf8f2")>=4.5);
+let normalized=null;
+for(const file of Object.keys(expected)) {
+ const html=fs.readFileSync(path.join(root,file),"utf8");
+ const header=html.match(/<header class="nav site-nav">[^]*?<\/header>/)[0];
+ const links=[...header.matchAll(/<a[^>]*href="([^"]+)"[^>]*>/g)].map(m=>m[1]);
+ assert.equal(links.length,16,file);
+ if(!normalized) normalized=links;
+ else assert.deepEqual(links,normalized,file+" identical navigation destinations");
+}
+console.log("Shared warm navigation, consistent destinations, contrast and sizing tokens verified.");
