@@ -1,0 +1,52 @@
+{
+  "fetched": "2026-12-29T09:06:19.153114+00:00",
+  "sessions": [
+    {
+      "key": 11436,
+      "file": "11436.json",
+      "name": "United Arab Emirates \u00b7 Yas Marina Circuit",
+      "date": "2026-12-06",
+      "year": 2026
+    },
+    {
+      "key": 11428,
+      "file": "11428.json",
+      "name": "Qatar \u00b7 Lusail",
+      "date": "2026-11-29",
+      "year": 2026
+    },
+    {
+      "key": 9839,
+      "file": "9839.json",
+      "name": "United Arab Emirates \u00b7 Yas Marina Circuit",
+      "date": "2025-12-07",
+      "year": 2025
+    },
+    {
+      "key": 9869,
+      "file": "9869.json",
+      "name": "Brazil \u00b7 Interlagos",
+      "date": "2025-11-09",
+      "year": 2025
+    },
+    {
+      "key": 9947,
+      "file": "9947.json",
+      "name": "United Kingdom \u00b7 Silverstone",
+      "date": "2025-07-06",
+      "year": 2025
+    }
+  ],
+  "sessions_source": [
+    {
+      "url": "https://api.openf1.org/v1/sessions?year=2025&session_name=Race",
+      "sha256": "37b519c799c25870245a999875d18b887870868d47be57367638985842ab1f01",
+      "rows": 24
+    },
+    {
+      "url": "https://api.openf1.org/v1/sessions?year=2026&session_name=Race",
+      "sha256": "52787f06c872631b6530509944e592275bc52d2c01d3ae4d846a59e75e93eb97",
+      "rows": 25
+    }
+  ]
+}

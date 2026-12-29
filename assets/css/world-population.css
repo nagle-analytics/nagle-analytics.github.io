@@ -1,0 +1,33 @@
+.population-atlas {--pop-ink:#202b49;--pop-main:#434f9a;--pop-other:#068489;--pop-muted:#65718a;--pop-pale:#e3e8f7;--pop-paper:#f6f7fc}
+.population-atlas svg {width:100%;height:auto;display:block;font-family:inherit;overflow:visible}
+.pop-source,.pop-note {font-size:.85rem;color:var(--pop-muted);line-height:1.65}
+.pop-source span{padding:0 .45em}.pop-timeline{display:grid;grid-template-columns:minmax(180px,1fr) 2.5fr;align-items:center;gap:2rem}
+.pop-time-label{display:grid;gap:.4rem}.pop-time-label output{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:650;line-height:1;color:var(--pop-main);font-variant-numeric:tabular-nums}
+.pop-period{font-weight:600;color:var(--pop-main);font-size:.9rem}
+.pop-slider-wrap>label{display:block;font-weight:650;margin-bottom:.5rem}
+.pop-slider-row{display:flex;align-items:center;gap:1rem}
+.pop-slider-row input{width:100%;accent-color:var(--pop-main)}
+.pop-slider-row button{white-space:nowrap;color:white;background:var(--pop-main);padding:.6rem .9rem;border:none;border-radius:.45rem;cursor:pointer}
+.pop-years{display:flex;justify-content:space-between;font-size:.75rem;color:var(--pop-muted);margin-top:.5rem}
+.pop-kpis .kpi{display:grid;gap:.6rem}.pop-kpis strong{font-size:clamp(1.6rem,3vw,2.8rem);color:var(--pop-main);font-variant-numeric:tabular-nums}.pop-kpis small{color:var(--pop-muted)}
+.pop-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.pop-panel-head>div:first-child{flex:1 1 420px}.pop-panel-head p{max-width:72ch}
+.pop-panel-head label{display:grid;gap:.4rem;font-size:.84rem;font-weight:600;min-width:170px;max-width:100%}
+.pop-panel-head select{font:inherit;color:var(--pop-ink);background:white;padding:.65rem .8rem;border:1px solid #a2aac3;border-radius:.45rem;max-width:100%;min-width:0}
+.pop-map{margin-top:1.2rem;background:linear-gradient(180deg,#f0f4fd,#f8fafc);border-radius:.75rem}
+.pop-map svg .country{stroke:white;stroke-width:.5;transition:fill .18s ease;cursor:pointer}
+.pop-map svg .country:hover,.pop-map svg .country:focus{stroke:#192348;stroke-width:1.8;outline:none}
+.pop-map svg .country.selected{stroke:#172238;stroke-width:1.5}
+.pop-legend{display:flex;align-items:center;justify-content:center;gap:.9rem;flex-wrap:wrap;font-size:.82rem;margin:1rem auto;color:var(--pop-ink)}
+.pop-legend .scale{display:flex;gap:.3rem;align-items:center}.pop-legend i,.pop-sex-legend i{display:inline-block;width:1.1em;height:1.1em;border:1px solid #a8b0c4;vertical-align:middle;margin-right:.3rem;border-radius:2px}
+.pop-map-detail{min-height:1.5em;text-align:center;color:var(--pop-main);font-weight:650}
+.pop-selectors{display:flex;gap:.75rem;flex-wrap:wrap;max-width:100%}
+.pop-country-summary{margin:1rem 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.pop-summary-card{border:1px solid #d5dced;border-top:4px solid var(--pop-main);border-radius:.6rem;background:#fff;padding:1.15rem}.pop-summary-card:nth-child(2){border-top-color:var(--pop-other)}
+.pop-summary-card h3{margin:0 0 .6rem;color:var(--pop-ink)}.pop-summary-card dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:.5rem .8rem;font-size:.9rem;align-items:center}.pop-summary-card dt{color:var(--pop-muted)}.pop-summary-card dd{margin:0;font-weight:650;text-align:right}
+.pop-chart-header{display:flex;gap:.7rem;align-items:baseline;flex-wrap:wrap;margin-top:1.4rem}.pop-chart-header span{font-size:.86rem;color:var(--pop-muted)}
+.pop-pyramids{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.pop-pyramids h3{text-align:center;font-size:1rem;color:var(--pop-ink)}
+.pop-sex-legend{display:flex;gap:1.3rem;justify-content:center;font-size:.9rem}.pop-sex-legend span:first-child i{background:#586db4}.pop-sex-legend span:last-child i{background:#af6d9e}
+.pop-error{padding:1rem;background:#fff3f3;border:1px solid #943c43;color:#943c43;border-radius:5px}
+@media(max-width:700px){.pop-timeline{grid-template-columns:1fr;gap:.7rem}.pop-country-summary,.pop-pyramids{grid-template-columns:1fr}.pop-panel-head label{min-width:135px}.pop-selectors{width:100%}.pop-selectors label{flex:1}.pop-map svg{min-height:250px}.pop-years{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.pop-map svg .country{transition:none}}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://s3.tradingview.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src 'self' https://www.tradingview-widget.com https://s.tradingview.com https://www.tradingview.com; object-src 'none'; base-uri 'self'; font-src 'self'">
+<meta name="description" content="Compare SEC-reported company fundamentals, annual earnings, and market charts.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><title>Market Intelligence | Nagle Analytics</title>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/market-intelligence.css">
+<script defer src="assets/vendor/d3-7.9.0.min.js"></script>
+<script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/market-intelligence.js"></script>
+</head>
+<body data-theme="markets">
+<header id="site-header"></header>
+<main class="page">
+<section class="page-hero market-hero">
+<div><p class="eyebrow">Markets / 01 · Company research</p><h1>Market <em>Intelligence</em></h1><p class="lede">Look beyond the ticker. Explore the financial engines of major U.S.-listed companies, compare reported earnings and margins, and open licensed market-price charts.</p></div>
+<div class="market-hero-note"><span>01 / SIGNAL</span><strong>Fundamentals<br>over noise.</strong><small>SEC filings · US GAAP · USD</small></div>
+</section>
+<section class="panel market-controls" aria-label="Company selection">
+<div><p class="eyebrow">Your research desk</p><h2>Build your comparison</h2><p>Choose up to five companies. Search by ticker or company name.</p></div>
+<div class="controls"><label for="market-ticker">Search ticker or company</label><input id="market-ticker" type="search" list="market-tickers" placeholder="e.g. NVDA, Apple..." autocomplete="off"><datalist id="market-tickers"></datalist><button id="market-add" type="button">Add company</button><label for="market-primary">Focus company</label><select id="market-primary"></select></div>
+<div id="market-chips" class="market-chips" aria-label="Selected companies"></div><p id="market-status" role="status" aria-live="polite">Loading SEC snapshot…</p>
+</section>
+<section class="kpi-grid market-kpis" id="market-kpis" aria-label="Latest reported annual results"></section>
+<section class="chart-grid market-chart-grid">
+<article class="panel">
+<p class="eyebrow">02 / Growth trajectory</p><h2>Compare annual fundamentals</h2>
+<div class="controls"><label for="market-metric">Measure</label><select id="market-metric"><option value="index">Revenue index (first common year = 100)</option><option value="revenue">Annual revenue ($B)</option><option value="netIncome">Annual net income ($B)</option><option value="eps">Diluted earnings per share ($)</option></select></div>
+<div class="market-chart" id="market-growth"></div><p id="market-growth-note" class="market-note"></p>
+</article>
+<article class="panel">
+<p class="eyebrow">03 / Profitability</p><h2>Margins over time</h2>
+<div class="controls"><label for="market-margin">Margin measure</label><select id="market-margin"><option value="netIncome">Net margin</option><option value="operatingIncome">Operating margin</option><option value="grossProfit">Gross margin</option></select></div>
+<div class="market-chart" id="market-margins"></div><p class="market-note">Margin = corresponding profit or income divided by revenue, for the same period. Missing facts are left blank.</p>
+</article>
+</section>
+<section class="panel">
+<p class="eyebrow">04 / Market structure</p><h2>Sector fundamentals heatmap</h2>
+<p>Explore the curated company universe. Size represents latest annual revenue; color represents latest annual net margin. These are accounting measures, not market capitalization or stock returns.</p>
+<div id="market-heatmap" class="market-chart market-heatmap"></div><div class="market-scale" aria-label="Net margin color legend"><span>−20%</span><i></i><span>+40%</span></div>
+</section>
+<section class="panel">
+<p class="eyebrow">05 / Company scorecard</p><h2>Financial snapshot</h2><p>Latest reported full-year amounts, with revenue sparklines since 2015. Select a company row to focus it.</p>
+<div class="market-table-wrap"><table class="market-table"><thead><tr><th>Company</th><th>Period end</th><th>Revenue</th><th>Net income</th><th>Net margin</th><th>Revenue trend</th><th>Filing</th></tr></thead><tbody id="market-table"></tbody></table></div>
+</section>
+<section class="panel market-prices">
+<div class="market-block-head"><div><p class="eyebrow">06 / Market prices</p><h2>TradingView chart desk</h2><p>Interactive candlesticks and symbol comparisons, hosted by TradingView. Market prices may be delayed or restricted by exchange or region.</p></div><button type="button" id="market-load-chart">Enable price chart</button></div>
+<div class="market-widget" id="market-price-widget"><div class="market-widget-placeholder"><span>MARKET DATA CONNECTION</span><strong>External chart disabled</strong><p>Enable to connect to TradingView. If blocked by your browser, use the direct chart link below. No price data is stored by Nagle Analytics.</p></div></div>
+<p class="market-note">For normalized price-performance comparisons, open the provider chart and use its compare / percentage scale tools. Revenue indexing above is not a price-return chart. <a id="market-tv-link" href="https://www.tradingview.com/" target="_blank" rel="noopener noreferrer">Open TradingView</a>.</p>
+</section>
+<section class="panel market-prices">
+<div class="market-block-head"><div><p class="eyebrow">07 / Market breadth</p><h2>Stock market sector heatmap</h2><p>Provider-hosted U.S. stock performance heatmap. This is separate from company fundamentals; if the embed is blocked, open the provider directly.</p></div><button type="button" id="market-load-heatmap">Enable stock heatmap</button></div>
+<div class="market-widget" id="market-price-heatmap"><div class="market-widget-placeholder"><span>MARKET DATA CONNECTION</span><strong>External heatmap disabled</strong><p>Enable to connect to TradingView or open the provider directly.</p></div></div>
+<p class="market-note"><a href="https://www.tradingview.com/heatmap/stock/" target="_blank" rel="noopener noreferrer">Open TradingView stock heatmap</a>.</p>
+</section>
+<section class="panel market-method"><p class="eyebrow">Data notes</p><h2>What these numbers mean</h2><ul><li id="market-vintage">SEC Company Facts snapshot: loading.</li><li>Coverage is deliberately curated; companies are not a representative market index. Fiscal-year data are grouped by calendar year of period end; company fiscal calendars differ.</li><li>Annual facts come from 10-K and 10-K/A filings. Each observation may have a different filing accession and revision date. Comparisons are in reported USD, not adjusted for inflation, exchange rates, or share splits; diluted earnings per share may reflect retroactive split adjustments.</li><li>Revenue indexes use a shared fiscal-end year; no stock returns, dividends, or price estimates are manufactured. External market data are rendered only in provider widgets at the user's request.</li><li>Accounting standards and line-item definitions vary by company; missing values are not treated as zero.</li></ul>
+<p><a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener noreferrer">SEC EDGAR API documentation</a> · <a href="https://www.tradingview.com/widget/" target="_blank" rel="noopener noreferrer">TradingView widgets</a> · <a href="data/markets/company-facts.json" download>Download snapshot JSON</a></p><p>For education and research only; not investment advice.</p>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>
