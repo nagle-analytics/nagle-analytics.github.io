@@ -1,37 +1,32 @@
-# Nagle Analytics
+# Nagle Analytics — Global data studio
 
-Independent public-data dashboards for California pesticide use, sales, environmental monitoring, oversight, and public health. All data are drawn from official publicly available sources; these visualizations are not official agency products or health/risk assessments.
+A ground-up, separate redesign of the Nagle Analytics portfolio, with four collection themes and nine D3 dashboards. The studio is an independent, noncommercial educational project, separate from California Pesticide Data Explorer.
 
-## Dashboard portfolio
+## Browse the studio
 
-- `california-pesticides.html` — California Pesticide Use Atlas
-- `1-3-d-fumigation.html` — 1,3-D Use & Fumigation Trends
-- `california-pesticide-sales.html` — California Pesticide Sales
-- `air-monitoring.html` — California Air Monitoring Network
-- `surface-water.html` — California Surface Water Pesticide Atlas
-- `groundwater.html` — California Groundwater Monitoring Atlas
-- `produce-residues.html` — Fresh Produce Pesticide Residue Explorer
-- `pesticide-enforcement.html` — Pesticide Enforcement & Compliance
-- `pesticide-illness.html` — Pesticide Illness Surveillance
+| Collection | Dashboard | Source and scope |
+|---|---|---|
+| Markets | [Market Intelligence](market-intelligence.html) | SEC EDGAR company facts for 24 curated public companies; sector fundamentals and optional TradingView-hosted quote/candlestick/market heatmap widgets, no redistributed exchange price dataset. [Methods](docs/markets.md) |
+| Sports | [World Football Tracker](world-football.html) | OpenFootball completed results for five domestic leagues; FIFA World Cup and UEFA Euro selected tournament editions; coverage and snapshots indicated, not live. [Methods](docs/football.md) |
+| Sports | [Formula 1 Race Lab](formula-1.html) | OpenF1 historical race, lap, pit, tire and bounded telemetry samples; initially three 2025 races. [Methods](docs/formula1.md) |
+| People & Health | [World Population Atlas](world-population.html) | UN WPP 2024, 237 countries or areas and a world aggregate, 1950–2100; estimates and medium projections separate, age-by-sex series. [Methods](docs/population.md) |
+| People & Health | [Global Disease Outbreak Watch](disease-outbreaks.html) | WHO DON official notice metadata, 100 reports; CDC, WOAH and news discovery linked separately. Reports are not case counts or comprehensive active-outbreak determinations. [Methods](docs/outbreaks.md) |
+| People & Health | [Global Development Atlas](global-development.html) | World Bank WDI, 217 economies, indicators and paired series through 2024; missing values separate. [Methods](docs/development.md) |
+| People & Health | [Global Displacement & Migration](global-displacement.html) | UNHCR country aggregates and displacement stocks, 2015–2025; origin–asylum links are stocks, not movements or travel paths. [Methods](docs/displacement.md) |
+| Our Planet | [Earthquake Monitor](earthquakes.html) | USGS recent snapshot and optional public data refresh; magnitude/depth, time lapse, globe and official links. Not an emergency alert service. [Methods](docs/earthquakes.md) |
+| Our Planet | [Planet Climate Dashboard](planet-climate.html) | NASA GISTEMP v4 annual, monthly and selected mapped grid periods; data through November 2026. [Methods](docs/climate.md) |
 
-The dark animated homepage links to the nine dashboards. The light editorial gallery, maps, methods and About pages use a consistent navigation. Sources, scope, reporting periods and limitations are documented on each dashboard and with its data files.
+## Local development
 
-## Structure and reproduction
+From the directory containing index.html, run `python -m http.server 8000` and open http://localhost:8000. Browser fetches of local JSON/CSV require an HTTP origin; directly opening index.html as a file is not equivalent to the hosted site.
 
-- `assets/css/` — shared navigation and page styles.
-- `assets/js/` — D3 interactive charts and filters.
-- `assets/preview/` — data-derived card previews.
-- `data/` — public aggregate snapshots, source metadata and associated README files.
-- `scripts/` — reproducible data preparation and validation.
+- `assets/css/site.css`: shared shell, mobile layout, and four independent palettes.
+- `assets/js/site.js`: shared navigation and footer.
+- `assets/vendor/d3-7.9.0.min.js`: pinned D3 build with vendor license.
+- `data/`: verified public snapshots with source metadata and notes; no credentials or private data.
+- `scripts/`: data preparation and validated automated refresh runner.
+- `docs/`: detailed sources, methods, limitations and refresh directions.
 
-### Pesticide use and sales
+## Publication and updates
 
-PUR displays the latest ten official complete years, 2015–2024, with 2014 archive comparison for 2015. The complete verified public archive (1990–2024) remains in the repository for reproducibility. The statewide line defaults to the 2024 annual report Table 16, separately from the county snapshots. No partial official PUR release is included. MillPay displays ten complete years 2016–2025 plus partial 2026, in a matched reporting-year control. Sales are not pesticide use. See individual data READMEs.
-
-### Environmental monitoring, residue and compliance
-
-These datasets use different sampling, reporting and measurement definitions. Site/chemical result counts do not represent exposed people or statewide environmental prevalence. Published aggregate data preserve reporting limitations; missing and unavailable values are kept distinct from zeros. The data processing documentation provides direct official source links.
-
-## Preview locally
-
-Serve the project root over HTTP, e.g. `python -m http.server 8000`, and open http://localhost:8000. Verify mobile and desktop navigation, accessibility, controls and source links before publishing changes. Keep full public source history, version snapshots and test data preparation before updating any dashboard.
+The site is a noncommercial educational portfolio. Source-specific terms apply; no market-price dataset is redistributed. Refresh cadence and validation details are in [Automatic data updates](docs/automatic-data-updates.md). Review source terms, attribution and data validation before adding or updating datasets. The California Pesticide Data Explorer remains a separate project.

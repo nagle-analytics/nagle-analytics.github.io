@@ -1,0 +1,161 @@
+{
+  "fetched": "2026-12-29T05:17:12.927054+00:00",
+  "datasets": [
+    {
+      "name": "English Premier League 2025/26",
+      "league": "Premier League",
+      "season": "2025-26",
+      "file": "2025-26-en.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json",
+      "sha256": "d6070bdf731546ccf97767f062e8af4bd26dd309dee69f6092025bf9c78f43c1",
+      "total": 380,
+      "completed": 380,
+      "latest_completed": "2026-05-24",
+      "tournament": false
+    },
+    {
+      "name": "English Premier League 2026/27",
+      "league": "Premier League",
+      "season": "2026-27",
+      "file": "2026-27-en.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "sha256": "bb91f0ab3e8359df163bb9ec98549bfed85e200dd4c32f3bd606b5890d932dd2",
+      "total": 380,
+      "completed": 50,
+      "latest_completed": "2026-09-20",
+      "tournament": false
+    },
+    {
+      "name": "Deutsche Bundesliga 2025/26",
+      "league": "Bundesliga",
+      "season": "2025-26",
+      "file": "2025-26-de.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json",
+      "sha256": "17d0999db6281e6365823acdbce41a4f01dd469eac63e1f897e4e47c02906672",
+      "total": 306,
+      "completed": 306,
+      "latest_completed": "2026-05-16",
+      "tournament": false
+    },
+    {
+      "name": "Deutsche Bundesliga 2026/27",
+      "league": "Bundesliga",
+      "season": "2026-27",
+      "file": "2026-27-de.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "sha256": "07fab65d4a1de8ce4c8472da9ccf4d1d2b145ecd5abdc5b6d4250a5c119d7681",
+      "total": 306,
+      "completed": 36,
+      "latest_completed": "2026-09-20",
+      "tournament": false
+    },
+    {
+      "name": "Spain Primera Divisi\u00f3n 2025/26",
+      "league": "La Liga",
+      "season": "2025-26",
+      "file": "2025-26-es.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/es.1.json",
+      "sha256": "b40397d8e62c640138548d57a1a9f76150549213d2a07fcbbb90ed0eabc6ccea",
+      "total": 380,
+      "completed": 380,
+      "latest_completed": "2026-05-24",
+      "tournament": false
+    },
+    {
+      "name": "Spain Primera Divisi\u00f3n 2026/27",
+      "league": "La Liga",
+      "season": "2026-27",
+      "file": "2026-27-es.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/es.1.json",
+      "sha256": "4b1a9906e3f2b279a1f25497a38f2f58e21ec19ea726b882fa646da7c07bc0e0",
+      "total": 380,
+      "completed": 69,
+      "latest_completed": "2026-09-20",
+      "tournament": false
+    },
+    {
+      "name": "Italian Serie A 2025/26",
+      "league": "Serie A",
+      "season": "2025-26",
+      "file": "2025-26-it.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/it.1.json",
+      "sha256": "28f7773dea86345aeb0cbb4aff2f90231033f7ed855219e70fdd1cf45d4d7e7f",
+      "total": 380,
+      "completed": 380,
+      "latest_completed": "2026-05-24",
+      "tournament": false
+    },
+    {
+      "name": "Italian Serie A 2026/27",
+      "league": "Serie A",
+      "season": "2026-27",
+      "file": "2026-27-it.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.1.json",
+      "sha256": "721a6c220fecb8208287e41401fa2fce652cd23765ce58a39bf98cdaa3d528ad",
+      "total": 380,
+      "completed": 50,
+      "latest_completed": "2026-09-20",
+      "tournament": false
+    },
+    {
+      "name": "Brasileiro S\u00e9rie A 2025",
+      "league": "Brasileir\u00e3o",
+      "season": "2025",
+      "file": "2025-br.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2025/br.1.json",
+      "sha256": "0fcc4647256b2e1f58b50f1372b751aeb7e6aacb5b8cd747579dd7ab71303fbb",
+      "total": 380,
+      "completed": 380,
+      "latest_completed": "2025-12-07",
+      "tournament": false
+    },
+    {
+      "name": "Brasileiro S\u00e9rie A 2026",
+      "league": "Brasileir\u00e3o",
+      "season": "2026",
+      "file": "2026-br.1.json",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026/br.1.json",
+      "sha256": "828be04070293393096d88f13c9e7f06784516963843ff09ba47fedd08c4e171",
+      "total": 380,
+      "completed": 277,
+      "latest_completed": "2026-09-20",
+      "tournament": false
+    },
+    {
+      "name": "World Cup 2022",
+      "league": "FIFA World Cup",
+      "season": "2022",
+      "file": "worldcup.json-2022-worldcup.json",
+      "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2022/worldcup.json",
+      "sha256": "f4f0499c30076bc8e3702f400765900797fb22212a32aaa8137e1dfc49449a68",
+      "total": 64,
+      "completed": 64,
+      "latest_completed": "2022-12-18",
+      "tournament": true
+    },
+    {
+      "name": "World Cup 2026",
+      "league": "FIFA World Cup",
+      "season": "2026",
+      "file": "worldcup.json-2026-worldcup.json",
+      "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json",
+      "sha256": "0ae2c18109b5aa86bc11928b43586ca430c234804d5bbf808d2c3bf2051ecfca",
+      "total": 104,
+      "completed": 104,
+      "latest_completed": "2026-07-19",
+      "tournament": true
+    },
+    {
+      "name": "Euro 2024",
+      "league": "UEFA Euro",
+      "season": "2024",
+      "file": "euro.json-2024-euro.json",
+      "source": "https://raw.githubusercontent.com/openfootball/euro.json/master/2024/euro.json",
+      "sha256": "fdb4b858cc88603e69fe3b1ce34923fc6b69a774d4c8416f2d166ea57c556609",
+      "total": 51,
+      "completed": 51,
+      "latest_completed": "2024-07-14",
+      "tournament": true
+    }
+  ]
+}

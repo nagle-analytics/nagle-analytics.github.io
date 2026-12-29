@@ -1,0 +1,34 @@
+.outbreak-watch {--outbreak-ink:#315c54;--outbreak-accent:#397c72;--outbreak-pale:#e5f2ee;--outbreak-mid:#8ac3b2;--outbreak-map0:#e2e7e2}
+.outbreak-watch .outbreak-status{display:inline-flex;align-items:center;gap:.6rem;padding:.55rem .85rem;border:1px solid #8caaa4;border-radius:999px;background:#e9f2ef;color:#284f47;font-size:.9rem;font-weight:650}
+.outbreak-watch .outbreak-status::before{content:"";height:.55rem;width:.55rem;border-radius:50%;background:var(--outbreak-accent)}
+.outbreak-watch .outbreak-note{border-left:4px solid var(--outbreak-accent);padding:1rem 1.2rem;margin:1.2rem 0 1.6rem;background:#eaf3f0;color:#284c46;border-radius:.3rem;line-height:1.55}
+.outbreak-watch .outbreak-controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.8rem;margin:1.3rem 0}
+.outbreak-watch .outbreak-controls label{display:flex;flex-direction:column;gap:.35rem;font-size:.86rem;font-weight:650;flex:1 1 11rem;min-width:0}
+.outbreak-watch .outbreak-controls select{width:100%;min-height:42px;max-width:100%;padding:.5rem .65rem;border:1px solid #9caaa4;border-radius:.45rem;background:#fff;color:#183a33}
+.outbreak-watch button,.outbreak-watch .outbreak-news-links a{display:inline-block;min-height:42px;padding:.6rem 1rem;background:#285d51;border:1px solid #285d51;border-radius:.45rem;color:white;font-weight:650;text-decoration:none;cursor:pointer}
+.outbreak-watch button:focus-visible,.outbreak-watch a:focus-visible,.outbreak-watch select:focus-visible{outline:3px solid #776129;outline-offset:3px}
+.outbreak-watch .outbreak-map-shell{background:#f5f8f4;border:1px solid #d8e5dc;border-radius:.7rem;overflow:hidden}
+.outbreak-watch svg{width:100%;height:auto;display:block}
+.outbreak-watch svg text{font-family:inherit;fill:#374b45;font-size:12px}
+.outbreak-watch svg .outbreak-land{stroke:#fff;stroke-width:.65;cursor:pointer;transition:fill .15s}
+.outbreak-watch svg .outbreak-land:focus,.outbreak-watch svg .outbreak-land:hover{stroke:#213e35;stroke-width:2;outline:none}
+.outbreak-watch svg .outbreak-selected{stroke:#1e443b;stroke-width:2.75}
+.outbreak-watch .outbreak-map-detail{padding:.75rem 1rem;border-top:1px solid #d8e5dc;font-size:.95rem;background:#f7fbf8;color:#2f5347}
+.outbreak-watch .outbreak-legend{display:flex;flex-wrap:wrap;gap:.7rem 1rem;margin:.8rem 0}
+.outbreak-watch .outbreak-legend span{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem}
+.outbreak-watch .outbreak-legend i{display:block;width:1rem;height:1rem;border:1px solid #a2b6aa;border-radius:.15rem}
+.outbreak-watch .outbreak-caption{color:#4f625a;font-size:.87rem}
+.outbreak-watch .outbreak-table-wrap{overflow-x:auto;margin:1rem 0}
+.outbreak-watch .outbreak-table{width:100%;border-collapse:collapse;font-size:.91rem;min-width:610px;text-align:left}
+.outbreak-watch .outbreak-table th{padding:.8rem .6rem;background:#e4efeb;color:#24463e;border-bottom:1px solid #acbfba}
+.outbreak-watch .outbreak-table td{padding:.75rem .6rem;border-bottom:1px solid #dce6e1;vertical-align:top}
+.outbreak-watch .outbreak-table tbody tr:nth-child(even){background:#f3f7f4}
+.outbreak-watch .outbreak-table a,.outbreak-watch .outbreak-source-grid a,.outbreak-watch .outbreak-methods a{color:#235f51;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.outbreak-watch .outbreak-source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.outbreak-watch .outbreak-source-grid article{border:1px solid #ceddd5;background:#f7fbf7;border-radius:.7rem;padding:1.2rem}
+.outbreak-watch .outbreak-source-label{display:inline-block;padding:.3rem .55rem;border-radius:.3rem;background:#dbeee7;color:#244e41;font-size:.77rem;font-weight:650}
+.outbreak-watch .outbreak-news-links{display:flex;gap:.75rem;flex-wrap:wrap}
+.outbreak-watch .outbreak-news{background:#f4f4e9;border-color:#d8d6be}
+.outbreak-watch #outbreak-more[hidden]{display:none}
+@media(max-width:700px){.outbreak-watch .outbreak-source-grid{grid-template-columns:1fr}.outbreak-watch .outbreak-controls label{flex-basis:100%}.outbreak-watch .outbreak-map-detail{font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){.outbreak-watch svg .outbreak-land{transition:none}}

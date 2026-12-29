@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+.refresh-cache/
+.refresh.lock
+nagle-refresh-*/

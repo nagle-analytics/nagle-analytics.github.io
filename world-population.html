@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; font-src 'self'; form-action 'self'"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore world population, fertility, life expectancy and population aging from 1950 to 2100.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><title>World Population Atlas | Nagle Analytics</title>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/world-population.css">
+<script src="assets/vendor/d3-7.9.0.min.js" defer></script><script src="assets/js/site.js" defer></script><script src="assets/js/world-population.js" defer></script>
+</head>
+<body data-theme="people">
+<header id="site-header"></header>
+<main class="page population-atlas">
+<section class="page-hero">
+<p class="eyebrow">People &amp; Health / 01 — Demographic futures</p>
+<h1>World <em>Population Atlas</em></h1>
+<p class="lede">How did the world grow, and who will call it home in 2100? Explore the changing size, structure and longevity of 237 countries and areas across 151 years of UN population estimates and medium-variant projections.</p>
+<div class="pop-source">UN World Population Prospects 2024 <span>·</span> 1950–2100 <span>·</span> Official estimates and projections</div>
+</section>
+<p id="pop-error" role="status" class="pop-error" hidden></p>
+<section class="panel pop-timeline">
+<div class="pop-time-label"><span class="eyebrow">Explore any year</span><output id="pop-year" for="pop-slider">2023</output><span id="pop-period" class="pop-period">Historical estimate</span></div>
+<div class="pop-slider-wrap"><label for="pop-slider">Year</label><div class="pop-slider-row"><button type="button" id="pop-play" aria-pressed="false">▶ Play</button><input id="pop-slider" type="range" min="1950" max="2100" value="2023" step="1"></div><div class="pop-years"><span>1950</span><span>2023 estimate</span><span>2100</span></div></div>
+</section>
+<section class="kpi-grid pop-kpis" aria-label="Selected year world indicators">
+<article class="kpi"><span>World population</span><strong id="pop-world-total">—</strong><small id="pop-world-diff">Midyear population</small></article>
+<article class="kpi"><span>Life expectancy</span><strong id="pop-world-life">—</strong><small>Years at birth</small></article>
+<article class="kpi"><span>Fertility rate</span><strong id="pop-world-fertility">—</strong><small>Births per woman</small></article>
+<article class="kpi"><span>Age 65+</span><strong id="pop-world-65">—</strong><small>Share of population</small></article>
+</section>
+<section class="panel">
+<div class="pop-panel-head"><div><p class="eyebrow">01 / The demographic landscape</p><h2>The world at a glance</h2><p>Select a country on the map or use the country selectors below. Small islands and territories are included in the selectors even where the map cannot show them.</p></div><label for="pop-map-metric">Map indicator<select id="pop-map-metric"><option value="0">Population (fixed bands)</option><option value="1">Fertility rate</option><option value="2">Life expectancy</option><option value="3">Median age</option><option value="4">Population aged 65+</option></select></label></div>
+<div class="pop-map"><svg id="pop-map" viewBox="0 0 940 500" role="img" aria-label="Country map. Individual country paths can be selected using keyboard or mouse."></svg></div>
+<div id="pop-map-legend" class="pop-legend"></div><p id="pop-map-detail" aria-live="polite" class="pop-map-detail">Select or focus on a country to see its value.</p>
+<p class="pop-note">Boundaries and labels are for visualization only; Natural Earth 1:110m geography does not represent every UN statistical area independently.</p>
+</section>
+<section class="panel pop-compare">
+<div class="pop-panel-head"><div><p class="eyebrow">02 / Compare places</p><h2>Two countries, two stories</h2><p>Follow changes in selected indicators and see how the population structure differs at the selected year.</p></div><div class="pop-selectors"><label for="pop-first">Primary country<select id="pop-first"></select></label><label for="pop-second">Compare with<select id="pop-second"></select></label></div></div>
+<div id="pop-comparison" class="pop-country-summary"></div>
+<div class="pop-chart-header"><h3>Population pyramids</h3><span>Percentage of total population by sex and five-year age group</span></div>
+<div class="chart-grid pop-pyramids"><div><h3 id="pop-primary-label"></h3><svg id="pop-pyramid-a" viewBox="0 0 440 430" role="img" aria-label="Primary country age and sex population pyramid"></svg></div><div><h3 id="pop-secondary-label"></h3><svg id="pop-pyramid-b" viewBox="0 0 440 430" role="img" aria-label="Comparison country age and sex population pyramid"></svg></div></div>
+<div class="pop-sex-legend"><span><i></i>Male</span><span><i></i>Female</span></div>
+<p class="pop-note">Percentages refer to the full population of each country in each year; the pyramids share a horizontal scale at the selected year.</p>
+</section>
+<section class="panel">
+<div class="pop-panel-head"><div><p class="eyebrow">03 / The long view</p><h2>From history to projection</h2><p>The shaded area represents the UN medium projection, not observed outcomes. Select an indicator to compare the countries’ trajectories.</p></div><label for="pop-trend-metric">Compare indicator<select id="pop-trend-metric"><option value="0">Population</option><option value="1">Fertility rate</option><option value="2">Life expectancy</option><option value="3">Median age</option><option value="4">Population aged 65+</option></select></label></div>
+<svg id="pop-trend" viewBox="0 0 940 390" role="img" aria-label="Long-term country comparison line chart, historical estimates and projections"></svg>
+<div id="pop-trend-legend" class="pop-legend"></div>
+</section>
+<section class="panel">
+<div class="pop-panel-head"><div><p class="eyebrow">04 / Rankings</p><h2 id="pop-rank-title">Largest populations</h2><p>The top twelve countries and areas by the selected map indicator.</p></div></div>
+<svg id="pop-rank" viewBox="0 0 940 420" role="img" aria-label="Top twelve countries by selected indicator"></svg>
+</section>
+<section class="panel source-panel"><p class="eyebrow">Methods &amp; sources</p><h2>Read the numbers in context</h2><ul><li><a href="https://population.un.org/wpp/" target="_blank" rel="noopener">UN World Population Prospects 2024</a> (UN DESA Population Division): 1950–2023 historical estimates; 2024–2100 medium projection. Historical estimates are not necessarily direct census observations. Projections are conditional on demographic assumptions and carry uncertainty.</li><li>Midyear population, total fertility, life expectancy at birth, median age and age-by-sex data derive from the official WPP 2024 medium demographic and five-year age-group files. Age 65+ is calculated from the age files. Country definitions follow UN statistical geographies.</li><li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> public-domain 1:110m country boundaries. Some small countries and areas are not represented individually in this resolution. This atlas makes no claim concerning legal or political status of boundaries.</li></ul></section>
+</main>
+<footer id="site-footer"></footer>
+</body></html>

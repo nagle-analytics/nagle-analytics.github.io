@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; font-src 'self'; form-action 'self'"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><title>Global Disease Outbreak Watch | Nagle Analytics</title>
+<meta name="description" content="Explore official WHO outbreak reporting with a One Health perspective. Filter notices by country, disease and date.">
+<link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/disease-outbreaks.css">
+<script defer src="assets/vendor/d3-7.9.0.min.js"></script><script defer src="assets/js/site.js"></script><script defer src="assets/js/disease-outbreaks.js"></script>
+</head>
+<body data-theme="people">
+<header id="site-header"></header>
+<main class="page outbreak-watch">
+<section class="page-hero">
+<div class="eyebrow">PEOPLE &amp; HEALTH / ONE HEALTH</div>
+<h1>Global Disease <em>Outbreak Watch</em></h1>
+<p class="lede">Follow documented public-health notices across borders. Explore the connection between human, animal and environmental health without confusing reporting frequency with disease risk.</p>
+<div class="outbreak-status" id="outbreak-status" role="status">Loading official WHO report snapshot…</div>
+</section>
+<section class="kpi-grid" aria-label="Filtered snapshot summary">
+<div class="kpi"><span>Official notices</span><strong id="outbreak-total">—</strong><small>Distinct published WHO reports</small></div>
+<div class="kpi"><span>Named locations</span><strong id="outbreak-places">—</strong><small>Countries and areas in titles</small></div>
+<div class="kpi"><span>One Health topics</span><strong id="outbreak-interface">—</strong><small>Animal, vector, food/environment topics</small></div>
+<div class="kpi"><span>Latest publication</span><strong id="outbreak-latest">—</strong><small>Within the selected filters</small></div>
+</section>
+<div class="outbreak-note"><strong>Read this as a reporting atlas, not a risk map.</strong> A notice is a publication, not a new case or necessarily a new outbreak. Repeated updates may describe the same event. A blank country means no named report in this snapshot, not no disease. Current outbreak status must be checked with the issuing agency.</div>
+<section class="panel outbreak-explorer">
+<div class="eyebrow">01 / EXPLORE</div><h2>Locations named in notices</h2>
+<p>Use the map or menu to filter named locations. Reports without a named location remain in the overall counts, but not on the map.</p>
+<div class="controls outbreak-controls">
+<label>Publication window<select id="outbreak-period"><option value="90">Latest 90 days</option><option value="180">Latest 180 days</option><option value="365" selected>Latest 365 days</option><option value="all">Entire snapshot</option></select></label>
+<label>Disease or topic<select id="outbreak-disease"><option value="">All diseases</option></select></label>
+<label>One Health lens<select id="outbreak-topic"><option value="">All topics</option></select></label>
+<label>Named location<select id="outbreak-country"><option value="">Worldwide</option></select></label>
+<button type="button" id="outbreak-reset">Reset filters</button>
+</div>
+<div class="outbreak-map-shell">
+<svg id="outbreak-map" viewBox="0 0 920 480" role="group" aria-label="Map of WHO notices by named country"></svg>
+<div class="outbreak-map-detail" id="outbreak-map-detail" aria-live="polite">Hover or focus a location to see notice counts. Select it to filter all charts.</div>
+</div>
+<div id="outbreak-legend" class="outbreak-legend" aria-label="Map legend"></div>
+<p class="outbreak-caption" id="outbreak-map-note"></p>
+</section>
+<div class="chart-grid outbreak-charts">
+<section class="panel"><div class="eyebrow">02 / TIMELINE</div><h2>Reporting over time</h2><p>Monthly publication counts, including repeat updates. Date is publication date, not symptom onset.</p><svg id="outbreak-timeline" viewBox="0 0 640 300" role="img" aria-label="Official notices by publication month"></svg></section>
+<section class="panel"><div class="eyebrow">03 / ONE HEALTH</div><h2>Topics receiving attention</h2><p>Classification based on the named disease; it does not establish the transmission route of an individual event.</p><svg id="outbreak-topics" viewBox="0 0 520 300" role="img" aria-label="WHO notices by broad One Health topic"></svg></section>
+</div>
+<section class="panel">
+<div class="eyebrow">04 / OFFICIAL REPORTS</div><h2>Latest reports</h2>
+<p id="outbreak-list-summary" aria-live="polite">Loading reports…</p>
+<div class="outbreak-table-wrap"><table class="outbreak-table"><thead><tr><th scope="col">Published</th><th scope="col">Disease / subject</th><th scope="col">Named geography</th><th scope="col">One Health topic</th><th scope="col">Source</th></tr></thead><tbody id="outbreak-reports"></tbody></table></div>
+<button type="button" id="outbreak-more" hidden>Show more reports</button>
+</section>
+<section class="panel outbreak-sources">
+<div class="eyebrow">05 / SOURCE DESK</div><h2>One Health beyond the map</h2>
+<p>These reporting systems have different mandates and definitions. Their counts are not interchangeable.</p>
+<div class="outbreak-source-grid">
+<article><span class="outbreak-source-label">Official · mapped</span><h3>WHO</h3><p>Disease Outbreak News, the source of the visualizations above. Selected public-health reports, not comprehensive global surveillance.</p><a href="https://www.who.int/emergencies/disease-outbreak-news/" target="_blank" rel="noopener noreferrer">WHO Disease Outbreak News ↗</a></article>
+<article><span class="outbreak-source-label">Official · external</span><h3>CDC</h3><p>U.S. and international outbreak notices, food safety investigations and travel health information. Not combined into WHO counts.</p><a href="https://www.cdc.gov/outbreaks/" target="_blank" rel="noopener noreferrer">CDC outbreak list ↗</a></article>
+<article><span class="outbreak-source-label">Official · external</span><h3>WOAH / WAHIS</h3><p>Animal disease notifications and official animal-health information. Consult the independent system for current disease status.</p><a href="https://wahis.woah.org/" target="_blank" rel="noopener noreferrer">WAHIS animal-health portal ↗</a></article>
+</div>
+</section>
+<section class="panel outbreak-news">
+<div class="eyebrow">06 / MEDIA DISCOVERY</div><h2>Explore recent news separately</h2><p>News search is a discovery aid, not verified reporting. Open a search based on the selected disease/location and confirm any claims in official public-health sources. Media coverage volume is not incidence. News is not ingested into this dashboard.</p>
+<div class="outbreak-news-links"><a id="outbreak-google-news" href="https://news.google.com/search?q=disease%20outbreak" target="_blank" rel="noopener noreferrer">Search Google News ↗</a><a id="outbreak-gdelt" href="https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/" target="_blank" rel="noopener noreferrer">Explore GDELT news search ↗</a><a href="https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/" target="_blank" rel="noopener noreferrer">GDELT documentation ↗</a></div>
+</section>
+<section class="panel outbreak-methods"><div class="eyebrow">METHODS &amp; PROVENANCE</div><h2>How to interpret this page</h2><p>Source: latest available 100 records from WHO's Disease Outbreak News metadata endpoint. Headline dates, named places and subject tags are extracted without reproducing report text. Regional and global notices are not assigned to individual countries. Country reports may appear in more than one location when the headline explicitly names multiple countries; map values therefore need not sum to unique report counts. Geometry: Natural Earth, 1:110m public-domain basemap. Boundary representation is purely illustrative. Small places may not appear at this scale, but are retained in the report list. No clinical recommendations, severity estimates, disease case counts or active/resolved labels are inferred.</p><p>Classification is conservative and title-based, not a formal epidemiologic assessment. Filters do not guarantee complete coverage. The data snapshot does not update in real time; refresh requires a successful upstream fetch and validation. CDC and WOAH are external source links, not structured or synchronized data feeds.</p><a href="https://www.who.int/api/news/diseaseoutbreaknews" target="_blank" rel="noopener noreferrer">WHO source endpoint ↗</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth license ↗</a></section>
+<noscript><p>This interactive dashboard requires JavaScript. Official reports can be read directly at the <a href="https://www.who.int/emergencies/disease-outbreak-news/">WHO source</a>.</p></noscript>
+</main><footer id="site-footer"></footer>
+</body></html>
