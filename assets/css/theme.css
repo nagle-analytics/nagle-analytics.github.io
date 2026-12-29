@@ -123,16 +123,6 @@ body[data-theme="water"]:not([data-matrix="sediment"]) {
 body[data-theme="air"] { --quant: #625688; --violet: #986541; }
 body[data-theme="residues"] { --quant: #476c46; }
 body[data-theme="illness"] { --soft: #cbb9df; --gold: #4d3269; }
-body[data-theme] .site-nav {
-  background: #172a32; border-bottom: 1px solid #e8d9c54a;
-}
-body[data-theme] .site-nav .nav-inner { margin-inline: auto; }
-body[data-theme] .site-nav .nav-links a { color: #d3dde1; }
-body[data-theme] .site-nav .nav-links a:hover { color: white; }
-body[data-theme] .site-nav .nav-links a[aria-current="page"] {
-  color: var(--page-tint); text-decoration-color: var(--page-tint);
-  text-decoration-thickness: 2px; text-underline-offset: .4em;
-}
 body[data-theme] #main-content :is(.scope,.readout,.back,.county-link) { color: var(--page-accent); }
 body[data-theme] #main-content :is(.readout,.button-link) { background: var(--page-tint); }
 body[data-theme] #main-content :is(.table-scroll th,.data-panel th) { background: var(--page-tint); }
