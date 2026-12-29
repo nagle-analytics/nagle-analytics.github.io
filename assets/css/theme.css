@@ -4,7 +4,7 @@ body[data-theme] {
   --page-accent: #176d69;
   --page-tint: #e4eeea;
   --page-ink: #242c31;
-  --page-paper: #f0e7da;
+  --page-paper: #f7f1e8;
   --page-panel: #fcf8f2;
   --page-line: #d8cdbd;
   --page-muted: #546166;
@@ -21,7 +21,7 @@ body[data-theme="groundwater"] { --page-accent: #665a42; --page-tint: #ebe6db; }
 body[data-theme="residues"] { --page-accent: #476c46; --page-tint: #e7eee2; }
 body[data-theme="enforcement"] { --page-accent: #435f75; --page-tint: #e4ebef; }
 body[data-theme="illness"] { --page-accent: #71528e; --page-tint: #eee5f3; }
-body[data-theme="home"] { --page-accent: #34546f; --page-tint: #e6eaf0; --page-paper: #f5eadc; }
+body[data-theme="home"] { --page-accent: #34546f; --page-tint: #e6eaf0; }
 
 body[data-theme]:not([data-theme="home"]) main#main-content {
   width: 100%; max-width: 1280px; margin: 0 auto;
@@ -150,3 +150,35 @@ body[data-theme="illness"] #main-content .legend .other { background: #cbb9df; }
 body[data-theme="residues"] #main-content .metrics > div:nth-child(4) strong,
 body[data-theme="residues"] #main-content .tolerance-grid strong { color: #986122; }
 body[data-theme="sales"] #main-content .metrics .down { color: #974a35; }
+
+/* One warm ivory page canvas. Topic accents and card backgrounds remain distinct. */
+body[data-theme] main#main-content,
+body[data-theme] footer {
+  background: var(--page-paper);
+}
+body[data-theme] footer { color: var(--page-muted); }
+body[data-theme] footer a { color: var(--page-accent); }
+
+/* Only these three portfolio entry pages carry the decorative gutter canvas. */
+body[data-background-motion] .dynamic-bg {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 0;
+}
+body[data-theme="reference"][data-background-motion] :is(main#main-content,footer.editorial-footer) {
+  width: min(calc(100% - clamp(48px,14vw,260px)),1280px);
+  position: relative; z-index: 1;
+}
+body[data-background-motion] .motion-toggle {
+  font: 650 12px/1.4 system-ui,sans-serif; padding: 7px 11px;
+  border: 1px solid #adc3b9; border-radius: 6px;
+  background: var(--page-panel); color: var(--page-accent);
+  cursor: pointer; margin-top: 12px;
+}
+body[data-background-motion] .motion-toggle[hidden] { display: none; }
+@media(max-width:900px) {
+  body[data-theme="reference"][data-background-motion] :is(main#main-content,footer.editorial-footer) { width: 100%; }
+  body[data-background-motion] :is(.dynamic-bg,.motion-toggle) { display: none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body[data-background-motion] :is(.dynamic-bg,.motion-toggle) { display: none; }
+}
