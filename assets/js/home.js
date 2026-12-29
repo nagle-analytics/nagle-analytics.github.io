@@ -1,5 +1,7 @@
 "use strict";
-document.getElementById("year").textContent = new Date().getFullYear();
+(() => {
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 // The animation is decorative; the solid editorial content hides the canvas.
 // Particles are constrained to the two uncovered margins, never under text.
@@ -8,6 +10,7 @@ const ctx = canvas.getContext("2d");
 const main = document.getElementById("main-content");
 const toggle = document.getElementById("motionToggle");
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+const narrow = window.matchMedia("(max-width: 900px)");
 const colors = ["23,109,105", "36,94,132", "98,86,136", "130,96,43", "139,78,88"];
 let width = 0, height = 0, gutters = [], particles = [], frame = 0;
 let paused = reduced.matches;
@@ -26,6 +29,7 @@ function reset() {
   gutters = [[0, Math.max(0, rect.left)], [Math.min(width, rect.right), width]]
     .filter(([a,b]) => b - a >= 24);
   particles = [];
+  if (reduced.matches || narrow.matches) gutters = [];
   for (const [start,end] of gutters) {
     const count = Math.min(36, Math.max(8, Math.round((end-start)*height/4500)));
     for (let i=0;i<count;i++) particles.push({
@@ -67,7 +71,7 @@ function draw() {
   frame = (!paused && !document.hidden && particles.length) ? requestAnimationFrame(draw) : 0;
 }
 
-if (ctx) {
+if (ctx && main && toggle) {
   toggle.addEventListener("click", () => {
     paused = !paused;
     if (frame) cancelAnimationFrame(frame);
@@ -83,3 +87,5 @@ if (ctx) {
   window.addEventListener("resize", reset);
   reset();
 }
+
+})();

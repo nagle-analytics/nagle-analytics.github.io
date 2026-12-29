@@ -13,15 +13,15 @@ const expected={
 function lum(h){const rgb=h.match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722}
 function contrast(a,b){return (Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05)}
 for(const match of theme.matchAll(/--page-accent: #([a-f0-9]{6});[\s\S]*?--page-tint: #([a-f0-9]{6});/g)){
- assert(contrast(match[1],"f0e7da")>=4.5,match[1]+" on paper");
+ assert(contrast(match[1],"f7f1e8")>=4.5,match[1]+" on paper");
  assert(contrast(match[1],match[2])>=4.5,match[1]+" on tint");
 }
 for(const [file,accent] of Object.entries(expected)){
  const html=fs.readFileSync(path.join(root,file),"utf8");
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
- assert(styles.includes("assets/css/theme.css?v=20261228-palettes"),file);
- assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-ivory":"assets/css/theme.css?v=20261228-palettes"),file+" stylesheet order");
+ assert(styles.includes("assets/css/theme.css?v=20261228-warm-ivory"),file);
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-warm-ivory":"assets/css/theme.css?v=20261228-warm-ivory"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
  assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
@@ -57,5 +57,35 @@ for(const icon of cardIcons) {
  assert(icon[1].startsWith('<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"'),"Inconsistent gallery icon");
 }
 assert(!homeHtml.includes('>Explore featured visualization<')&&!homeHtml.includes('>View gallery<'));
-assert(home.includes('linear-gradient(145deg,#fdfbf8,#fcfaf6 70%,#fbf8f3)'));
-console.log("Gallery wording, all nine matching line icons and lighter homepage verified.");
+assert(theme.includes('--page-paper: #f7f1e8;'));
+assert.equal((theme.match(/--page-paper:/g)||[]).length,1);
+assert(!home.includes('--page-paper:'));
+for(const file of Object.keys(expected)) {
+ const html=fs.readFileSync(path.join(root,file),"utf8");
+ const animated=["index.html","viz-gallery.html","maps.html"].includes(file);
+ assert.equal(html.includes("data-background-motion"),animated,file+" animation opt-in");
+ assert.equal(html.includes('id="dynamic-bg"'),animated,file+" canvas");
+ assert.equal(html.includes('id="motionToggle"'),animated,file+" pause control");
+ assert.equal(html.includes('assets/js/home.js?v=20261228-warm-ivory'),animated,file+" animation script");
+}
+assert(theme.includes("body[data-background-motion]"));
+assert(theme.includes("body[data-theme] footer"));
+
+console.log("Gallery wording, all nine matching line icons and shared ivory and three animated pages verified.");
+
+const vm=require("node:vm");
+const motionScript=fs.readFileSync(path.join(root,"assets/js/home.js"),"utf8");
+for(const [hasYear,isNarrow,isReduced] of [[true,false,false],[false,false,false],[false,true,false],[false,false,true]]) {
+ let scheduled=0; let listener; let arcs=0;
+ const year={};
+ const toggle={hidden:true,addEventListener(type,fn){if(type==="click")listener=fn;}};
+ const ctx={setTransform(){},clearRect(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},fill(){},arc(){arcs++;}};
+ const canvas={getContext(){return ctx;}};
+ const main={getBoundingClientRect(){return {left:100,right:1300};}};
+ const document={hidden:false,getElementById(id){return {year:hasYear?year:null,"dynamic-bg":canvas,"main-content":main,motionToggle:toggle}[id];},addEventListener(){}};
+ const window={innerWidth:1400,innerHeight:900,devicePixelRatio:1,matchMedia(q){return {matches:q.includes("max-width")?isNarrow:isReduced,addEventListener(){}};},addEventListener(){}};
+ vm.runInNewContext(motionScript,{document,window,requestAnimationFrame(){scheduled++;return scheduled;},cancelAnimationFrame(){scheduled--;}});
+ if(isNarrow||isReduced){assert.equal(scheduled,0);assert(toggle.hidden);assert.equal(arcs,0);}
+ else{assert.equal(scheduled,1);assert(!toggle.hidden);assert(arcs>0);listener();assert.equal(scheduled,0);assert.equal(toggle.textContent,"Resume background animation");listener();assert.equal(scheduled,1);}
+}
+console.log("Decorative motion works with and without home copyright; pause, narrow screens and reduced motion passed.");
