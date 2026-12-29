@@ -1,19 +1,22 @@
 "use strict";
 (() => {
 const year = document.getElementById("year");
-if (year) year.textContent = new Date().getFullYear();
+// The dashboard pages also contain year selectors; do not modify those.
+if (year && year.tagName === "SPAN") year.textContent = new Date().getFullYear();
 
 // The animation is decorative; the solid editorial content hides the canvas.
 // Particles are constrained to the two uncovered margins, never under text.
 const canvas = document.getElementById("dynamic-bg");
-const ctx = canvas.getContext("2d");
+const ctx = canvas?.getContext("2d");
 const main = document.getElementById("main-content");
 const toggle = document.getElementById("motionToggle");
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 const narrow = window.matchMedia("(max-width: 900px)");
 const colors = ["23,109,105", "36,94,132", "98,86,136", "130,96,43", "139,78,88"];
 let width = 0, height = 0, gutters = [], particles = [], frame = 0;
-let paused = reduced.matches;
+let userPaused = false;
+try { userPaused = window.localStorage.getItem("nagle-background-paused") === "true"; } catch (_) {}
+let paused = reduced.matches || userPaused;
 
 function reset() {
   if (!ctx) return;
@@ -74,12 +77,14 @@ function draw() {
 if (ctx && main && toggle) {
   toggle.addEventListener("click", () => {
     paused = !paused;
+    userPaused = paused;
+    try { window.localStorage.setItem("nagle-background-paused", String(userPaused)); } catch (_) {}
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     toggle.textContent = paused ? "Resume background animation" : "Pause background animation";
     draw();
   });
-  reduced.addEventListener("change", () => { paused = reduced.matches; reset(); });
+  reduced.addEventListener("change", () => { paused = reduced.matches || userPaused; reset(); });
   document.addEventListener("visibilitychange", () => {
     if (frame) cancelAnimationFrame(frame);
     frame = 0; draw();

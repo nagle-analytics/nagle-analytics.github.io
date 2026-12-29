@@ -16,8 +16,8 @@
 
 
 <link rel="stylesheet" href="assets/css/navigation.css?v=20261228-dividers">
-<link rel="stylesheet" href="assets/css/theme.css?v=20261228-nav">
-<link rel="stylesheet" href="assets/css/home.css?v=20261228-warm-ivory">
+<link rel="stylesheet" href="assets/css/theme.css?v=20261228-unified-motion">
+<link rel="stylesheet" href="assets/css/home.css?v=20261228-unified-motion">
 </head>
 
 <body class="home" data-theme="home" data-background-motion>
@@ -45,7 +45,22 @@
         </div>
       </section>
 
-      <section id="featured"><div class="section-heading"><h2>Featured visualization</h2><p>Explore how California’s reported pesticide use has changed across ten years and 58 counties.</p></div><div class="feature"><div class="feature-copy is-featured"><div class="feature-text"><h3>California Pesticide Use Atlas</h3><p>See the geography of pesticide use, study year-over-year change, and connect local patterns to statewide trends. Public reporting data, documented methods and interactive D3 charts.</p></div><a class="feature-preview" href="california-pesticides.html" aria-label="Open the California Pesticide Use Atlas"><div class="pesticide-feature"><img src="assets/preview/pesticide-use.svg" alt="California county bivariate map preview"><div><span class="eyebrow">2024 PUBLIC DATA SNAPSHOT</span><strong>58</strong><span>California counties</span><strong>10</strong><span>complete reporting years</span><p>Explore the map and statewide trend →</p></div></div></a><div class="hero-actions compact-actions"><a class="button primary" href="california-pesticides.html">Open Pesticide Use Atlas</a><a class="button secondary" href="viz-gallery.html">View all dashboards</a></div><div class="tag-list"><span class="tag">Public data</span><span class="tag">California</span><span class="tag">Interactive maps</span><span class="tag">D3.js</span></div></div></div></section>
+      <section id="featured" aria-labelledby="featured-title">
+  <div class="section-heading"><h2 id="featured-title">Featured visualization</h2></div>
+  <article class="feature-copy is-featured">
+    <div class="feature-text">
+      <p class="feature-kicker">California / Pesticide use reporting</p>
+      <h3>California Pesticide Use Atlas</h3>
+      <p>Explore how and where reported pesticide use has changed across California, from county-level patterns to detailed application sections and statewide trends.</p>
+      <div class="feature-facts"><span><strong>10</strong> complete reporting years</span><span><strong>58</strong> counties</span></div>
+      <a class="button primary feature-action" href="california-pesticides.html">Explore the atlas →</a>
+    </div>
+    <a class="feature-preview" href="california-pesticides.html" aria-label="Open the California Pesticide Use Atlas">
+      <img src="assets/preview/pesticide-use.svg" alt="California bivariate county map and statewide pesticide-use snapshot">
+      <span class="feature-caption">Reported pounds of active ingredient · County-level map</span>
+    </a>
+  </article>
+</section>
 
       <section id="gallery"><div class="section-heading"><h2>Visualization gallery</h2><p>Nine dashboards organized around reported use, sales, environmental monitoring, oversight and public health.</p></div><div class="gallery"><a class="card" href="california-pesticides.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l8-4 10 4 8-4v22l-8 4-10-4-8 4zM11 3v22m10-18v22"/></svg></div><h3>California Pesticide Use Atlas</h3><p>Reported pesticide use and year-over-year change across California’s 58 counties, with the statewide annual trend.</p></a><a class="card" href="1-3-d-fumigation.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27V14M16 18C8 18 4 13 4 6c8 0 12 4 12 11M16 14C16 7 20 3 28 3c0 8-5 12-12 12M8 28h16"/></svg></div><h3>1,3-D Use &amp; Fumigation Trends</h3><p>Explore publicly reported 1,3-D pounds, application methods, crops and regional trends.</p></a><a class="card" href="california-pesticide-sales.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v23h23M10 23v-7h4v7m3 0V9h4v14m3 0V5h4v18"/></svg></div><h3>California Pesticide Sales</h3><p>Explore reported statewide pounds of active ingredients sold by year and ingredient. Sales are not applied use.</p></a><a class="card" href="air-monitoring.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h17a4 4 0 1 0-4-4M3 16h23a3 3 0 1 1-3 3M3 22h12a4 4 0 1 1-4 4"/></svg></div><h3>California Air Monitoring Network</h3><p>Explore site-level monitoring results, detection trends and the public network expansion framework.</p></a><a class="card" href="surface-water.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3C12 10 7 15 7 21a9 9 0 0 0 18 0c0-6-5-11-9-18Z"/><path d="M11 22a5 5 0 0 0 5 5"/></svg></div><h3>California Surface Water Pesticide Atlas</h3><p>Explore public water and sediment monitoring by place, chemical, year and season.</p></a><a class="card" href="groundwater.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 16 3l12 7H4Zm4 0v9m16-9v9M5 21h22v7H5zM4 28h24M16 11v5m-3 0h6l-1 5h-4z"/></svg></div><h3>California Groundwater Monitoring Atlas</h3><p>Explore pesticide monitoring observations across counties and chemicals, mindful of sampling coverage.</p></a><a class="card" href="produce-residues.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10c-3-4-11-3-12 4-1 6 2 14 7 14 2 0 3-1 5-1s3 1 5 1c5 0 8-8 7-14-1-7-9-8-12-4ZM16 10c0-4 2-7 5-8M16 7c-4 0-7-2-8-5 4 0 7 2 8 5Z"/></svg></div><h3>Fresh Produce Pesticide Residue Explorer</h3><p>Compare monitoring results by commodity, year and origin, with sampling and tolerance limitations.</p></a><a class="card" href="pesticide-enforcement.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="20" height="24" rx="2"/><rect x="12" y="2" width="8" height="6" rx="2"/><path d="m10 15 2 2 3-4m2 3h5m-12 7 2 2 3-4m2 3h5"/></svg></div><h3>Pesticide Enforcement &amp; Compliance</h3><p>Explore inspections, permits, investigations and reported enforcement activity by county and time.</p></a><a class="card" href="pesticide-illness.html"><div class="card-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v22h23M8 21l6-7 5 4 8-10m-7 0h7v7"/></svg></div><h3>Pesticide Illness Surveillance</h3><p>Explore aggregate reported pesticide illness cases and exposure settings over time.</p></a></div></section>
 
@@ -95,6 +110,6 @@
     </footer>
   </div>
 
-  <script defer src="assets/js/home.js?v=20261228-warm-ivory"></script>
+  <script defer src="assets/js/home.js?v=20261228-unified-motion"></script>
 </body>
 </html>
