@@ -21,7 +21,7 @@ for(const [file,accent] of Object.entries(expected)){
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
  assert(styles.includes("assets/css/theme.css?v=20261228-palettes"),file);
- assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-minimal":"assets/css/theme.css?v=20261228-palettes"),file+" stylesheet order");
+ assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-ivory":"assets/css/theme.css?v=20261228-palettes"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
  assert.equal((html.match(/aria-current="page"/g)||[]).length,1,file+" nav");
@@ -57,5 +57,5 @@ for(const icon of cardIcons) {
  assert(icon[1].startsWith('<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"'),"Inconsistent gallery icon");
 }
 assert(!homeHtml.includes('>Explore featured visualization<')&&!homeHtml.includes('>View gallery<'));
-assert(home.includes('linear-gradient(145deg,#faf7f0,#f6f1e9 70%,#f8f3ee)'));
+assert(home.includes('linear-gradient(145deg,#fdfbf8,#fcfaf6 70%,#fbf8f3)'));
 console.log("Gallery wording, all nine matching line icons and lighter homepage verified.");

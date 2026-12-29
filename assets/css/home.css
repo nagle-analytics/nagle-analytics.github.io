@@ -1,5 +1,5 @@
 /* Homepage shares dashboard paper and type, with animation confined to gutters. */
-body[data-theme="home"] { --home-width: 1280px; --page-paper: #f8f3ea; background: #fffdf9; }
+body[data-theme="home"] { --home-width: 1280px; --page-paper: #fcfaf6; background: #fffdf9; }
 .home .dynamic-bg {
   position: fixed; inset: 0; width: 100%; height: 100%;
   pointer-events: none; z-index: 0;
@@ -102,7 +102,7 @@ body[data-theme="home"] { --home-width: 1280px; --page-paper: #f8f3ea; backgroun
 /* Home is a warm champagne canvas with an original restrained teal-to-plum
    wordmark gradient; the topic-specific dashboard colors remain on cards. */
 html:has(body.home),body.home { width: 100%; max-width: none; margin: 0; }
-.home #main-content { background: linear-gradient(145deg,#faf7f0,#f6f1e9 70%,#f8f3ee); }
+.home #main-content { background: linear-gradient(145deg,#fdfbf8,#fcfaf6 70%,#fbf8f3); }
 body[data-theme="home"] #main-content .hero h1 em {
   color: #34546f;
   background-image: linear-gradient(100deg,#176d69 0%,#3e6682 36%,#655588 68%,#8b4e68 100%);
