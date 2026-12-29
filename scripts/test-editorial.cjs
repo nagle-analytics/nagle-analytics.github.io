@@ -21,7 +21,7 @@ for(const [file,accent] of Object.entries(expected)){
  assert(html.includes('data-theme="'+accent+'"'),file);
  const styles=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/gi)].map(m=>m[1]);
  assert(styles.includes("assets/css/theme.css?v=20261228-nav"),file);
- assert(styles.includes("assets/css/navigation.css?v=20261228-nav"),file);
+ assert(styles.includes("assets/css/navigation.css?v=20261228-dividers"),file);
  assert(styles.at(-1)===(file==="index.html"?"assets/css/home.css?v=20261228-warm-ivory":"assets/css/theme.css?v=20261228-nav"),file+" stylesheet order");
  for(const s of styles)assert(fs.existsSync(path.join(root,s.split("?")[0])),file+" missing "+s);
  assert(/<h1>[^]*?<em>[^]*?<\/em>[^]*?<\/h1>/.test(html),file+" emphasis");
@@ -109,3 +109,8 @@ for(const file of Object.keys(expected)) {
  else assert.deepEqual(links,normalized,file+" identical navigation destinations");
 }
 console.log("Shared warm navigation, consistent destinations, contrast and sizing tokens verified.");
+
+assert(nav.includes("font: 650 13px/17px"));
+for(const group of ["california-pesticides.html","air-monitoring.html","produce-residues.html","articles.html"]) assert(nav.includes('[href="'+group+'"]'));
+assert(nav.includes('background: #c8bfb1; pointer-events: none;'));
+console.log("Larger labels and original four group dividers verified.");
