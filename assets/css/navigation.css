@@ -19,7 +19,7 @@ body[data-theme] .site-nav .nav-inner {
 body[data-theme] .site-nav .brand {
   display: inline-flex; align-items: center; justify-self: start;
   gap: 9px; color: #293f45; text-decoration: none;
-  font: 750 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;
+  font: 750 16px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;
   letter-spacing: -.025em; white-space: nowrap;
   height: 32px; padding: 0; margin: 0;
 }
@@ -30,14 +30,15 @@ body[data-theme] .site-nav .brand-mark {
 body[data-theme] .site-nav .brand-mark img { display: block; transform: scale(1.18); }
 body[data-theme] .site-nav .nav-links {
   display: flex; align-items: center; justify-content: flex-start;
-  flex-wrap: wrap; gap: 2px 3px; width: 100%; min-width: 0;
+  flex-wrap: wrap; gap: 2px 2px; width: 100%; min-width: 0;
   margin: 0; padding: 0; color: #435057; line-height: 16px;
 }
 body[data-theme] .site-nav .nav-links a {
   display: inline-flex; align-items: center; flex: 0 0 auto;
-  min-height: 28px; padding: 6px 7px; margin: 0;
+  min-height: 28px; padding: 5px 6px; margin: 0;
+  position: relative;
   color: #435057; border: 0; border-radius: 6px;
-  font: 650 12px/16px system-ui,-apple-system,"Segoe UI",sans-serif;
+  font: 650 13px/17px system-ui,-apple-system,"Segoe UI",sans-serif;
   letter-spacing: 0; text-decoration: none; white-space: nowrap;
   transition: background-color .15s,color .15s;
 }
@@ -50,6 +51,16 @@ body[data-theme] .site-nav .nav-links a[aria-current="page"] {
   text-underline-offset: 3px;
 }
 body[data-theme] .site-nav .nav-links a.nav-github { color: #435057; }
+/* Separate the original navigation groups: portfolio, use/sales,
+   environmental monitoring, oversight, and reference pages. */
+@media(min-width:651px) {
+  body[data-theme] .site-nav .nav-links a:is([href="california-pesticides.html"],[href="air-monitoring.html"],[href="produce-residues.html"],[href="articles.html"]) { margin-left: 7px; }
+  body[data-theme] .site-nav .nav-links a:is([href="california-pesticides.html"],[href="air-monitoring.html"],[href="produce-residues.html"],[href="articles.html"])::before {
+    content: ""; position: absolute; left: -5px; top: 5px; bottom: 5px;
+    width: 1px; background: #c8bfb1; pointer-events: none;
+  }
+}
+
 body[data-theme] .site-nav a:focus-visible {
   outline: 2px solid #176d69; outline-offset: 2px;
 }
