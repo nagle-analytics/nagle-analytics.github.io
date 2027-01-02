@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T05:17:12.927054+00:00",
+  "fetched": "2027-01-02T07:42:48.551046+00:00",
   "datasets": [
     {
       "name": "English Premier League 2025/26",
@@ -115,10 +115,10 @@
       "season": "2026",
       "file": "2026-br.1.json",
       "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2026/br.1.json",
-      "sha256": "828be04070293393096d88f13c9e7f06784516963843ff09ba47fedd08c4e171",
+      "sha256": "d742d4c06ab83ee4d2ae23ace62fc1dc780ea032be8038e9fac3d3a342c3c653",
       "total": 380,
-      "completed": 277,
-      "latest_completed": "2026-09-20",
+      "completed": 380,
+      "latest_completed": "2026-12-02",
       "tournament": false
     },
     {
